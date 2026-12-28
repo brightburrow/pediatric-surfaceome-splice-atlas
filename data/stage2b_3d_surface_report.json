@@ -1,0 +1,2455 @@
+{
+  "elapsed_seconds": 90.05,
+  "n_evaluated": 19,
+  "n_passed_3d_gate": 17,
+  "n_track_a1_passed": 5,
+  "n_track_a2_passed": 12,
+  "results": [
+    {
+      "candidate_id": "A1_NRXN1_ENST00000405472.7",
+      "track": "A1_isoform_switch",
+      "gene_symbol": "NRXN1",
+      "uniprot_accession": "P58400;Q9ULB1",
+      "tumor_transcript_id": "ENST00000405472.7",
+      "top_cohort": "Schwannoma",
+      "all_positive_cancer_groups": "Schwannoma",
+      "tumor_prev_ge5": 0.6667,
+      "polyA_verified": true,
+      "dual_vital32_max_p95": 1.251,
+      "parent_gene_vital32_max_p95": 116.442,
+      "dev_postnatal_safe": true,
+      "primary_unique_segment": {
+        "start": 268,
+        "end": 279,
+        "length": 12,
+        "sequence": "LMMGDQGKEEYI",
+        "diff_type": "junction_skip",
+        "junction_left_pos": 273,
+        "junction_right_pos": 274,
+        "ref_skipped_len": 4,
+        "exact_present_in_normal": false,
+        "has_canonical_8mer_overlap": true,
+        "canonical_8mer_overlap_frac": 0.2
+      },
+      "all_unique_segments": [
+        {
+          "start": 268,
+          "end": 279,
+          "length": 12,
+          "sequence": "LMMGDQGKEEYI",
+          "diff_type": "junction_skip",
+          "junction_left_pos": 273,
+          "junction_right_pos": 274,
+          "ref_skipped_len": 4,
+          "exact_present_in_normal": false,
+          "has_canonical_8mer_overlap": true,
+          "canonical_8mer_overlap_frac": 0.2
+        },
+        {
+          "start": 369,
+          "end": 380,
+          "length": 12,
+          "sequence": "TRNLRQVTISVD",
+          "diff_type": "junction_skip",
+          "junction_left_pos": 374,
+          "junction_right_pos": 375,
+          "ref_skipped_len": 8,
+          "exact_present_in_normal": false,
+          "has_canonical_8mer_overlap": false,
+          "canonical_8mer_overlap_frac": 0.0
+        }
+      ],
+      "topology": {
+        "dominant_topology": "extracellular",
+        "extracellular_fraction": 1.0,
+        "cytoplasmic_fraction": 0.0,
+        "signal_peptide_fraction": 0.0,
+        "transmembrane_fraction": 0.0,
+        "lumenal_fraction": 0.0,
+        "boundary_ambiguous_fraction": 0.0,
+        "class_counts": {
+          "extracellular": 12
+        },
+        "tm_helices_canonical": 1,
+        "tm_helices_retained_tumor": 1,
+        "tm_helices_lost_upstream": 0,
+        "topology_inverted_odd_tm_loss": false,
+        "retained_tm_intervals_tumor": [
+          {
+            "canonical_start": 397,
+            "canonical_end": 417,
+            "tumor_start": 385,
+            "tumor_end": 405,
+            "fraction_retained": 1.0
+          }
+        ],
+        "retains_gpi_anchor": false,
+        "retains_membrane_anchor": true,
+        "pass_topology_gate": true,
+        "topology_rejection_reasons": []
+      },
+      "structure_origin": "colab_t4_esmfold_v1:crop_73_472",
+      "structure_path": "external_cache/colab_esmfold/A1_NRXN1_ENST00000405472.7.pdb",
+      "esmfold_peak_vram_gb": 9.58,
+      "esmfold_elapsed_sec": 51.87,
+      "canonical_afdb_path": "external_cache/afdb_cache/AF-P58400-F1.cif",
+      "surface_3d": {
+        "mapped_3d_residues": 12,
+        "total_segment_residues": 12,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 101.39,
+        "mean_rsa": 0.5108,
+        "median_rsa": 0.5094,
+        "max_rsa": 0.8531,
+        "n_residues_rsa_ge_025": 10,
+        "fraction_rsa_ge_025": 0.8333,
+        "longest_exposed_patch_rsa_ge_025": 10,
+        "mean_sasa_6p0_cdr_probe_A2": 100.97,
+        "scfv_outward_sphere_clash_atoms": 0,
+        "steric_accessible_scfv": true,
+        "mean_plddt": 68.75,
+        "median_plddt": 69.5,
+        "min_plddt": 46.0,
+        "fraction_plddt_ge_70": 0.5,
+        "disordered_loop_flag": false,
+        "glycan_sites_in_unique_segment": [],
+        "n_glycan_motifs_within_10A": 0,
+        "glycans_within_10A": [],
+        "min_glycan_distance_A": 41.03,
+        "unshielded_residue_count_gt_10A": 12,
+        "fraction_unshielded_gt_10A": 1.0,
+        "glycan_shielded_warning": false,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": 11.64,
+        "pass_3d_surface_gate": true,
+        "surface_rejection_reasons": []
+      },
+      "pass_ectodomain_surface_gate": true,
+      "rejection_reasons": []
+    },
+    {
+      "candidate_id": "A1_ADGRG2_ENST00000354791.7",
+      "track": "A1_isoform_switch",
+      "gene_symbol": "ADGRG2",
+      "uniprot_accession": "Q8IZP9",
+      "tumor_transcript_id": "ENST00000354791.7",
+      "top_cohort": "Wilms tumor",
+      "all_positive_cancer_groups": "Wilms tumor",
+      "tumor_prev_ge5": 0.56,
+      "polyA_verified": true,
+      "dual_vital32_max_p95": 0.652,
+      "parent_gene_vital32_max_p95": 15.2245,
+      "dev_postnatal_safe": true,
+      "primary_unique_segment": {
+        "start": 438,
+        "end": 449,
+        "length": 12,
+        "sequence": "QDPANLQDELTV",
+        "diff_type": "junction_skip",
+        "junction_left_pos": 443,
+        "junction_right_pos": 444,
+        "ref_skipped_len": 89,
+        "exact_present_in_normal": false,
+        "has_canonical_8mer_overlap": false,
+        "canonical_8mer_overlap_frac": 0.0
+      },
+      "all_unique_segments": [
+        {
+          "start": 45,
+          "end": 56,
+          "length": 12,
+          "sequence": "SSLSPPPEVETT",
+          "diff_type": "junction_skip",
+          "junction_left_pos": 50,
+          "junction_right_pos": 51,
+          "ref_skipped_len": 16,
+          "exact_present_in_normal": false,
+          "has_canonical_8mer_overlap": false,
+          "canonical_8mer_overlap_frac": 0.0
+        },
+        {
+          "start": 66,
+          "end": 77,
+          "length": 12,
+          "sequence": "LPSNETGVKPQR",
+          "diff_type": "junction_skip",
+          "junction_left_pos": 71,
+          "junction_right_pos": 72,
+          "ref_skipped_len": 14,
+          "exact_present_in_normal": false,
+          "has_canonical_8mer_overlap": false,
+          "canonical_8mer_overlap_frac": 0.0
+        },
+        {
+          "start": 438,
+          "end": 449,
+          "length": 12,
+          "sequence": "QDPANLQDELTV",
+          "diff_type": "junction_skip",
+          "junction_left_pos": 443,
+          "junction_right_pos": 444,
+          "ref_skipped_len": 89,
+          "exact_present_in_normal": false,
+          "has_canonical_8mer_overlap": false,
+          "canonical_8mer_overlap_frac": 0.0
+        }
+      ],
+      "topology": {
+        "dominant_topology": "extracellular",
+        "extracellular_fraction": 1.0,
+        "cytoplasmic_fraction": 0.0,
+        "signal_peptide_fraction": 0.0,
+        "transmembrane_fraction": 0.0,
+        "lumenal_fraction": 0.0,
+        "boundary_ambiguous_fraction": 0.0,
+        "class_counts": {
+          "extracellular": 12
+        },
+        "tm_helices_canonical": 7,
+        "tm_helices_retained_tumor": 7,
+        "tm_helices_lost_upstream": 0,
+        "topology_inverted_odd_tm_loss": false,
+        "retained_tm_intervals_tumor": [
+          {
+            "canonical_start": 628,
+            "canonical_end": 648,
+            "tumor_start": 509,
+            "tumor_end": 529,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 668,
+            "canonical_end": 688,
+            "tumor_start": 549,
+            "tumor_end": 569,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 694,
+            "canonical_end": 714,
+            "tumor_start": 575,
+            "tumor_end": 595,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 738,
+            "canonical_end": 758,
+            "tumor_start": 619,
+            "tumor_end": 639,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 790,
+            "canonical_end": 810,
+            "tumor_start": 671,
+            "tumor_end": 691,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 835,
+            "canonical_end": 855,
+            "tumor_start": 716,
+            "tumor_end": 736,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 858,
+            "canonical_end": 878,
+            "tumor_start": 739,
+            "tumor_end": 759,
+            "fraction_retained": 1.0
+          }
+        ],
+        "retains_gpi_anchor": false,
+        "retains_membrane_anchor": true,
+        "pass_topology_gate": true,
+        "topology_rejection_reasons": []
+      },
+      "structure_origin": "colab_t4_esmfold_v1:crop_243_642",
+      "structure_path": "data/structures/A1_ADGRG2_ENST00000354791.7.pdb",
+      "esmfold_peak_vram_gb": 9.58,
+      "esmfold_elapsed_sec": 54.07,
+      "canonical_afdb_path": "external_cache/afdb_cache/AF-Q8IZP9-F1.cif",
+      "surface_3d": {
+        "mapped_3d_residues": 12,
+        "total_segment_residues": 12,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 80.56,
+        "mean_rsa": 0.416,
+        "median_rsa": 0.4426,
+        "max_rsa": 0.7372,
+        "n_residues_rsa_ge_025": 9,
+        "fraction_rsa_ge_025": 0.75,
+        "longest_exposed_patch_rsa_ge_025": 7,
+        "mean_sasa_6p0_cdr_probe_A2": 44.79,
+        "scfv_outward_sphere_clash_atoms": 16,
+        "steric_accessible_scfv": false,
+        "mean_plddt": 69.25,
+        "median_plddt": 66.5,
+        "min_plddt": 61.0,
+        "fraction_plddt_ge_70": 0.3333,
+        "disordered_loop_flag": false,
+        "glycan_sites_in_unique_segment": [],
+        "n_glycan_motifs_within_10A": 1,
+        "glycans_within_10A": [
+          {
+            "tumor_asn_pos": 478,
+            "distance_A": 5.0,
+            "inside_unique_segment": false
+          }
+        ],
+        "min_glycan_distance_A": 5.0,
+        "unshielded_residue_count_gt_10A": 5,
+        "fraction_unshielded_gt_10A": 0.4167,
+        "glycan_shielded_warning": true,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": 19.18,
+        "pass_3d_surface_gate": false,
+        "surface_rejection_reasons": [
+          "STERICALLY_OCCLUDED_FOR_SCFV (mean_sasa_6A=44.8, scfv_clash_atoms=16)"
+        ]
+      },
+      "pass_ectodomain_surface_gate": false,
+      "rejection_reasons": [
+        "STERICALLY_OCCLUDED_FOR_SCFV (mean_sasa_6A=44.8, scfv_clash_atoms=16)"
+      ]
+    },
+    {
+      "candidate_id": "A1_LRP6_ENST00000543091.1",
+      "track": "A1_isoform_switch",
+      "gene_symbol": "LRP6",
+      "uniprot_accession": "O75581",
+      "tumor_transcript_id": "ENST00000543091.1",
+      "top_cohort": "Embryonal tumor with multilayer rosettes",
+      "all_positive_cancer_groups": "Embryonal tumor with multilayer rosettes",
+      "tumor_prev_ge5": 0.3,
+      "polyA_verified": false,
+      "dual_vital32_max_p95": 0.07,
+      "parent_gene_vital32_max_p95": 15.943,
+      "dev_postnatal_safe": true,
+      "primary_unique_segment": {
+        "start": 1239,
+        "end": 1250,
+        "length": 12,
+        "sequence": "DELSCGESQFQC",
+        "diff_type": "junction_skip",
+        "junction_left_pos": 1244,
+        "junction_right_pos": 1245,
+        "ref_skipped_len": 45,
+        "exact_present_in_normal": false,
+        "has_canonical_8mer_overlap": false,
+        "canonical_8mer_overlap_frac": 0.0
+      },
+      "all_unique_segments": [
+        {
+          "start": 1239,
+          "end": 1250,
+          "length": 12,
+          "sequence": "DELSCGESQFQC",
+          "diff_type": "junction_skip",
+          "junction_left_pos": 1244,
+          "junction_right_pos": 1245,
+          "ref_skipped_len": 45,
+          "exact_present_in_normal": false,
+          "has_canonical_8mer_overlap": false,
+          "canonical_8mer_overlap_frac": 0.0
+        }
+      ],
+      "topology": {
+        "dominant_topology": "extracellular",
+        "extracellular_fraction": 1.0,
+        "cytoplasmic_fraction": 0.0,
+        "signal_peptide_fraction": 0.0,
+        "transmembrane_fraction": 0.0,
+        "lumenal_fraction": 0.0,
+        "boundary_ambiguous_fraction": 0.0,
+        "class_counts": {
+          "extracellular": 12
+        },
+        "tm_helices_canonical": 1,
+        "tm_helices_retained_tumor": 1,
+        "tm_helices_lost_upstream": 0,
+        "topology_inverted_odd_tm_loss": false,
+        "retained_tm_intervals_tumor": [
+          {
+            "canonical_start": 1371,
+            "canonical_end": 1393,
+            "tumor_start": 1326,
+            "tumor_end": 1348,
+            "fraction_retained": 1.0
+          }
+        ],
+        "retains_gpi_anchor": false,
+        "retains_membrane_anchor": true,
+        "pass_topology_gate": true,
+        "topology_rejection_reasons": []
+      },
+      "structure_origin": "colab_t4_esmfold_v1:crop_1044_1443",
+      "structure_path": "external_cache/colab_esmfold/A1_LRP6_ENST00000543091.1.pdb",
+      "esmfold_peak_vram_gb": 9.58,
+      "esmfold_elapsed_sec": 55.13,
+      "canonical_afdb_path": "external_cache/afdb_cache/AF-O75581-F1.cif",
+      "surface_3d": {
+        "mapped_3d_residues": 12,
+        "total_segment_residues": 12,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 64.77,
+        "mean_rsa": 0.3337,
+        "median_rsa": 0.3494,
+        "max_rsa": 0.8976,
+        "n_residues_rsa_ge_025": 7,
+        "fraction_rsa_ge_025": 0.5833,
+        "longest_exposed_patch_rsa_ge_025": 4,
+        "mean_sasa_6p0_cdr_probe_A2": 49.43,
+        "scfv_outward_sphere_clash_atoms": 31,
+        "steric_accessible_scfv": false,
+        "mean_plddt": 70.58,
+        "median_plddt": 71.5,
+        "min_plddt": 56.0,
+        "fraction_plddt_ge_70": 0.6667,
+        "disordered_loop_flag": false,
+        "glycan_sites_in_unique_segment": [],
+        "n_glycan_motifs_within_10A": 0,
+        "glycans_within_10A": [],
+        "min_glycan_distance_A": null,
+        "unshielded_residue_count_gt_10A": 12,
+        "fraction_unshielded_gt_10A": 1.0,
+        "glycan_shielded_warning": false,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": 44.77,
+        "pass_3d_surface_gate": false,
+        "surface_rejection_reasons": [
+          "STERICALLY_OCCLUDED_FOR_SCFV (mean_sasa_6A=49.4, scfv_clash_atoms=31)"
+        ]
+      },
+      "pass_ectodomain_surface_gate": false,
+      "rejection_reasons": [
+        "STERICALLY_OCCLUDED_FOR_SCFV (mean_sasa_6A=49.4, scfv_clash_atoms=31)"
+      ]
+    },
+    {
+      "candidate_id": "A1_IL6ST_ENST00000381294.7",
+      "track": "A1_isoform_switch",
+      "gene_symbol": "IL6ST",
+      "uniprot_accession": "P40189",
+      "tumor_transcript_id": "ENST00000381294.7",
+      "top_cohort": "Oligodendroglioma",
+      "all_positive_cancer_groups": "Oligodendroglioma",
+      "tumor_prev_ge5": 0.4839,
+      "polyA_verified": false,
+      "dual_vital32_max_p95": 0.506,
+      "parent_gene_vital32_max_p95": 103.136,
+      "dev_postnatal_safe": true,
+      "primary_unique_segment": {
+        "start": 417,
+        "end": 428,
+        "length": 12,
+        "sequence": "PACDFQGNLAES",
+        "diff_type": "junction_skip",
+        "junction_left_pos": 422,
+        "junction_right_pos": 423,
+        "ref_skipped_len": 61,
+        "exact_present_in_normal": false,
+        "has_canonical_8mer_overlap": false,
+        "canonical_8mer_overlap_frac": 0.0
+      },
+      "all_unique_segments": [
+        {
+          "start": 417,
+          "end": 428,
+          "length": 12,
+          "sequence": "PACDFQGNLAES",
+          "diff_type": "junction_skip",
+          "junction_left_pos": 422,
+          "junction_right_pos": 423,
+          "ref_skipped_len": 61,
+          "exact_present_in_normal": false,
+          "has_canonical_8mer_overlap": false,
+          "canonical_8mer_overlap_frac": 0.0
+        }
+      ],
+      "topology": {
+        "dominant_topology": "extracellular",
+        "extracellular_fraction": 1.0,
+        "cytoplasmic_fraction": 0.0,
+        "signal_peptide_fraction": 0.0,
+        "transmembrane_fraction": 0.0,
+        "lumenal_fraction": 0.0,
+        "boundary_ambiguous_fraction": 0.0,
+        "class_counts": {
+          "extracellular": 12
+        },
+        "tm_helices_canonical": 1,
+        "tm_helices_retained_tumor": 1,
+        "tm_helices_lost_upstream": 0,
+        "topology_inverted_odd_tm_loss": false,
+        "retained_tm_intervals_tumor": [
+          {
+            "canonical_start": 620,
+            "canonical_end": 641,
+            "tumor_start": 559,
+            "tumor_end": 580,
+            "fraction_retained": 1.0
+          }
+        ],
+        "retains_gpi_anchor": false,
+        "retains_membrane_anchor": true,
+        "pass_topology_gate": true,
+        "topology_rejection_reasons": []
+      },
+      "structure_origin": "colab_t4_esmfold_v1:crop_222_621",
+      "structure_path": "external_cache/colab_esmfold/A1_IL6ST_ENST00000381294.7.pdb",
+      "esmfold_peak_vram_gb": 9.58,
+      "esmfold_elapsed_sec": 55.09,
+      "canonical_afdb_path": "external_cache/afdb_cache/AF-P40189-F1.cif",
+      "surface_3d": {
+        "mapped_3d_residues": 12,
+        "total_segment_residues": 12,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 76.01,
+        "mean_rsa": 0.4057,
+        "median_rsa": 0.3433,
+        "max_rsa": 0.8817,
+        "n_residues_rsa_ge_025": 10,
+        "fraction_rsa_ge_025": 0.8333,
+        "longest_exposed_patch_rsa_ge_025": 8,
+        "mean_sasa_6p0_cdr_probe_A2": 76.86,
+        "scfv_outward_sphere_clash_atoms": 0,
+        "steric_accessible_scfv": true,
+        "mean_plddt": 58.0,
+        "median_plddt": 56.0,
+        "min_plddt": 45.0,
+        "fraction_plddt_ge_70": 0.1667,
+        "disordered_loop_flag": false,
+        "glycan_sites_in_unique_segment": [],
+        "n_glycan_motifs_within_10A": 0,
+        "glycans_within_10A": [],
+        "min_glycan_distance_A": 13.11,
+        "unshielded_residue_count_gt_10A": 12,
+        "fraction_unshielded_gt_10A": 1.0,
+        "glycan_shielded_warning": false,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": 57.61,
+        "pass_3d_surface_gate": true,
+        "surface_rejection_reasons": []
+      },
+      "pass_ectodomain_surface_gate": true,
+      "rejection_reasons": []
+    },
+    {
+      "candidate_id": "A1_SCN3A_ENST00000639244.1",
+      "track": "A1_isoform_switch",
+      "gene_symbol": "SCN3A",
+      "uniprot_accession": "Q9NY46",
+      "tumor_transcript_id": "ENST00000639244.1",
+      "top_cohort": "Oligodendroglioma",
+      "all_positive_cancer_groups": "Oligodendroglioma",
+      "tumor_prev_ge5": 0.2903,
+      "polyA_verified": false,
+      "dual_vital32_max_p95": 0.38,
+      "parent_gene_vital32_max_p95": 15.21,
+      "dev_postnatal_safe": true,
+      "primary_unique_segment": {
+        "start": 1409,
+        "end": 1420,
+        "length": 12,
+        "sequence": "AVDSRDPVYEEN",
+        "diff_type": "junction_skip",
+        "junction_left_pos": 1414,
+        "junction_right_pos": 1415,
+        "ref_skipped_len": 4,
+        "exact_present_in_normal": false,
+        "has_canonical_8mer_overlap": false,
+        "canonical_8mer_overlap_frac": 0.0
+      },
+      "all_unique_segments": [
+        {
+          "start": 651,
+          "end": 662,
+          "length": 12,
+          "sequence": "NGVVSLGTTTET",
+          "diff_type": "junction_skip",
+          "junction_left_pos": 656,
+          "junction_right_pos": 657,
+          "ref_skipped_len": 17,
+          "exact_present_in_normal": false,
+          "has_canonical_8mer_overlap": false,
+          "canonical_8mer_overlap_frac": 0.0
+        },
+        {
+          "start": 1409,
+          "end": 1420,
+          "length": 12,
+          "sequence": "AVDSRDPVYEEN",
+          "diff_type": "junction_skip",
+          "junction_left_pos": 1414,
+          "junction_right_pos": 1415,
+          "ref_skipped_len": 4,
+          "exact_present_in_normal": false,
+          "has_canonical_8mer_overlap": false,
+          "canonical_8mer_overlap_frac": 0.0
+        }
+      ],
+      "topology": {
+        "dominant_topology": "extracellular",
+        "extracellular_fraction": 1.0,
+        "cytoplasmic_fraction": 0.0,
+        "signal_peptide_fraction": 0.0,
+        "transmembrane_fraction": 0.0,
+        "lumenal_fraction": 0.0,
+        "boundary_ambiguous_fraction": 0.0,
+        "class_counts": {
+          "extracellular": 12
+        },
+        "tm_helices_canonical": 24,
+        "tm_helices_retained_tumor": 24,
+        "tm_helices_lost_upstream": 0,
+        "topology_inverted_odd_tm_loss": false,
+        "retained_tm_intervals_tumor": [
+          {
+            "canonical_start": 129,
+            "canonical_end": 146,
+            "tumor_start": 129,
+            "tumor_end": 146,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 153,
+            "canonical_end": 174,
+            "tumor_start": 153,
+            "tumor_end": 174,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 189,
+            "canonical_end": 206,
+            "tumor_start": 189,
+            "tumor_end": 206,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 214,
+            "canonical_end": 235,
+            "tumor_start": 214,
+            "tumor_end": 235,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 250,
+            "canonical_end": 269,
+            "tumor_start": 250,
+            "tumor_end": 269,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 398,
+            "canonical_end": 424,
+            "tumor_start": 398,
+            "tumor_end": 424,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 762,
+            "canonical_end": 779,
+            "tumor_start": 745,
+            "tumor_end": 762,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 788,
+            "canonical_end": 812,
+            "tumor_start": 771,
+            "tumor_end": 795,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 823,
+            "canonical_end": 842,
+            "tumor_start": 806,
+            "tumor_end": 825,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 847,
+            "canonical_end": 865,
+            "tumor_start": 830,
+            "tumor_end": 848,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 884,
+            "canonical_end": 904,
+            "tumor_start": 867,
+            "tumor_end": 887,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 957,
+            "canonical_end": 983,
+            "tumor_start": 940,
+            "tumor_end": 966,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 1206,
+            "canonical_end": 1226,
+            "tumor_start": 1189,
+            "tumor_end": 1209,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 1239,
+            "canonical_end": 1260,
+            "tumor_start": 1222,
+            "tumor_end": 1243,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 1267,
+            "canonical_end": 1292,
+            "tumor_start": 1250,
+            "tumor_end": 1275,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 1302,
+            "canonical_end": 1320,
+            "tumor_start": 1285,
+            "tumor_end": 1303,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 1334,
+            "canonical_end": 1356,
+            "tumor_start": 1317,
+            "tumor_end": 1339,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 1443,
+            "canonical_end": 1468,
+            "tumor_start": 1422,
+            "tumor_end": 1447,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 1527,
+            "canonical_end": 1545,
+            "tumor_start": 1506,
+            "tumor_end": 1524,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 1554,
+            "canonical_end": 1577,
+            "tumor_start": 1533,
+            "tumor_end": 1556,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 1588,
+            "canonical_end": 1605,
+            "tumor_start": 1567,
+            "tumor_end": 1584,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 1618,
+            "canonical_end": 1640,
+            "tumor_start": 1597,
+            "tumor_end": 1619,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 1654,
+            "canonical_end": 1677,
+            "tumor_start": 1633,
+            "tumor_end": 1656,
+            "fraction_retained": 1.0
+          },
+          {
+            "canonical_start": 1745,
+            "canonical_end": 1770,
+            "tumor_start": 1724,
+            "tumor_end": 1749,
+            "fraction_retained": 1.0
+          }
+        ],
+        "retains_gpi_anchor": false,
+        "retains_membrane_anchor": true,
+        "pass_topology_gate": true,
+        "topology_rejection_reasons": []
+      },
+      "structure_origin": "colab_t4_esmfold_v1:crop_1214_1613",
+      "structure_path": "external_cache/colab_esmfold/A1_SCN3A_ENST00000639244.1.pdb",
+      "esmfold_peak_vram_gb": 9.58,
+      "esmfold_elapsed_sec": 54.96,
+      "canonical_afdb_path": "external_cache/afdb_cache/AF-Q9NY46-F1.cif",
+      "surface_3d": {
+        "mapped_3d_residues": 12,
+        "total_segment_residues": 12,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 79.19,
+        "mean_rsa": 0.3762,
+        "median_rsa": 0.3662,
+        "max_rsa": 0.7887,
+        "n_residues_rsa_ge_025": 7,
+        "fraction_rsa_ge_025": 0.5833,
+        "longest_exposed_patch_rsa_ge_025": 5,
+        "mean_sasa_6p0_cdr_probe_A2": 64.16,
+        "scfv_outward_sphere_clash_atoms": 4,
+        "steric_accessible_scfv": true,
+        "mean_plddt": 67.25,
+        "median_plddt": 64.0,
+        "min_plddt": 55.0,
+        "fraction_plddt_ge_70": 0.4167,
+        "disordered_loop_flag": false,
+        "glycan_sites_in_unique_segment": [],
+        "n_glycan_motifs_within_10A": 1,
+        "glycans_within_10A": [
+          {
+            "tumor_asn_pos": 1363,
+            "distance_A": 7.0,
+            "inside_unique_segment": false
+          }
+        ],
+        "min_glycan_distance_A": 7.0,
+        "unshielded_residue_count_gt_10A": 9,
+        "fraction_unshielded_gt_10A": 0.75,
+        "glycan_shielded_warning": false,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": 5.16,
+        "pass_3d_surface_gate": true,
+        "surface_rejection_reasons": []
+      },
+      "pass_ectodomain_surface_gate": true,
+      "rejection_reasons": []
+    },
+    {
+      "candidate_id": "A1_CHL1_ENST00000397491.6",
+      "track": "A1_isoform_switch",
+      "gene_symbol": "CHL1",
+      "uniprot_accession": "O00533",
+      "tumor_transcript_id": "ENST00000397491.6",
+      "top_cohort": "Ganglioneuroblastoma :: NBL, MYCN amplified",
+      "all_positive_cancer_groups": "Embryonal tumor with multilayer rosettes",
+      "tumor_prev_ge5": 0.5,
+      "polyA_verified": false,
+      "dual_vital32_max_p95": 0.06,
+      "parent_gene_vital32_max_p95": 106.105,
+      "dev_postnatal_safe": false,
+      "primary_unique_segment": {
+        "start": 221,
+        "end": 232,
+        "length": 12,
+        "sequence": "KLTVNSSNSIKQ",
+        "diff_type": "junction_skip",
+        "junction_left_pos": 226,
+        "junction_right_pos": 227,
+        "ref_skipped_len": 16,
+        "exact_present_in_normal": false,
+        "has_canonical_8mer_overlap": false,
+        "canonical_8mer_overlap_frac": 0.0
+      },
+      "all_unique_segments": [
+        {
+          "start": 221,
+          "end": 232,
+          "length": 12,
+          "sequence": "KLTVNSSNSIKQ",
+          "diff_type": "junction_skip",
+          "junction_left_pos": 226,
+          "junction_right_pos": 227,
+          "ref_skipped_len": 16,
+          "exact_present_in_normal": false,
+          "has_canonical_8mer_overlap": false,
+          "canonical_8mer_overlap_frac": 0.0
+        }
+      ],
+      "topology": {
+        "dominant_topology": "extracellular",
+        "extracellular_fraction": 1.0,
+        "cytoplasmic_fraction": 0.0,
+        "signal_peptide_fraction": 0.0,
+        "transmembrane_fraction": 0.0,
+        "lumenal_fraction": 0.0,
+        "boundary_ambiguous_fraction": 0.0,
+        "class_counts": {
+          "extracellular": 12
+        },
+        "tm_helices_canonical": 1,
+        "tm_helices_retained_tumor": 1,
+        "tm_helices_lost_upstream": 0,
+        "topology_inverted_odd_tm_loss": false,
+        "retained_tm_intervals_tumor": [
+          {
+            "canonical_start": 1083,
+            "canonical_end": 1103,
+            "tumor_start": 1067,
+            "tumor_end": 1087,
+            "fraction_retained": 1.0
+          }
+        ],
+        "retains_gpi_anchor": false,
+        "retains_membrane_anchor": true,
+        "pass_topology_gate": true,
+        "topology_rejection_reasons": []
+      },
+      "structure_origin": "colab_t4_esmfold_v1:crop_26_425",
+      "structure_path": "external_cache/colab_esmfold/A1_CHL1_ENST00000397491.6.pdb",
+      "esmfold_peak_vram_gb": 9.58,
+      "esmfold_elapsed_sec": 55.11,
+      "canonical_afdb_path": "external_cache/afdb_cache/AF-O00533-F1.cif",
+      "surface_3d": {
+        "mapped_3d_residues": 12,
+        "total_segment_residues": 12,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 78.48,
+        "mean_rsa": 0.4014,
+        "median_rsa": 0.4087,
+        "max_rsa": 0.9003,
+        "n_residues_rsa_ge_025": 9,
+        "fraction_rsa_ge_025": 0.75,
+        "longest_exposed_patch_rsa_ge_025": 5,
+        "mean_sasa_6p0_cdr_probe_A2": 108.57,
+        "scfv_outward_sphere_clash_atoms": 0,
+        "steric_accessible_scfv": true,
+        "mean_plddt": 82.67,
+        "median_plddt": 84.0,
+        "min_plddt": 69.0,
+        "fraction_plddt_ge_70": 0.9167,
+        "disordered_loop_flag": false,
+        "glycan_sites_in_unique_segment": [
+          225
+        ],
+        "n_glycan_motifs_within_10A": 1,
+        "glycans_within_10A": [
+          {
+            "tumor_asn_pos": 225,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          }
+        ],
+        "min_glycan_distance_A": 0.0,
+        "unshielded_residue_count_gt_10A": 6,
+        "fraction_unshielded_gt_10A": 0.5,
+        "glycan_shielded_warning": false,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": null,
+        "pass_3d_surface_gate": true,
+        "surface_rejection_reasons": []
+      },
+      "pass_ectodomain_surface_gate": true,
+      "rejection_reasons": []
+    },
+    {
+      "candidate_id": "A1_NLGN4X_ENST00000538097.6",
+      "track": "A1_isoform_switch",
+      "gene_symbol": "NLGN4X",
+      "uniprot_accession": "Q8N0W4",
+      "tumor_transcript_id": "ENST00000538097.6",
+      "top_cohort": "Embryonal tumor with multilayer rosettes",
+      "all_positive_cancer_groups": "Embryonal tumor with multilayer rosettes",
+      "tumor_prev_ge5": 0.4,
+      "polyA_verified": false,
+      "dual_vital32_max_p95": 0.173,
+      "parent_gene_vital32_max_p95": 13.7775,
+      "dev_postnatal_safe": false,
+      "primary_unique_segment": {
+        "start": 158,
+        "end": 177,
+        "length": 20,
+        "sequence": "GANTKKNADDITSNDRGEDE",
+        "diff_type": "insertion",
+        "exact_present_in_normal": false,
+        "has_canonical_8mer_overlap": false,
+        "canonical_8mer_overlap_frac": 0.0
+      },
+      "all_unique_segments": [
+        {
+          "start": 158,
+          "end": 177,
+          "length": 20,
+          "sequence": "GANTKKNADDITSNDRGEDE",
+          "diff_type": "insertion",
+          "exact_present_in_normal": false,
+          "has_canonical_8mer_overlap": false,
+          "canonical_8mer_overlap_frac": 0.0
+        }
+      ],
+      "topology": {
+        "dominant_topology": "extracellular",
+        "extracellular_fraction": 1.0,
+        "cytoplasmic_fraction": 0.0,
+        "signal_peptide_fraction": 0.0,
+        "transmembrane_fraction": 0.0,
+        "lumenal_fraction": 0.0,
+        "boundary_ambiguous_fraction": 0.0,
+        "class_counts": {
+          "extracellular": 20
+        },
+        "tm_helices_canonical": 1,
+        "tm_helices_retained_tumor": 1,
+        "tm_helices_lost_upstream": 0,
+        "topology_inverted_odd_tm_loss": false,
+        "retained_tm_intervals_tumor": [
+          {
+            "canonical_start": 677,
+            "canonical_end": 697,
+            "tumor_start": 697,
+            "tumor_end": 717,
+            "fraction_retained": 1.0
+          }
+        ],
+        "retains_gpi_anchor": false,
+        "retains_membrane_anchor": true,
+        "pass_topology_gate": true,
+        "topology_rejection_reasons": []
+      },
+      "structure_origin": "colab_t4_esmfold_v1:crop_1_400",
+      "structure_path": "external_cache/colab_esmfold/A1_NLGN4X_ENST00000538097.6.pdb",
+      "esmfold_peak_vram_gb": 9.58,
+      "esmfold_elapsed_sec": 55.12,
+      "canonical_afdb_path": "external_cache/afdb_cache/AF-Q8N0W4-F1.cif",
+      "surface_3d": {
+        "mapped_3d_residues": 20,
+        "total_segment_residues": 20,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 111.48,
+        "mean_rsa": 0.576,
+        "median_rsa": 0.621,
+        "max_rsa": 0.7935,
+        "n_residues_rsa_ge_025": 19,
+        "fraction_rsa_ge_025": 0.95,
+        "longest_exposed_patch_rsa_ge_025": 19,
+        "mean_sasa_6p0_cdr_probe_A2": 138.92,
+        "scfv_outward_sphere_clash_atoms": 0,
+        "steric_accessible_scfv": true,
+        "mean_plddt": 63.1,
+        "median_plddt": 62.5,
+        "min_plddt": 55.0,
+        "fraction_plddt_ge_70": 0.15,
+        "disordered_loop_flag": false,
+        "glycan_sites_in_unique_segment": [],
+        "n_glycan_motifs_within_10A": 0,
+        "glycans_within_10A": [],
+        "min_glycan_distance_A": 26.64,
+        "unshielded_residue_count_gt_10A": 20,
+        "fraction_unshielded_gt_10A": 1.0,
+        "glycan_shielded_warning": false,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": null,
+        "pass_3d_surface_gate": true,
+        "surface_rejection_reasons": []
+      },
+      "pass_ectodomain_surface_gate": true,
+      "rejection_reasons": []
+    },
+    {
+      "candidate_id": "A2_IMPG2_ENST00000193391.8",
+      "track": "A2_novel_surfaceome",
+      "gene_symbol": "IMPG2",
+      "uniprot_accession": "Q9BZV3",
+      "tumor_transcript_id": "ENST00000193391.8",
+      "top_cohort": "Medulloblastoma :: MB, Group3",
+      "all_positive_cancer_groups": "Pineoblastoma",
+      "tumor_prev_ge5": 0.9623,
+      "polyA_verified": true,
+      "dual_vital32_max_p95": 0.839,
+      "dev_postnatal_safe": true,
+      "primary_unique_segment": {
+        "start": 23,
+        "end": 1099,
+        "length": 1077,
+        "sequence": "DFPSLTAQTYLSIEEIQEPKSAVSFLLPEESTDLSLATKKKQPLDRRETERQWLIRRRRSILFPNGVKICPDESVAEAVANHVKYFKVRVCQEAVWEAFRTFWDRLPGREEYHYWMNLCEDGVTSIFEMGTNFSESVEHRSLIMKKLTYAKETVSSSELSSPVPVGDTSTLGDTTLSVPHPEVDAYEGASESSLERPEESISNEIENVIEEATKPAGEQIAEFSIHLLGKQYREELQDSSSFHHQHLEEEFISEVENAFTGLPGYKEIRVLEFRSPKENDSGVDVYYAVTFNGEAISNTTWDLISLHSNKVENHGLVELDDKPTVVYTISNFRDYIAETLQQNFLLGNSSLNPDPDSLQLINVRGVLRHQTEDLVWNTQSSSLQATPSSILDNTFQAAWPSADESITSSIPPLDFSSGPPSATGRELWSESPLGDLVSTHKLAFPSKMGLSSSPEVLEVSSLTLHSVTPAVLQTGLPVASEERTSGSHLVEDGLANVEESEDFLSIDSLPSSSFTQPVPKETIPSMEDSDVSLTSSPYLTSSIPFGLDSLTSKVKDQLKVSPFLPDASMEKELIFDGGLGSGSGQKVDLITWPWSETSSEKSAEPLSKPWLEDDDSLLPAEIEDKKLVLVDKMDSTDQISKHSKYEHDDRSTHFPEEEPLSGPAVPIFADTAAESASLTLPKHISEVPGVDDYSVTKAPLILTSVAISASTDKSDQADAILREDMEQITESSNYEWFDSEVSMVKPDMQTLWTILPESERVWTRTSSLEKLSRDILASTPQSADRLWLSVTQSTKLPPTTISTLLEDEVIMGVQDISLELDRIGTDYYQPEQVQEQNGKVGSYVEMSTSVHSTEMVSVAWPTEGGDDLSYTQTSGALVVFFSLRVTNMMFSEDLFNKNSLEYKALEQRFLELLVPYLQSNLTGFQNLEILNFRNGSIVVNSRMKFANSVPPNVNNAVYMILEDFCTTAYNTMNLAIDKYSLDVESGDEANPCKFQACNEFSECLVNPWSGEAKCRCFPGYLSVEERPCQSLCDLQPDFCLNDGKCDIMPGHGAICRCRVGENWWYRGKHCEEFVSEP",
+        "diff_type": "extracellular_domain_1"
+      },
+      "all_extracellular_domain_evals": [
+        {
+          "span": "23-1099",
+          "len": 1077,
+          "mean_rsa": 0.5549,
+          "mean_sasa_6p0": 137.13,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 53.14,
+          "n_glycans_10A": 6,
+          "pass_3d": true
+        }
+      ],
+      "optimal_15aa_immunogen_epitope": {
+        "start": 90,
+        "end": 104,
+        "sequence": "KICPDESVAEAVANH",
+        "mean_rsa": 0.4953,
+        "mean_plddt": 83.67,
+        "mean_sasa_6p0_A2": 77.04,
+        "min_glycan_dist_A": 26.66
+      },
+      "structure_origin": "alphafold_db_v4:Q9BZV3",
+      "structure_path": "external_cache/afdb_cache/AF-Q9BZV3-F1.cif",
+      "surface_3d": {
+        "mapped_3d_residues": 1077,
+        "total_segment_residues": 1077,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 106.45,
+        "mean_rsa": 0.5549,
+        "median_rsa": 0.6534,
+        "max_rsa": 0.9294,
+        "n_residues_rsa_ge_025": 895,
+        "fraction_rsa_ge_025": 0.831,
+        "longest_exposed_patch_rsa_ge_025": 513,
+        "mean_sasa_6p0_cdr_probe_A2": 137.13,
+        "scfv_outward_sphere_clash_atoms": 0,
+        "steric_accessible_scfv": true,
+        "mean_plddt": 53.14,
+        "median_plddt": 36.78,
+        "min_plddt": 23.97,
+        "fraction_plddt_ge_70": 0.3454,
+        "disordered_loop_flag": false,
+        "glycan_sites_in_unique_segment": [
+          154,
+          301,
+          320,
+          370,
+          942,
+          956
+        ],
+        "n_glycan_motifs_within_10A": 6,
+        "glycans_within_10A": [
+          {
+            "tumor_asn_pos": 154,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 301,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 320,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 370,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 942,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 956,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          }
+        ],
+        "min_glycan_distance_A": 0.0,
+        "unshielded_residue_count_gt_10A": 1007,
+        "fraction_unshielded_gt_10A": 0.935,
+        "glycan_shielded_warning": false,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": 3.87,
+        "pass_3d_surface_gate": true,
+        "surface_rejection_reasons": []
+      },
+      "pass_ectodomain_surface_gate": true,
+      "rejection_reasons": []
+    },
+    {
+      "candidate_id": "A2_PANX3_ENST00000284288.3",
+      "track": "A2_novel_surfaceome",
+      "gene_symbol": "PANX3",
+      "uniprot_accession": "Q96QZ0",
+      "tumor_transcript_id": "ENST00000284288.3",
+      "top_cohort": "Osteosarcoma",
+      "all_positive_cancer_groups": "Osteosarcoma",
+      "tumor_prev_ge5": 0.875,
+      "polyA_verified": true,
+      "dual_vital32_max_p95": 0.616,
+      "dev_postnatal_safe": true,
+      "primary_unique_segment": {
+        "start": 237,
+        "end": 267,
+        "length": 31,
+        "sequence": "QEEFSCSIKTGLLSDETHVPNLITCRLTSLS",
+        "diff_type": "extracellular_domain_2"
+      },
+      "all_extracellular_domain_evals": [
+        {
+          "span": "237-267",
+          "len": 31,
+          "mean_rsa": 0.3256,
+          "mean_sasa_6p0": 66.14,
+          "scfv_clash_atoms": 7,
+          "mean_plddt": 84.86,
+          "n_glycans_10A": 1,
+          "pass_3d": true
+        },
+        {
+          "span": "61-113",
+          "len": 53,
+          "mean_rsa": 0.3362,
+          "mean_sasa_6p0": 75.57,
+          "scfv_clash_atoms": 66,
+          "mean_plddt": 82.07,
+          "n_glycans_10A": 1,
+          "pass_3d": false
+        }
+      ],
+      "optimal_15aa_immunogen_epitope": {
+        "start": 239,
+        "end": 253,
+        "sequence": "EFSCSIKTGLLSDET",
+        "mean_rsa": 0.3757,
+        "mean_plddt": 84.5,
+        "mean_sasa_6p0_A2": 87.35,
+        "min_glycan_dist_A": 10.93
+      },
+      "structure_origin": "alphafold_db_v4:Q96QZ0",
+      "structure_path": "external_cache/afdb_cache/AF-Q96QZ0-F1.cif",
+      "surface_3d": {
+        "mapped_3d_residues": 31,
+        "total_segment_residues": 31,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 61.75,
+        "mean_rsa": 0.3256,
+        "median_rsa": 0.3812,
+        "max_rsa": 0.8104,
+        "n_residues_rsa_ge_025": 16,
+        "fraction_rsa_ge_025": 0.5161,
+        "longest_exposed_patch_rsa_ge_025": 5,
+        "mean_sasa_6p0_cdr_probe_A2": 66.14,
+        "scfv_outward_sphere_clash_atoms": 7,
+        "steric_accessible_scfv": true,
+        "mean_plddt": 84.86,
+        "median_plddt": 84.44,
+        "min_plddt": 78.62,
+        "fraction_plddt_ge_70": 1.0,
+        "disordered_loop_flag": false,
+        "glycan_sites_in_unique_segment": [],
+        "n_glycan_motifs_within_10A": 1,
+        "glycans_within_10A": [
+          {
+            "tumor_asn_pos": 71,
+            "distance_A": 6.45,
+            "inside_unique_segment": false
+          }
+        ],
+        "min_glycan_distance_A": 6.45,
+        "unshielded_residue_count_gt_10A": 29,
+        "fraction_unshielded_gt_10A": 0.9355,
+        "glycan_shielded_warning": false,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": 3.84,
+        "pass_3d_surface_gate": true,
+        "surface_rejection_reasons": []
+      },
+      "pass_ectodomain_surface_gate": true,
+      "rejection_reasons": [],
+      "esmfold_cross_check_mean_rsa": 0.3734,
+      "esmfold_cross_check_mean_plddt": 77.13,
+      "esmfold_cross_check_pdb": "data/structures/A2_PANX3_ENST00000284288.3.pdb"
+    },
+    {
+      "candidate_id": "A2_MFRP_ENST00000619721.6",
+      "track": "A2_novel_surfaceome",
+      "gene_symbol": "MFRP",
+      "uniprot_accession": "Q9BY79",
+      "tumor_transcript_id": "ENST00000619721.6",
+      "top_cohort": "Choroid plexus tumor",
+      "all_positive_cancer_groups": "Choroid plexus tumor",
+      "tumor_prev_ge5": 0.6486,
+      "polyA_verified": true,
+      "dual_vital32_max_p95": 0.7,
+      "dev_postnatal_safe": true,
+      "primary_unique_segment": {
+        "start": 91,
+        "end": 579,
+        "length": 489,
+        "sequence": "QLQAAPPSGASHSPLPAGGLTTTTTTPTITTSQAAGTPKGQQESGVSPSPQSTCGGLLSGPRGFFSSPNYPDPYPPNTHCVWHIQVATDHAIQLKIEALSIESVASCLFDRLELSPEPEGPLLRVCGRVPPPTLNTNASHLLVVFVSDSSVEGFGFHAWYQAMAPGRGSCAHDEFRCDQLICLLPDSVCDGFANCADGSDETNCSAKFSGCGGNLTGLQGTFSTPSYLQQYPHQLLCTWHISVPAGHSIELQFHNFSLEAQDECKFDYVEVYETSSSGAFSLLGRFCGAEPPPHLVSSHHELAVLFRTDHGISSGGFSATYLAFNATENPCGPSELSCQAGGCKGVQWMCDMWRDCTDGSDDNCSGPLFPPPELACEPVQVEMCLGLSYNTTAFPNIWVGMITQEEVVEVLSGYKSLTSLPCYQHFRRLLCGLLVPRCTPLGSVLPPCRSVCQEAEHQCQSGLALLGTPWPFNCNRLPEAADLEACAQP",
+        "diff_type": "extracellular_domain_1"
+      },
+      "all_extracellular_domain_evals": [
+        {
+          "span": "91-579",
+          "len": 489,
+          "mean_rsa": 0.342,
+          "mean_sasa_6p0": 64.85,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 76.66,
+          "n_glycans_10A": 7,
+          "pass_3d": true
+        }
+      ],
+      "optimal_15aa_immunogen_epitope": {
+        "start": 140,
+        "end": 154,
+        "sequence": "PQSTCGGLLSGPRGF",
+        "mean_rsa": 0.4745,
+        "mean_plddt": 80.27,
+        "mean_sasa_6p0_A2": 109.07,
+        "min_glycan_dist_A": 17.95
+      },
+      "structure_origin": "alphafold_db_v4:Q9BY79",
+      "structure_path": "external_cache/afdb_cache/AF-Q9BY79-F1.cif",
+      "surface_3d": {
+        "mapped_3d_residues": 489,
+        "total_segment_residues": 489,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 62.13,
+        "mean_rsa": 0.342,
+        "median_rsa": 0.2987,
+        "max_rsa": 0.8714,
+        "n_residues_rsa_ge_025": 279,
+        "fraction_rsa_ge_025": 0.5706,
+        "longest_exposed_patch_rsa_ge_025": 57,
+        "mean_sasa_6p0_cdr_probe_A2": 64.85,
+        "scfv_outward_sphere_clash_atoms": 0,
+        "steric_accessible_scfv": true,
+        "mean_plddt": 76.66,
+        "median_plddt": 83.06,
+        "min_plddt": 25.92,
+        "fraction_plddt_ge_70": 0.7157,
+        "disordered_loop_flag": false,
+        "glycan_sites_in_unique_segment": [
+          227,
+          293,
+          304,
+          345,
+          415,
+          453,
+          480
+        ],
+        "n_glycan_motifs_within_10A": 7,
+        "glycans_within_10A": [
+          {
+            "tumor_asn_pos": 227,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 293,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 304,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 345,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 415,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 453,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 480,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          }
+        ],
+        "min_glycan_distance_A": 0.0,
+        "unshielded_residue_count_gt_10A": 418,
+        "fraction_unshielded_gt_10A": 0.8548,
+        "glycan_shielded_warning": false,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": 3.86,
+        "pass_3d_surface_gate": true,
+        "surface_rejection_reasons": []
+      },
+      "pass_ectodomain_surface_gate": true,
+      "rejection_reasons": [],
+      "esmfold_cross_check_mean_rsa": 0.3086,
+      "esmfold_cross_check_mean_plddt": 85.71,
+      "esmfold_cross_check_pdb": "external_cache/colab_esmfold/A2_MFRP_ENST00000619721.6.pdb"
+    },
+    {
+      "candidate_id": "A2_CHRNA9_ENST00000310169.3",
+      "track": "A2_novel_surfaceome",
+      "gene_symbol": "CHRNA9",
+      "uniprot_accession": "Q9UGM1",
+      "tumor_transcript_id": "ENST00000310169.3",
+      "top_cohort": "Pleomorphic xanthoastrocytoma",
+      "all_positive_cancer_groups": "Pleomorphic xanthoastrocytoma",
+      "tumor_prev_ge5": 0.6,
+      "polyA_verified": true,
+      "dual_vital32_max_p95": 0.24,
+      "dev_postnatal_safe": true,
+      "primary_unique_segment": {
+        "start": 23,
+        "end": 238,
+        "length": 216,
+        "sequence": "AETADGKYAQKLFNDLFEDYSNALRPVEDTDKVLNVTLQITLSQIKDMDERNQILTAYLWIRQIWHDAYLTWDRDQYDGLDSIRIPSDLVWRPDIVLYNKADDESSEPVNTNVVLRYDGLITWDAPAITKSSCVVDVTYFPFDNQQCNLTFGSWTYNGNQVDIFNALDSGDLSDFIEDVEWEVHGMPAVKNVISYGCCSEPYPDVTFTLLLKRRSS",
+        "diff_type": "extracellular_domain_1"
+      },
+      "all_extracellular_domain_evals": [
+        {
+          "span": "23-238",
+          "len": 216,
+          "mean_rsa": 0.2796,
+          "mean_sasa_6p0": 53.68,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 90.82,
+          "n_glycans_10A": 2,
+          "pass_3d": true
+        }
+      ],
+      "optimal_15aa_immunogen_epitope": {
+        "start": 39,
+        "end": 53,
+        "sequence": "FEDYSNALRPVEDTD",
+        "mean_rsa": 0.4141,
+        "mean_plddt": 91.9,
+        "mean_sasa_6p0_A2": 112.56,
+        "min_glycan_dist_A": 11.52
+      },
+      "structure_origin": "alphafold_db_v4:Q9UGM1",
+      "structure_path": "external_cache/afdb_cache/AF-Q9UGM1-F1.cif",
+      "surface_3d": {
+        "mapped_3d_residues": 216,
+        "total_segment_residues": 216,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 55.08,
+        "mean_rsa": 0.2796,
+        "median_rsa": 0.272,
+        "max_rsa": 0.9103,
+        "n_residues_rsa_ge_025": 115,
+        "fraction_rsa_ge_025": 0.5324,
+        "longest_exposed_patch_rsa_ge_025": 11,
+        "mean_sasa_6p0_cdr_probe_A2": 53.68,
+        "scfv_outward_sphere_clash_atoms": 0,
+        "steric_accessible_scfv": true,
+        "mean_plddt": 90.82,
+        "median_plddt": 93.03,
+        "min_plddt": 47.19,
+        "fraction_plddt_ge_70": 0.9537,
+        "disordered_loop_flag": false,
+        "glycan_sites_in_unique_segment": [
+          57,
+          170
+        ],
+        "n_glycan_motifs_within_10A": 2,
+        "glycans_within_10A": [
+          {
+            "tumor_asn_pos": 57,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 170,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          }
+        ],
+        "min_glycan_distance_A": 0.0,
+        "unshielded_residue_count_gt_10A": 190,
+        "fraction_unshielded_gt_10A": 0.8796,
+        "glycan_shielded_warning": false,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": 3.85,
+        "pass_3d_surface_gate": true,
+        "surface_rejection_reasons": []
+      },
+      "pass_ectodomain_surface_gate": true,
+      "rejection_reasons": [],
+      "esmfold_cross_check_mean_rsa": 0.2843,
+      "esmfold_cross_check_mean_plddt": 82.44,
+      "esmfold_cross_check_pdb": "data/structures/A2_CHRNA9_ENST00000310169.3.pdb"
+    },
+    {
+      "candidate_id": "A2_GUCY2D_ENST00000254854.5",
+      "track": "A2_novel_surfaceome",
+      "gene_symbol": "GUCY2D",
+      "uniprot_accession": "Q02846",
+      "tumor_transcript_id": "ENST00000254854.5",
+      "top_cohort": "Pineoblastoma",
+      "all_positive_cancer_groups": "Pineoblastoma",
+      "tumor_prev_ge5": 0.5,
+      "polyA_verified": true,
+      "dual_vital32_max_p95": 0.31,
+      "dev_postnatal_safe": true,
+      "primary_unique_segment": {
+        "start": 52,
+        "end": 462,
+        "length": 411,
+        "sequence": "AVFTVGVLGPWACDPIFSRARPDLAARLAAARLNRDPGLAGGPRFEVALLPEPCRTPGSLGAVSSALARVSGLVGPVNPAACRPAELLAEEAGIALVPWGCPWTQAEGTTAPAVTPAADALYALLRAFGWARVALVTAPQDLWVEAGRSLSTALRARGLPVASVTSMEPLDLSGAREALRKVRDGPRVTAVIMVMHSVLLGGEEQRYLLEAAEELGLTDGSLVFLPFDTIHYALSPGPEALAALANSSQLRRAHDAVLTLTRHCPSEGSVLDSLRRAQERRELPSDLNLQQVSPLFGTIYDAVFLLARGVAEARAAAGGRWVSGAAVARHIRDAQVPGFCGDLGGDEEPPFVLLDTDAAGDRLFATYMLDPARGSFLSAGTRMHFPRGGSAPGPDPSCWFDPNNICGGGLE",
+        "diff_type": "extracellular_domain_1"
+      },
+      "all_extracellular_domain_evals": [
+        {
+          "span": "52-462",
+          "len": 411,
+          "mean_rsa": 0.2307,
+          "mean_sasa_6p0": 37.86,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 87.91,
+          "n_glycans_10A": 1,
+          "pass_3d": false
+        }
+      ],
+      "optimal_15aa_immunogen_epitope": {
+        "start": 329,
+        "end": 343,
+        "sequence": "QERRELPSDLNLQQV",
+        "mean_rsa": 0.3979,
+        "mean_plddt": 90.41,
+        "mean_sasa_6p0_A2": 112.59,
+        "min_glycan_dist_A": 14.42
+      },
+      "structure_origin": "alphafold_db_v4:Q02846",
+      "structure_path": "external_cache/afdb_cache/AF-Q02846-F1.cif",
+      "surface_3d": {
+        "mapped_3d_residues": 411,
+        "total_segment_residues": 411,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 42.9,
+        "mean_rsa": 0.2307,
+        "median_rsa": 0.1561,
+        "max_rsa": 0.8982,
+        "n_residues_rsa_ge_025": 160,
+        "fraction_rsa_ge_025": 0.3893,
+        "longest_exposed_patch_rsa_ge_025": 7,
+        "mean_sasa_6p0_cdr_probe_A2": 37.86,
+        "scfv_outward_sphere_clash_atoms": 0,
+        "steric_accessible_scfv": true,
+        "mean_plddt": 87.91,
+        "median_plddt": 90.69,
+        "min_plddt": 46.75,
+        "fraction_plddt_ge_70": 0.9586,
+        "disordered_loop_flag": false,
+        "glycan_sites_in_unique_segment": [
+          297
+        ],
+        "n_glycan_motifs_within_10A": 1,
+        "glycans_within_10A": [
+          {
+            "tumor_asn_pos": 297,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          }
+        ],
+        "min_glycan_distance_A": 0.0,
+        "unshielded_residue_count_gt_10A": 405,
+        "fraction_unshielded_gt_10A": 0.9854,
+        "glycan_shielded_warning": false,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": 3.88,
+        "pass_3d_surface_gate": false,
+        "surface_rejection_reasons": [
+          "BURIED_EPITOPE (mean_rsa=0.231 < 0.25)"
+        ]
+      },
+      "pass_ectodomain_surface_gate": true,
+      "rejection_reasons": []
+    },
+    {
+      "candidate_id": "A2_DCC_ENST00000581580.5",
+      "track": "A2_novel_surfaceome",
+      "gene_symbol": "DCC",
+      "uniprot_accession": "P43146",
+      "tumor_transcript_id": "ENST00000581580.5",
+      "top_cohort": "Medulloblastoma :: MB, SHH",
+      "all_positive_cancer_groups": "Embryonal tumor with multilayer rosettes; Ewing sarcoma",
+      "tumor_prev_ge5": 0.4643,
+      "polyA_verified": true,
+      "dual_vital32_max_p95": 0.18,
+      "dev_postnatal_safe": true,
+      "primary_unique_segment": {
+        "start": 351,
+        "end": 732,
+        "length": 382,
+        "sequence": "VSAMTVNGTGPPSNWYTAETPENDLDESQVPDQPSSLHVRPQTNCIIMSWTPPLNPNIVVRGYIIGYGVGSPYAETVRVDSKQRYYSIERLESSSHYVISLKAFNNAGEGVPLYESATTRSITDLSTPMLPPVGVQAVALTHDAVRVSWADNSVPKNQKTSEVRLYTVRWRTSFSASAKYKSEDTTSLSYTATGLKPNTMYEFSVMVTKNRRSSTWSMTAHATTYEAAPTSAPKDLTVITREGKPRAVIVSWQPPLEANGKITAYILFYTLDKNIPIDDWIMETISGDRLTHQIMDLNLDTMYYFRIQARNSKGVGPLSDPILFRTLKVEHPDKMANDQGRHGDGGYWPVDTNLIDRSTLNEPPIGQMHPPHGSVTPQKNSN",
+        "diff_type": "extracellular_domain_1"
+      },
+      "all_extracellular_domain_evals": [
+        {
+          "span": "351-732",
+          "len": 382,
+          "mean_rsa": 0.3708,
+          "mean_sasa_6p0": 81.61,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 86.6,
+          "n_glycans_10A": 1,
+          "pass_3d": true
+        }
+      ],
+      "optimal_15aa_immunogen_epitope": {
+        "start": 684,
+        "end": 698,
+        "sequence": "KMANDQGRHGDGGYW",
+        "mean_rsa": 0.7186,
+        "mean_plddt": 65.2,
+        "mean_sasa_6p0_A2": 205.9,
+        "min_glycan_dist_A": 86.57
+      },
+      "structure_origin": "colab_t4_esmfold_v1:crop_351_750",
+      "structure_path": "data/structures/A2_DCC_ENST00000581580.5.pdb",
+      "surface_3d": {
+        "mapped_3d_residues": 382,
+        "total_segment_residues": 382,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 72.15,
+        "mean_rsa": 0.3708,
+        "median_rsa": 0.3636,
+        "max_rsa": 0.8784,
+        "n_residues_rsa_ge_025": 242,
+        "fraction_rsa_ge_025": 0.6335,
+        "longest_exposed_patch_rsa_ge_025": 56,
+        "mean_sasa_6p0_cdr_probe_A2": 81.61,
+        "scfv_outward_sphere_clash_atoms": 0,
+        "steric_accessible_scfv": true,
+        "mean_plddt": 86.6,
+        "median_plddt": 93.0,
+        "min_plddt": 48.0,
+        "fraction_plddt_ge_70": 0.8482,
+        "disordered_loop_flag": false,
+        "glycan_sites_in_unique_segment": [
+          357
+        ],
+        "n_glycan_motifs_within_10A": 1,
+        "glycans_within_10A": [
+          {
+            "tumor_asn_pos": 357,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          }
+        ],
+        "min_glycan_distance_A": 0.0,
+        "unshielded_residue_count_gt_10A": 377,
+        "fraction_unshielded_gt_10A": 0.9869,
+        "glycan_shielded_warning": false,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": 3.84,
+        "pass_3d_surface_gate": true,
+        "surface_rejection_reasons": []
+      },
+      "pass_ectodomain_surface_gate": true,
+      "rejection_reasons": [],
+      "isoform_unique_segment_eval": {
+        "primary_unique_segment": {
+          "start": 468,
+          "end": 479,
+          "length": 12,
+          "sequence": "TTRSITDLSTPM",
+          "diff_type": "junction_skip",
+          "junction_left_pos": 473,
+          "junction_right_pos": 474,
+          "ref_skipped_len": 20,
+          "exact_present_in_normal": false,
+          "has_canonical_8mer_overlap": false,
+          "canonical_8mer_overlap_frac": 0.0
+        },
+        "topology": {
+          "dominant_topology": "extracellular",
+          "extracellular_fraction": 1.0,
+          "cytoplasmic_fraction": 0.0,
+          "signal_peptide_fraction": 0.0,
+          "transmembrane_fraction": 0.0,
+          "lumenal_fraction": 0.0,
+          "boundary_ambiguous_fraction": 0.0,
+          "class_counts": {
+            "extracellular": 12
+          },
+          "tm_helices_canonical": 1,
+          "tm_helices_retained_tumor": 1,
+          "tm_helices_lost_upstream": 0,
+          "topology_inverted_odd_tm_loss": false,
+          "retained_tm_intervals_tumor": [
+            {
+              "canonical_start": 1098,
+              "canonical_end": 1122,
+              "tumor_start": 733,
+              "tumor_end": 757,
+              "fraction_retained": 1.0
+            }
+          ],
+          "retains_gpi_anchor": false,
+          "retains_membrane_anchor": true,
+          "pass_topology_gate": true,
+          "topology_rejection_reasons": []
+        },
+        "surface_3d": {
+          "mapped_3d_residues": 12,
+          "total_segment_residues": 12,
+          "segment_3d_identity_fraction": 1.0,
+          "mean_sasa_1p4_A2": 75.61,
+          "mean_rsa": 0.4011,
+          "median_rsa": 0.4297,
+          "max_rsa": 0.6025,
+          "n_residues_rsa_ge_025": 9,
+          "fraction_rsa_ge_025": 0.75,
+          "longest_exposed_patch_rsa_ge_025": 7,
+          "mean_sasa_6p0_cdr_probe_A2": 69.25,
+          "scfv_outward_sphere_clash_atoms": 15,
+          "steric_accessible_scfv": true,
+          "mean_plddt": 76.25,
+          "median_plddt": 77.5,
+          "min_plddt": 61.0,
+          "fraction_plddt_ge_70": 0.6667,
+          "disordered_loop_flag": false,
+          "glycan_sites_in_unique_segment": [],
+          "n_glycan_motifs_within_10A": 0,
+          "glycans_within_10A": [],
+          "min_glycan_distance_A": 56.95,
+          "unshielded_residue_count_gt_10A": 12,
+          "fraction_unshielded_gt_10A": 1.0,
+          "glycan_shielded_warning": false,
+          "glycan_occluded_hard_reject": false,
+          "min_distance_to_tm_helix_A": 31.99,
+          "pass_3d_surface_gate": true,
+          "surface_rejection_reasons": []
+        },
+        "pass_unique_isoform_gate": true,
+        "rejection_reasons": []
+      }
+    },
+    {
+      "candidate_id": "A2_CACNA1F_ENST00000323022.10",
+      "track": "A2_novel_surfaceome",
+      "gene_symbol": "CACNA1F",
+      "uniprot_accession": "O60840",
+      "tumor_transcript_id": "ENST00000323022.10",
+      "top_cohort": "Pineoblastoma",
+      "all_positive_cancer_groups": "Pineoblastoma",
+      "tumor_prev_ge5": 0.5,
+      "polyA_verified": true,
+      "dual_vital32_max_p95": 0.484,
+      "dev_postnatal_safe": true,
+      "primary_unique_segment": {
+        "start": 181,
+        "end": 201,
+        "length": 21,
+        "sequence": "EQGPGRPGDAPHTGGKPGGFD",
+        "diff_type": "extracellular_domain_2"
+      },
+      "all_extracellular_domain_evals": [
+        {
+          "span": "181-201",
+          "len": 21,
+          "mean_rsa": 0.6848,
+          "mean_sasa_6p0": 131.74,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 41.49,
+          "n_glycans_10A": 0,
+          "pass_3d": true
+        },
+        {
+          "span": "112-129",
+          "len": 18,
+          "mean_rsa": 0.3832,
+          "mean_sasa_6p0": 65.59,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 81.48,
+          "n_glycans_10A": 0,
+          "pass_3d": true
+        },
+        {
+          "span": "891-906",
+          "len": 16,
+          "mean_rsa": 0.2766,
+          "mean_sasa_6p0": 48.28,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 89.65,
+          "n_glycans_10A": 0,
+          "pass_3d": true
+        },
+        {
+          "span": "1210-1224",
+          "len": 15,
+          "mean_rsa": 0.2728,
+          "mean_sasa_6p0": 37.76,
+          "scfv_clash_atoms": 1,
+          "mean_plddt": 89.71,
+          "n_glycans_10A": 0,
+          "pass_3d": true
+        },
+        {
+          "span": "550-564",
+          "len": 15,
+          "mean_rsa": 0.2581,
+          "mean_sasa_6p0": 44.89,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 87.65,
+          "n_glycans_10A": 0,
+          "pass_3d": true
+        },
+        {
+          "span": "260-347",
+          "len": 88,
+          "mean_rsa": 0.2364,
+          "mean_sasa_6p0": 25.63,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 87.59,
+          "n_glycans_10A": 1,
+          "pass_3d": false
+        },
+        {
+          "span": "1274-1290",
+          "len": 17,
+          "mean_rsa": 0.3124,
+          "mean_sasa_6p0": 23.64,
+          "scfv_clash_atoms": 43,
+          "mean_plddt": 68.85,
+          "n_glycans_10A": 0,
+          "pass_3d": false
+        },
+        {
+          "span": "1023-1112",
+          "len": 90,
+          "mean_rsa": 0.2611,
+          "mean_sasa_6p0": 35.46,
+          "scfv_clash_atoms": 39,
+          "mean_plddt": 89.01,
+          "n_glycans_10A": 0,
+          "pass_3d": false
+        },
+        {
+          "span": "1350-1416",
+          "len": 67,
+          "mean_rsa": 0.2203,
+          "mean_sasa_6p0": 24.01,
+          "scfv_clash_atoms": 21,
+          "mean_plddt": 89.57,
+          "n_glycans_10A": 0,
+          "pass_3d": false
+        },
+        {
+          "span": "611-620",
+          "len": 10,
+          "mean_rsa": 0.2106,
+          "mean_sasa_6p0": 4.47,
+          "scfv_clash_atoms": 79,
+          "mean_plddt": 67.77,
+          "n_glycans_10A": 0,
+          "pass_3d": false
+        },
+        {
+          "span": "680-733",
+          "len": 54,
+          "mean_rsa": 0.1832,
+          "mean_sasa_6p0": 10.21,
+          "scfv_clash_atoms": 55,
+          "mean_plddt": 89.36,
+          "n_glycans_10A": 0,
+          "pass_3d": false
+        }
+      ],
+      "optimal_15aa_immunogen_epitope": {
+        "start": 1038,
+        "end": 1052,
+        "sequence": "DGDVSRPLVRERLWV",
+        "mean_rsa": 0.4407,
+        "mean_plddt": 83.78,
+        "mean_sasa_6p0_A2": 77.71,
+        "min_glycan_dist_A": 18.08
+      },
+      "structure_origin": "alphafold_db_v4:O60840",
+      "structure_path": "external_cache/afdb_cache/AF-O60840-F1.cif",
+      "surface_3d": {
+        "mapped_3d_residues": 21,
+        "total_segment_residues": 21,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 114.57,
+        "mean_rsa": 0.6848,
+        "median_rsa": 0.7366,
+        "max_rsa": 0.8571,
+        "n_residues_rsa_ge_025": 21,
+        "fraction_rsa_ge_025": 1.0,
+        "longest_exposed_patch_rsa_ge_025": 21,
+        "mean_sasa_6p0_cdr_probe_A2": 131.74,
+        "scfv_outward_sphere_clash_atoms": 0,
+        "steric_accessible_scfv": true,
+        "mean_plddt": 41.49,
+        "median_plddt": 36.72,
+        "min_plddt": 29.36,
+        "fraction_plddt_ge_70": 0.0476,
+        "disordered_loop_flag": true,
+        "glycan_sites_in_unique_segment": [],
+        "n_glycan_motifs_within_10A": 0,
+        "glycans_within_10A": [],
+        "min_glycan_distance_A": 44.81,
+        "unshielded_residue_count_gt_10A": 21,
+        "fraction_unshielded_gt_10A": 1.0,
+        "glycan_shielded_warning": false,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": 3.86,
+        "pass_3d_surface_gate": true,
+        "surface_rejection_reasons": []
+      },
+      "pass_ectodomain_surface_gate": true,
+      "rejection_reasons": []
+    },
+    {
+      "candidate_id": "A2_HCRTR2_ENST00000615358.4",
+      "track": "A2_novel_surfaceome",
+      "gene_symbol": "HCRTR2",
+      "uniprot_accession": "O43614",
+      "tumor_transcript_id": "ENST00000615358.4",
+      "top_cohort": "Subependymal Giant Cell Astrocytoma",
+      "all_positive_cancer_groups": "Subependymal Giant Cell Astrocytoma",
+      "tumor_prev_ge5": 0.5,
+      "polyA_verified": true,
+      "dual_vital32_max_p95": 0.552,
+      "dev_postnatal_safe": true,
+      "primary_unique_segment": {
+        "start": 1,
+        "end": 54,
+        "length": 54,
+        "sequence": "MSGTKLEDSPPCRNWSSASELNETQEPFLNPTDYDDEEFLRYLWREYLHPKEYE",
+        "diff_type": "extracellular_domain_1"
+      },
+      "all_extracellular_domain_evals": [
+        {
+          "span": "1-54",
+          "len": 54,
+          "mean_rsa": 0.6412,
+          "mean_sasa_6p0": 190.13,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 55.66,
+          "n_glycans_10A": 2,
+          "pass_3d": true
+        },
+        {
+          "span": "192-222",
+          "len": 31,
+          "mean_rsa": 0.4348,
+          "mean_sasa_6p0": 90.35,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 80.54,
+          "n_glycans_10A": 1,
+          "pass_3d": true
+        },
+        {
+          "span": "327-342",
+          "len": 16,
+          "mean_rsa": 0.423,
+          "mean_sasa_6p0": 90.37,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 87.94,
+          "n_glycans_10A": 0,
+          "pass_3d": true
+        },
+        {
+          "span": "111-127",
+          "len": 17,
+          "mean_rsa": 0.2326,
+          "mean_sasa_6p0": 32.2,
+          "scfv_clash_atoms": 71,
+          "mean_plddt": 93.78,
+          "n_glycans_10A": 0,
+          "pass_3d": false
+        }
+      ],
+      "optimal_15aa_immunogen_epitope": {
+        "start": 32,
+        "end": 46,
+        "sequence": "TDYDDEEFLRYLWRE",
+        "mean_rsa": 0.524,
+        "mean_plddt": 75.16,
+        "mean_sasa_6p0_A2": 129.07,
+        "min_glycan_dist_A": 15.53
+      },
+      "structure_origin": "alphafold_db_v4:O43614",
+      "structure_path": "external_cache/afdb_cache/AF-O43614-F1.cif",
+      "surface_3d": {
+        "mapped_3d_residues": 54,
+        "total_segment_residues": 54,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 130.45,
+        "mean_rsa": 0.6412,
+        "median_rsa": 0.6633,
+        "max_rsa": 1.038,
+        "n_residues_rsa_ge_025": 50,
+        "fraction_rsa_ge_025": 0.9259,
+        "longest_exposed_patch_rsa_ge_025": 46,
+        "mean_sasa_6p0_cdr_probe_A2": 190.13,
+        "scfv_outward_sphere_clash_atoms": 0,
+        "steric_accessible_scfv": true,
+        "mean_plddt": 55.66,
+        "median_plddt": 45.38,
+        "min_plddt": 32.28,
+        "fraction_plddt_ge_70": 0.3704,
+        "disordered_loop_flag": false,
+        "glycan_sites_in_unique_segment": [
+          14,
+          22
+        ],
+        "n_glycan_motifs_within_10A": 2,
+        "glycans_within_10A": [
+          {
+            "tumor_asn_pos": 14,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 22,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          }
+        ],
+        "min_glycan_distance_A": 0.0,
+        "unshielded_residue_count_gt_10A": 44,
+        "fraction_unshielded_gt_10A": 0.8148,
+        "glycan_shielded_warning": false,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": 3.84,
+        "pass_3d_surface_gate": true,
+        "surface_rejection_reasons": []
+      },
+      "pass_ectodomain_surface_gate": true,
+      "rejection_reasons": [],
+      "esmfold_cross_check_mean_rsa": 0.6135,
+      "esmfold_cross_check_mean_plddt": 76.13,
+      "esmfold_cross_check_pdb": "external_cache/colab_esmfold/A2_HCRTR2_ENST00000615358.4.pdb"
+    },
+    {
+      "candidate_id": "A2_DCC_ENST00000442544.7",
+      "track": "A2_novel_surfaceome",
+      "gene_symbol": "DCC",
+      "uniprot_accession": "P43146",
+      "tumor_transcript_id": "ENST00000442544.7",
+      "top_cohort": "Medulloblastoma :: MB, SHH",
+      "all_positive_cancer_groups": "Embryonal tumor with multilayer rosettes; Ewing sarcoma",
+      "tumor_prev_ge5": 0.7321,
+      "polyA_verified": true,
+      "dual_vital32_max_p95": 1.02,
+      "dev_postnatal_safe": true,
+      "primary_unique_segment": {
+        "start": 26,
+        "end": 1097,
+        "length": 1072,
+        "sequence": "HLQVTGFQIKAFTALRFLSEPSDAVTMRGGNVLLDCSAESDRGVPVIKWKKDGIHLALGMDERKQQLSNGSLLIQNILHSRHHKPDEGLYQCEASLGDSGSIISRTAKVAVAGPLRFLSQTESVTAFMGDTVLLKCEVIGEPMPTIHWQKNQQDLTPIPGDSRVVVLPSGALQISRLQPGDIGIYRCSARNPASSRTGNEAEVRILSDPGLHRQLYFLQRPSNVVAIEGKDAVLECCVSGYPPPSFTWLRGEEVIQLRSKKYSLLGGSNLLISNVTDDDSGMYTCVVTYKNENISASAELTVLVPPWFLNHPSNLYAYESMDIEFECTVSGKPVPTVNWMKNGDVVIPSDYFQIVGGSNLRILGVVKSDEGFYQCVAENEAGNAQTSAQLIVPKPAIPSSSVLPSAPRDVVPVLVSSRFVRLSWRPPAEAKGNIQTFTVFFSREGDNRERALNTTQPGSLQLTVGNLKPEAMYTFRVVAYNEWGPGESSQPIKVATQPELQVPGPVENLQAVSTSPTSILITWEPPAYANGPVQGYRLFCTEVSTGKEQNIEVDGLSYKLEGLKKFTEYSLRFLAYNRYGPGVSTDDITVVTLSDVPSAPPQNVSLEVVNSRSIKVSWLPPPSGTQNGFITGYKIRHRKTTRRGEMETLEPNNLWYLFTGLEKGSQYSFQVSAMTVNGTGPPSNWYTAETPENDLDESQVPDQPSSLHVRPQTNCIIMSWTPPLNPNIVVRGYIIGYGVGSPYAETVRVDSKQRYYSIERLESSSHYVISLKAFNNAGEGVPLYESATTRSITDPTDPVDYYPLLDDFPTSVPDLSTPMLPPVGVQAVALTHDAVRVSWADNSVPKNQKTSEVRLYTVRWRTSFSASAKYKSEDTTSLSYTATGLKPNTMYEFSVMVTKNRRSSTWSMTAHATTYEAAPTSAPKDLTVITREGKPRAVIVSWQPPLEANGKITAYILFYTLDKNIPIDDWIMETISGDRLTHQIMDLNLDTMYYFRIQARNSKGVGPLSDPILFRTLKVEHPDKMANDQGRHGDGGYWPVDTNLIDRSTLNEPPIGQMHPPHGSVTPQKNSN",
+        "diff_type": "extracellular_domain_1"
+      },
+      "all_extracellular_domain_evals": [
+        {
+          "span": "26-1097",
+          "len": 1072,
+          "mean_rsa": 0.3176,
+          "mean_sasa_6p0": 60.38,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 80.71,
+          "n_glycans_10A": 6,
+          "pass_3d": true
+        }
+      ],
+      "optimal_15aa_immunogen_epitope": {
+        "start": 666,
+        "end": 680,
+        "sequence": "TRRGEMETLEPNNLW",
+        "mean_rsa": 0.4727,
+        "mean_plddt": 83.42,
+        "mean_sasa_6p0_A2": 122.64,
+        "min_glycan_dist_A": 11.49
+      },
+      "structure_origin": "alphafold_db_v4:P43146",
+      "structure_path": "external_cache/afdb_cache/AF-P43146-F1.cif",
+      "surface_3d": {
+        "mapped_3d_residues": 1072,
+        "total_segment_residues": 1072,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 61.49,
+        "mean_rsa": 0.3176,
+        "median_rsa": 0.293,
+        "max_rsa": 0.899,
+        "n_residues_rsa_ge_025": 597,
+        "fraction_rsa_ge_025": 0.5569,
+        "longest_exposed_patch_rsa_ge_025": 56,
+        "mean_sasa_6p0_cdr_probe_A2": 60.38,
+        "scfv_outward_sphere_clash_atoms": 0,
+        "steric_accessible_scfv": true,
+        "mean_plddt": 80.71,
+        "median_plddt": 86.69,
+        "min_plddt": 22.73,
+        "fraction_plddt_ge_70": 0.8526,
+        "disordered_loop_flag": false,
+        "glycan_sites_in_unique_segment": [
+          94,
+          299,
+          318,
+          478,
+          628,
+          702
+        ],
+        "n_glycan_motifs_within_10A": 6,
+        "glycans_within_10A": [
+          {
+            "tumor_asn_pos": 94,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 299,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 318,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 478,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 628,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 702,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          }
+        ],
+        "min_glycan_distance_A": 0.0,
+        "unshielded_residue_count_gt_10A": 997,
+        "fraction_unshielded_gt_10A": 0.93,
+        "glycan_shielded_warning": false,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": 3.85,
+        "pass_3d_surface_gate": true,
+        "surface_rejection_reasons": []
+      },
+      "pass_ectodomain_surface_gate": true,
+      "rejection_reasons": []
+    },
+    {
+      "candidate_id": "A2_SLC6A2_ENST00000568943.6",
+      "track": "A2_novel_surfaceome",
+      "gene_symbol": "SLC6A2",
+      "uniprot_accession": "P23975",
+      "tumor_transcript_id": "ENST00000568943.6",
+      "top_cohort": "Neuroblastoma :: NBL, MYCN non-amplified",
+      "all_positive_cancer_groups": "Neuroblastoma",
+      "tumor_prev_ge5": 0.6842,
+      "polyA_verified": true,
+      "dual_vital32_max_p95": 1.1075,
+      "dev_postnatal_safe": true,
+      "primary_unique_segment": {
+        "start": 283,
+        "end": 306,
+        "length": 24,
+        "sequence": "TLPGASNGINAYLHIDFYRLKEAT",
+        "diff_type": "extracellular_domain_2"
+      },
+      "all_extracellular_domain_evals": [
+        {
+          "span": "283-306",
+          "len": 24,
+          "mean_rsa": 0.3432,
+          "mean_sasa_6p0": 78.3,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 93.57,
+          "n_glycans_10A": 0,
+          "pass_3d": true
+        },
+        {
+          "span": "167-233",
+          "len": 67,
+          "mean_rsa": 0.3122,
+          "mean_sasa_6p0": 63.7,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 82.38,
+          "n_glycans_10A": 3,
+          "pass_3d": true
+        },
+        {
+          "span": "363-402",
+          "len": 40,
+          "mean_rsa": 0.1898,
+          "mean_sasa_6p0": 19.4,
+          "scfv_clash_atoms": 16,
+          "mean_plddt": 84.12,
+          "n_glycans_10A": 1,
+          "pass_3d": false
+        }
+      ],
+      "optimal_15aa_immunogen_epitope": {
+        "start": 292,
+        "end": 306,
+        "sequence": "NAYLHIDFYRLKEAT",
+        "mean_rsa": 0.3781,
+        "mean_plddt": 92.74,
+        "mean_sasa_6p0_A2": 91.66,
+        "min_glycan_dist_A": 23.11
+      },
+      "structure_origin": "alphafold_db_v4:P23975",
+      "structure_path": "external_cache/afdb_cache/AF-P23975-F1.cif",
+      "surface_3d": {
+        "mapped_3d_residues": 24,
+        "total_segment_residues": 24,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 68.03,
+        "mean_rsa": 0.3432,
+        "median_rsa": 0.3453,
+        "max_rsa": 0.6898,
+        "n_residues_rsa_ge_025": 16,
+        "fraction_rsa_ge_025": 0.6667,
+        "longest_exposed_patch_rsa_ge_025": 7,
+        "mean_sasa_6p0_cdr_probe_A2": 78.3,
+        "scfv_outward_sphere_clash_atoms": 0,
+        "steric_accessible_scfv": true,
+        "mean_plddt": 93.57,
+        "median_plddt": 94.0,
+        "min_plddt": 85.75,
+        "fraction_plddt_ge_70": 1.0,
+        "disordered_loop_flag": false,
+        "glycan_sites_in_unique_segment": [],
+        "n_glycan_motifs_within_10A": 0,
+        "glycans_within_10A": [],
+        "min_glycan_distance_A": 17.81,
+        "unshielded_residue_count_gt_10A": 24,
+        "fraction_unshielded_gt_10A": 1.0,
+        "glycan_shielded_warning": false,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": 3.86,
+        "pass_3d_surface_gate": true,
+        "surface_rejection_reasons": []
+      },
+      "pass_ectodomain_surface_gate": true,
+      "rejection_reasons": []
+    },
+    {
+      "candidate_id": "A2_UGT3A2_ENST00000513300.5",
+      "track": "A2_novel_surfaceome",
+      "gene_symbol": "UGT3A2",
+      "uniprot_accession": "Q3SY77",
+      "tumor_transcript_id": "ENST00000513300.5",
+      "top_cohort": "Ewing sarcoma",
+      "all_positive_cancer_groups": "Ewing sarcoma",
+      "tumor_prev_ge5": 0.4167,
+      "polyA_verified": false,
+      "dual_vital32_max_p95": 0.12,
+      "dev_postnatal_safe": true,
+      "primary_unique_segment": {
+        "start": 53,
+        "end": 449,
+        "length": 397,
+        "sequence": "REFKKSFDFFLEETLGGRGKFENLLNVLEYLALQCSHFLNRKDIMDSLKNENFDMVIVETFDYCPFLIAEKLGKPFVAILSTSFGSLEFGLPIPLSYVPVFRSLLTDHMDFWGRVKNFLMFFSFCRRQQHMQSTFDNTIKEHFTEGSRPVLSHLLLKAELWFINSDFAFDFARPLLPNTVYVGGLMEKPIKPVPQDLENFIAKFGDSGFVLVTLGSMVNTCQNPEIFKEMNNAFAHLPQGVIWKCQCSHWPKDVHLAANVKIVDWLPQSDLLAHPSIRLFVTHGGQNSIMEAIQHGVPMVGIPLFGDQPENMVRVEAKKFGVSIQLKKLKAETLALKMKQIMEDKRYKSAAVAASVILRSHPLSPTQRLVGWIDHVLQTGGATHLKPYVFQQPWHEQ",
+        "diff_type": "extracellular_domain_1"
+      },
+      "all_extracellular_domain_evals": [
+        {
+          "span": "53-449",
+          "len": 397,
+          "mean_rsa": 0.2558,
+          "mean_sasa_6p0": 47.3,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 93.06,
+          "n_glycans_10A": 0,
+          "pass_3d": true
+        }
+      ],
+      "optimal_15aa_immunogen_epitope": {
+        "start": 92,
+        "end": 106,
+        "sequence": "NRKDIMDSLKNENFD",
+        "mean_rsa": 0.4384,
+        "mean_plddt": 95.87,
+        "mean_sasa_6p0_A2": 124.76,
+        "min_glycan_dist_A": null
+      },
+      "structure_origin": "colab_t4_esmfold_v1:crop_53_452",
+      "structure_path": "external_cache/colab_esmfold/A2_UGT3A2_ENST00000513300.5.pdb",
+      "surface_3d": {
+        "mapped_3d_residues": 397,
+        "total_segment_residues": 397,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 51.7,
+        "mean_rsa": 0.2558,
+        "median_rsa": 0.1983,
+        "max_rsa": 0.8848,
+        "n_residues_rsa_ge_025": 173,
+        "fraction_rsa_ge_025": 0.4358,
+        "longest_exposed_patch_rsa_ge_025": 7,
+        "mean_sasa_6p0_cdr_probe_A2": 47.3,
+        "scfv_outward_sphere_clash_atoms": 0,
+        "steric_accessible_scfv": true,
+        "mean_plddt": 93.06,
+        "median_plddt": 96.0,
+        "min_plddt": 62.0,
+        "fraction_plddt_ge_70": 0.9824,
+        "disordered_loop_flag": false,
+        "glycan_sites_in_unique_segment": [],
+        "n_glycan_motifs_within_10A": 0,
+        "glycans_within_10A": [],
+        "min_glycan_distance_A": null,
+        "unshielded_residue_count_gt_10A": 397,
+        "fraction_unshielded_gt_10A": 1.0,
+        "glycan_shielded_warning": false,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": 3.81,
+        "pass_3d_surface_gate": true,
+        "surface_rejection_reasons": []
+      },
+      "pass_ectodomain_surface_gate": true,
+      "rejection_reasons": [],
+      "isoform_unique_segment_eval": {
+        "primary_unique_segment": {
+          "start": 26,
+          "end": 37,
+          "length": 12,
+          "sequence": "LTISTVDFKKEE",
+          "diff_type": "junction_skip",
+          "junction_left_pos": 31,
+          "junction_right_pos": 32,
+          "ref_skipped_len": 34,
+          "exact_present_in_normal": false,
+          "has_canonical_8mer_overlap": false,
+          "canonical_8mer_overlap_frac": 0.0
+        },
+        "topology": {
+          "dominant_topology": "extracellular",
+          "extracellular_fraction": 1.0,
+          "cytoplasmic_fraction": 0.0,
+          "signal_peptide_fraction": 0.0,
+          "transmembrane_fraction": 0.0,
+          "lumenal_fraction": 0.0,
+          "boundary_ambiguous_fraction": 0.0,
+          "class_counts": {
+            "extracellular": 12
+          },
+          "tm_helices_canonical": 1,
+          "tm_helices_retained_tumor": 1,
+          "tm_helices_lost_upstream": 0,
+          "topology_inverted_odd_tm_loss": false,
+          "retained_tm_intervals_tumor": [
+            {
+              "canonical_start": 484,
+              "canonical_end": 504,
+              "tumor_start": 450,
+              "tumor_end": 470,
+              "fraction_retained": 1.0
+            }
+          ],
+          "retains_gpi_anchor": false,
+          "retains_membrane_anchor": true,
+          "pass_topology_gate": true,
+          "topology_rejection_reasons": []
+        },
+        "surface_3d": {
+          "mapped_3d_residues": 0,
+          "total_segment_residues": 12,
+          "segment_3d_identity_fraction": 0.0,
+          "pass_3d_surface_gate": false,
+          "surface_rejection_reasons": [
+            "SEGMENT_NOT_PRESENT_OR_MISMATCHED_IN_3D_STRUCTURE"
+          ]
+        },
+        "pass_unique_isoform_gate": false,
+        "rejection_reasons": [
+          "SEGMENT_NOT_PRESENT_OR_MISMATCHED_IN_3D_STRUCTURE"
+        ]
+      }
+    },
+    {
+      "candidate_id": "A2_TAS2R30_ENST00000539585.1",
+      "track": "A2_novel_surfaceome",
+      "gene_symbol": "TAS2R30",
+      "uniprot_accession": "P59541",
+      "tumor_transcript_id": "ENST00000539585.1",
+      "top_cohort": "Ganglioneuroblastoma :: NBL, MYCN amplified",
+      "all_positive_cancer_groups": "",
+      "tumor_prev_ge5": 0.25,
+      "polyA_verified": false,
+      "dual_vital32_max_p95": 0.2875,
+      "dev_postnatal_safe": true,
+      "primary_unique_segment": {
+        "start": 148,
+        "end": 178,
+        "length": 31,
+        "sequence": "NMDETVWTKEYEGNVTWKIKLRSAMYHSNMT",
+        "diff_type": "extracellular_domain_2"
+      },
+      "all_extracellular_domain_evals": [
+        {
+          "span": "148-178",
+          "len": 31,
+          "mean_rsa": 0.4503,
+          "mean_sasa_6p0": 104.53,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 67.83,
+          "n_glycans_10A": 2,
+          "pass_3d": true
+        },
+        {
+          "span": "68-86",
+          "len": 19,
+          "mean_rsa": 0.3792,
+          "mean_sasa_6p0": 64.76,
+          "scfv_clash_atoms": 0,
+          "mean_plddt": 75.59,
+          "n_glycans_10A": 1,
+          "pass_3d": true
+        }
+      ],
+      "optimal_15aa_immunogen_epitope": null,
+      "structure_origin": "alphafold_db_v4:P59541",
+      "structure_path": "external_cache/afdb_cache/AF-P59541-F1.cif",
+      "surface_3d": {
+        "mapped_3d_residues": 31,
+        "total_segment_residues": 31,
+        "segment_3d_identity_fraction": 1.0,
+        "mean_sasa_1p4_A2": 94.86,
+        "mean_rsa": 0.4503,
+        "median_rsa": 0.444,
+        "max_rsa": 0.8219,
+        "n_residues_rsa_ge_025": 27,
+        "fraction_rsa_ge_025": 0.871,
+        "longest_exposed_patch_rsa_ge_025": 20,
+        "mean_sasa_6p0_cdr_probe_A2": 104.53,
+        "scfv_outward_sphere_clash_atoms": 0,
+        "steric_accessible_scfv": true,
+        "mean_plddt": 67.83,
+        "median_plddt": 69.19,
+        "min_plddt": 51.28,
+        "fraction_plddt_ge_70": 0.4516,
+        "disordered_loop_flag": false,
+        "glycan_sites_in_unique_segment": [
+          161,
+          176
+        ],
+        "n_glycan_motifs_within_10A": 2,
+        "glycans_within_10A": [
+          {
+            "tumor_asn_pos": 161,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          },
+          {
+            "tumor_asn_pos": 176,
+            "distance_A": 0.0,
+            "inside_unique_segment": true
+          }
+        ],
+        "min_glycan_distance_A": 0.0,
+        "unshielded_residue_count_gt_10A": 14,
+        "fraction_unshielded_gt_10A": 0.4516,
+        "glycan_shielded_warning": true,
+        "glycan_occluded_hard_reject": false,
+        "min_distance_to_tm_helix_A": 3.82,
+        "pass_3d_surface_gate": true,
+        "surface_rejection_reasons": []
+      },
+      "pass_ectodomain_surface_gate": true,
+      "rejection_reasons": []
+    }
+  ]
+}

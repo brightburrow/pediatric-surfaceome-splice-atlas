@@ -1,0 +1,939 @@
+{
+  "generated_utc": "2026-12-28T08:26:57Z",
+  "species": "human (default)",
+  "assembly": "GRCh38 (default)",
+  "source": "Ensembl REST API via ensembl_api.py wrapper",
+  "license_notice": "Ensembl REST terms: https://useast.ensembl.org/index.html and https://github.com/Ensembl/ensembl-rest/wiki",
+  "targets": [
+    {
+      "gene_symbol": "ADGRG2",
+      "ensembl_gene_id": "ENSG00000173698",
+      "ensembl_gene_version": 20,
+      "genome_build": "GRCh38",
+      "chromosome": "chrX",
+      "strand": "-",
+      "ensembl_verified": true,
+      "ensembl_release": 113,
+      "tumor_transcript_id_gencode_v39": "ENST00000354791.7",
+      "tumor_transcript_id_ensembl_live": "ENST00000354791.8",
+      "tumor_protein_id": "ENSP00000346845",
+      "tumor_aa_length": 898,
+      "tumor_n_exons": 25,
+      "tumor_tx_start": 18989307,
+      "tumor_tx_end": 19122642,
+      "mane_select_transcript_id": "ENST00000379869.8",
+      "mane_select_refseq": "NM_001079858.3",
+      "is_tumor_mane_select": false,
+      "reference_compared_transcript_id": "ENST00000379869.8",
+      "unique_tumor_splice_junctions_grch38": [
+        "chrX:19037490-19040189",
+        "chrX:19031037-19035942",
+        "chrX:19006265-19009626"
+      ],
+      "skipped_canonical_exons_grch38": [
+        {
+          "start": 19007235,
+          "end": 19007357,
+          "exon_id": "ENSE00001780835",
+          "len_bp": 123
+        },
+        {
+          "start": 19007980,
+          "end": 19008123,
+          "exon_id": "ENSE00001603100",
+          "len_bp": 144
+        },
+        {
+          "start": 19033613,
+          "end": 19033654,
+          "exon_id": "ENSE00001309691",
+          "len_bp": 42
+        },
+        {
+          "start": 19037589,
+          "end": 19037636,
+          "exon_id": "ENSE00001482777",
+          "len_bp": 48
+        },
+        {
+          "start": 19122442,
+          "end": 19122468,
+          "exon_id": "ENSE00003846715",
+          "len_bp": 27
+        }
+      ],
+      "tumor_specific_exons_grch38": [
+        {
+          "start": 19122442,
+          "end": 19122642,
+          "exon_id": "ENSE00004779960",
+          "len_bp": 201
+        }
+      ],
+      "gencode_v39_vs_ensembl_live_exon_overlap": "23/25",
+      "gencode_v39_vs_ensembl_live_all_junctions_identical": true,
+      "tumor_exons_grch38": [
+        {
+          "exon_id": "ENSE00004779961",
+          "start": 18989307,
+          "end": 18991048
+        },
+        {
+          "exon_id": "ENSE00001597688",
+          "start": 18994896,
+          "end": 18995048
+        },
+        {
+          "exon_id": "ENSE00001799993",
+          "start": 18996051,
+          "end": 18996152
+        },
+        {
+          "exon_id": "ENSE00001643995",
+          "start": 18998996,
+          "end": 18999279
+        },
+        {
+          "exon_id": "ENSE00001654299",
+          "start": 18999861,
+          "end": 18999960
+        },
+        {
+          "exon_id": "ENSE00001635524",
+          "start": 19002846,
+          "end": 19003114
+        },
+        {
+          "exon_id": "ENSE00001775456",
+          "start": 19004758,
+          "end": 19004879
+        },
+        {
+          "exon_id": "ENSE00001699907",
+          "start": 19006002,
+          "end": 19006105
+        },
+        {
+          "exon_id": "ENSE00001633690",
+          "start": 19006220,
+          "end": 19006265
+        },
+        {
+          "exon_id": "ENSE00001618383",
+          "start": 19009626,
+          "end": 19009782
+        },
+        {
+          "exon_id": "ENSE00001721711",
+          "start": 19010613,
+          "end": 19010778
+        },
+        {
+          "exon_id": "ENSE00001793720",
+          "start": 19013686,
+          "end": 19014074
+        },
+        {
+          "exon_id": "ENSE00001625348",
+          "start": 19019599,
+          "end": 19019665
+        },
+        {
+          "exon_id": "ENSE00003612012",
+          "start": 19021104,
+          "end": 19021198
+        },
+        {
+          "exon_id": "ENSE00003608635",
+          "start": 19023416,
+          "end": 19023453
+        },
+        {
+          "exon_id": "ENSE00003493785",
+          "start": 19023909,
+          "end": 19023948
+        },
+        {
+          "exon_id": "ENSE00003617702",
+          "start": 19027219,
+          "end": 19027274
+        },
+        {
+          "exon_id": "ENSE00003674492",
+          "start": 19028183,
+          "end": 19028238
+        },
+        {
+          "exon_id": "ENSE00001231843",
+          "start": 19030984,
+          "end": 19031037
+        },
+        {
+          "exon_id": "ENSE00001313815",
+          "start": 19035942,
+          "end": 19035977
+        },
+        {
+          "exon_id": "ENSE00001231797",
+          "start": 19037467,
+          "end": 19037490
+        },
+        {
+          "exon_id": "ENSE00001231812",
+          "start": 19040189,
+          "end": 19040224
+        },
+        {
+          "exon_id": "ENSE00001231821",
+          "start": 19068717,
+          "end": 19068835
+        },
+        {
+          "exon_id": "ENSE00001370737",
+          "start": 19082702,
+          "end": 19082746
+        },
+        {
+          "exon_id": "ENSE00004779960",
+          "start": 19122442,
+          "end": 19122642
+        }
+      ]
+    },
+    {
+      "gene_symbol": "DCC",
+      "ensembl_gene_id": "ENSG00000187323",
+      "ensembl_gene_version": 13,
+      "genome_build": "GRCh38",
+      "chromosome": "chr18",
+      "strand": "+",
+      "ensembl_verified": true,
+      "ensembl_release": 113,
+      "tumor_transcript_id_gencode_v39": "ENST00000581580.5",
+      "tumor_transcript_id_ensembl_live": "ENST00000581580.6",
+      "tumor_protein_id": "ENSP00000464582",
+      "tumor_aa_length": 1076,
+      "tumor_n_exons": 27,
+      "tumor_tx_start": 52934772,
+      "tumor_tx_end": 53535899,
+      "mane_select_transcript_id": "ENST00000442544.7",
+      "mane_select_refseq": "NM_005215.4",
+      "is_tumor_mane_select": false,
+      "reference_compared_transcript_id": "ENST00000442544.7",
+      "unique_tumor_splice_junctions_grch38": [
+        "chr18:52934890-52965031",
+        "chr18:52965126-53063305",
+        "chr18:53386138-53391715",
+        "chr18:53486952-53499298",
+        "chr18:53526759-53530347",
+        "chr18:53530416-53530564"
+      ],
+      "skipped_canonical_exons_grch38": [
+        {
+          "start": 52340197,
+          "end": 52340878,
+          "exon_id": "ENSE00001322608",
+          "len_bp": 682
+        },
+        {
+          "start": 52752054,
+          "end": 52752374,
+          "exon_id": "ENSE00001311322",
+          "len_bp": 321
+        },
+        {
+          "start": 52906044,
+          "end": 52906328,
+          "exon_id": "ENSE00003734028",
+          "len_bp": 285
+        },
+        {
+          "start": 52923707,
+          "end": 52923857,
+          "exon_id": "ENSE00001129712",
+          "len_bp": 151
+        },
+        {
+          "start": 52925234,
+          "end": 52925370,
+          "exon_id": "ENSE00003535823",
+          "len_bp": 137
+        },
+        {
+          "start": 53391655,
+          "end": 53391887,
+          "exon_id": "ENSE00001128938",
+          "len_bp": 233
+        },
+        {
+          "start": 53486797,
+          "end": 53486958,
+          "exon_id": "ENSE00001128881",
+          "len_bp": 162
+        }
+      ],
+      "tumor_specific_exons_grch38": [
+        {
+          "start": 52934772,
+          "end": 52934890,
+          "exon_id": "ENSE00002690199",
+          "len_bp": 119
+        },
+        {
+          "start": 52965031,
+          "end": 52965126,
+          "exon_id": "ENSE00002732751",
+          "len_bp": 96
+        },
+        {
+          "start": 53391715,
+          "end": 53391887,
+          "exon_id": "ENSE00001789649",
+          "len_bp": 173
+        },
+        {
+          "start": 53486797,
+          "end": 53486952,
+          "exon_id": "ENSE00002715814",
+          "len_bp": 156
+        },
+        {
+          "start": 53530347,
+          "end": 53530416,
+          "exon_id": "ENSE00002699390",
+          "len_bp": 70
+        }
+      ],
+      "gencode_v39_vs_ensembl_live_exon_overlap": "26/27",
+      "gencode_v39_vs_ensembl_live_all_junctions_identical": true,
+      "tumor_exons_grch38": [
+        {
+          "exon_id": "ENSE00002690199",
+          "start": 52934772,
+          "end": 52934890
+        },
+        {
+          "exon_id": "ENSE00002732751",
+          "start": 52965031,
+          "end": 52965126
+        },
+        {
+          "exon_id": "ENSE00003677428",
+          "start": 53063305,
+          "end": 53063459
+        },
+        {
+          "exon_id": "ENSE00003489697",
+          "start": 53066046,
+          "end": 53066166
+        },
+        {
+          "exon_id": "ENSE00001314237",
+          "start": 53157356,
+          "end": 53157512
+        },
+        {
+          "exon_id": "ENSE00001128990",
+          "start": 53178962,
+          "end": 53179116
+        },
+        {
+          "exon_id": "ENSE00001128981",
+          "start": 53205216,
+          "end": 53205364
+        },
+        {
+          "exon_id": "ENSE00001128975",
+          "start": 53207679,
+          "end": 53207817
+        },
+        {
+          "exon_id": "ENSE00001344756",
+          "start": 53215548,
+          "end": 53215597
+        },
+        {
+          "exon_id": "ENSE00001128958",
+          "start": 53305578,
+          "end": 53305719
+        },
+        {
+          "exon_id": "ENSE00001326743",
+          "start": 53322047,
+          "end": 53322157
+        },
+        {
+          "exon_id": "ENSE00001128947",
+          "start": 53339713,
+          "end": 53339907
+        },
+        {
+          "exon_id": "ENSE00001128943",
+          "start": 53386043,
+          "end": 53386138
+        },
+        {
+          "exon_id": "ENSE00001789649",
+          "start": 53391715,
+          "end": 53391887
+        },
+        {
+          "exon_id": "ENSE00003467698",
+          "start": 53397308,
+          "end": 53397446
+        },
+        {
+          "exon_id": "ENSE00003676694",
+          "start": 53402786,
+          "end": 53402893
+        },
+        {
+          "exon_id": "ENSE00003675049",
+          "start": 53410452,
+          "end": 53410646
+        },
+        {
+          "exon_id": "ENSE00001128911",
+          "start": 53416124,
+          "end": 53416156
+        },
+        {
+          "exon_id": "ENSE00001128905",
+          "start": 53435144,
+          "end": 53435209
+        },
+        {
+          "exon_id": "ENSE00001128898",
+          "start": 53450500,
+          "end": 53450662
+        },
+        {
+          "exon_id": "ENSE00001128891",
+          "start": 53459232,
+          "end": 53459458
+        },
+        {
+          "exon_id": "ENSE00001128886",
+          "start": 53467894,
+          "end": 53468010
+        },
+        {
+          "exon_id": "ENSE00002715814",
+          "start": 53486797,
+          "end": 53486952
+        },
+        {
+          "exon_id": "ENSE00001128875",
+          "start": 53499298,
+          "end": 53499510
+        },
+        {
+          "exon_id": "ENSE00001128867",
+          "start": 53526617,
+          "end": 53526759
+        },
+        {
+          "exon_id": "ENSE00002699390",
+          "start": 53530347,
+          "end": 53530416
+        },
+        {
+          "exon_id": "ENSE00004779081",
+          "start": 53530564,
+          "end": 53535899
+        }
+      ]
+    },
+    {
+      "gene_symbol": "CHRNA9",
+      "ensembl_gene_id": "ENSG00000174343",
+      "ensembl_gene_version": 7,
+      "genome_build": "GRCh38",
+      "chromosome": "chr4",
+      "strand": "+",
+      "ensembl_verified": true,
+      "ensembl_release": 113,
+      "tumor_transcript_id_gencode_v39": "ENST00000310169.3",
+      "tumor_transcript_id_ensembl_live": "ENST00000310169.3",
+      "tumor_protein_id": "ENSP00000312663",
+      "tumor_aa_length": 479,
+      "tumor_n_exons": 5,
+      "tumor_tx_start": 40335333,
+      "tumor_tx_end": 40355217,
+      "mane_select_transcript_id": "ENST00000310169.3",
+      "mane_select_refseq": "NM_017581.4",
+      "is_tumor_mane_select": true,
+      "reference_compared_transcript_id": "ENST00000310169.3",
+      "unique_tumor_splice_junctions_grch38": [],
+      "skipped_canonical_exons_grch38": [],
+      "tumor_specific_exons_grch38": [],
+      "gencode_v39_vs_ensembl_live_exon_overlap": "5/5",
+      "gencode_v39_vs_ensembl_live_all_junctions_identical": true,
+      "tumor_exons_grch38": [
+        {
+          "exon_id": "ENSE00001205499",
+          "start": 40335333,
+          "end": 40335531
+        },
+        {
+          "exon_id": "ENSE00001205488",
+          "start": 40335827,
+          "end": 40335972
+        },
+        {
+          "exon_id": "ENSE00001205482",
+          "start": 40337210,
+          "end": 40337364
+        },
+        {
+          "exon_id": "ENSE00001205478",
+          "start": 40348882,
+          "end": 40349414
+        },
+        {
+          "exon_id": "ENSE00001205492",
+          "start": 40353979,
+          "end": 40355217
+        }
+      ]
+    },
+    {
+      "gene_symbol": "PANX3",
+      "ensembl_gene_id": "ENSG00000154143",
+      "ensembl_gene_version": 3,
+      "genome_build": "GRCh38",
+      "chromosome": "chr11",
+      "strand": "+",
+      "ensembl_verified": true,
+      "ensembl_release": 113,
+      "tumor_transcript_id_gencode_v39": "ENST00000284288.3",
+      "tumor_transcript_id_ensembl_live": "ENST00000284288.3",
+      "tumor_protein_id": "ENSP00000284288",
+      "tumor_aa_length": 392,
+      "tumor_n_exons": 4,
+      "tumor_tx_start": 124611428,
+      "tumor_tx_end": 124620356,
+      "mane_select_transcript_id": "ENST00000284288.3",
+      "mane_select_refseq": "NM_052959.3",
+      "is_tumor_mane_select": true,
+      "reference_compared_transcript_id": "ENST00000284288.3",
+      "unique_tumor_splice_junctions_grch38": [],
+      "skipped_canonical_exons_grch38": [],
+      "tumor_specific_exons_grch38": [],
+      "gencode_v39_vs_ensembl_live_exon_overlap": "4/4",
+      "gencode_v39_vs_ensembl_live_all_junctions_identical": true,
+      "tumor_exons_grch38": [
+        {
+          "exon_id": "ENSE00001014269",
+          "start": 124611428,
+          "end": 124611737
+        },
+        {
+          "exon_id": "ENSE00001014267",
+          "start": 124612980,
+          "end": 124613122
+        },
+        {
+          "exon_id": "ENSE00001014268",
+          "start": 124617274,
+          "end": 124617488
+        },
+        {
+          "exon_id": "ENSE00001014266",
+          "start": 124619296,
+          "end": 124620356
+        }
+      ]
+    },
+    {
+      "gene_symbol": "PAX7",
+      "ensembl_gene_id": "ENSG00000009709",
+      "ensembl_gene_version": 15,
+      "genome_build": "GRCh38",
+      "chromosome": "chr1",
+      "strand": "+",
+      "ensembl_verified": true,
+      "ensembl_release": 113,
+      "tumor_transcript_id_gencode_v39": "ENST00000400661.3",
+      "tumor_transcript_id_ensembl_live": "ENST00000400661.4",
+      "tumor_protein_id": "ENSP00000383502",
+      "tumor_aa_length": 518,
+      "tumor_n_exons": 8,
+      "tumor_tx_start": 18630846,
+      "tumor_tx_end": 18736102,
+      "mane_select_transcript_id": "ENST00000420770.7",
+      "mane_select_refseq": "NM_001135254.2",
+      "is_tumor_mane_select": false,
+      "reference_compared_transcript_id": "ENST00000420770.7",
+      "unique_tumor_splice_junctions_grch38": [
+        "chr1:18635240-18636243"
+      ],
+      "skipped_canonical_exons_grch38": [
+        {
+          "start": 18636237,
+          "end": 18636371,
+          "exon_id": "ENSE00000753998",
+          "len_bp": 135
+        },
+        {
+          "start": 18735632,
+          "end": 18735878,
+          "exon_id": "ENSE00001544125",
+          "len_bp": 247
+        },
+        {
+          "start": 18744814,
+          "end": 18748866,
+          "exon_id": "ENSE00001544124",
+          "len_bp": 4053
+        }
+      ],
+      "tumor_specific_exons_grch38": [
+        {
+          "start": 18636243,
+          "end": 18636371,
+          "exon_id": "ENSE00001801210",
+          "len_bp": 129
+        },
+        {
+          "start": 18735632,
+          "end": 18736102,
+          "exon_id": "ENSE00001160335",
+          "len_bp": 471
+        }
+      ],
+      "gencode_v39_vs_ensembl_live_exon_overlap": "7/8",
+      "gencode_v39_vs_ensembl_live_all_junctions_identical": true,
+      "tumor_exons_grch38": [
+        {
+          "exon_id": "ENSE00002079264",
+          "start": 18630846,
+          "end": 18631688
+        },
+        {
+          "exon_id": "ENSE00000753995",
+          "start": 18634303,
+          "end": 18634538
+        },
+        {
+          "exon_id": "ENSE00000753996",
+          "start": 18635111,
+          "end": 18635240
+        },
+        {
+          "exon_id": "ENSE00001801210",
+          "start": 18636243,
+          "end": 18636371
+        },
+        {
+          "exon_id": "ENSE00000753999",
+          "start": 18691754,
+          "end": 18691953
+        },
+        {
+          "exon_id": "ENSE00000754000",
+          "start": 18700653,
+          "end": 18700818
+        },
+        {
+          "exon_id": "ENSE00000754001",
+          "start": 18703094,
+          "end": 18703296
+        },
+        {
+          "exon_id": "ENSE00001160335",
+          "start": 18735632,
+          "end": 18736102
+        }
+      ]
+    },
+    {
+      "gene_symbol": "AMELX",
+      "ensembl_gene_id": "ENSG00000125363",
+      "ensembl_gene_version": 14,
+      "genome_build": "GRCh38",
+      "chromosome": "chrX",
+      "strand": "+",
+      "ensembl_verified": true,
+      "ensembl_release": 113,
+      "tumor_transcript_id_gencode_v39": "ENST00000348912.4",
+      "tumor_transcript_id_ensembl_live": "ENST00000348912.5",
+      "tumor_protein_id": "ENSP00000335312",
+      "tumor_aa_length": 175,
+      "tumor_n_exons": 5,
+      "tumor_tx_start": 11293413,
+      "tumor_tx_end": 11300761,
+      "mane_select_transcript_id": "ENST00000380714.7",
+      "mane_select_refseq": "NM_001142.2",
+      "is_tumor_mane_select": false,
+      "reference_compared_transcript_id": "ENST00000380714.7",
+      "unique_tumor_splice_junctions_grch38": [
+        "chrX:11294842-11298236"
+      ],
+      "skipped_canonical_exons_grch38": [
+        {
+          "start": 11296779,
+          "end": 11296826,
+          "exon_id": "ENSE00001666420",
+          "len_bp": 48
+        }
+      ],
+      "tumor_specific_exons_grch38": [],
+      "gencode_v39_vs_ensembl_live_exon_overlap": "4/5",
+      "gencode_v39_vs_ensembl_live_all_junctions_identical": true,
+      "tumor_exons_grch38": [
+        {
+          "exon_id": "ENSE00001027499",
+          "start": 11293413,
+          "end": 11293468
+        },
+        {
+          "exon_id": "ENSE00001752221",
+          "start": 11294777,
+          "end": 11294842
+        },
+        {
+          "exon_id": "ENSE00000854583",
+          "start": 11298236,
+          "end": 11298277
+        },
+        {
+          "exon_id": "ENSE00001695103",
+          "start": 11298548,
+          "end": 11298973
+        },
+        {
+          "exon_id": "ENSE00001956938",
+          "start": 11300607,
+          "end": 11300761
+        }
+      ]
+    },
+    {
+      "gene_symbol": "FGF8",
+      "ensembl_gene_id": "ENSG00000107831",
+      "ensembl_gene_version": 15,
+      "genome_build": "GRCh38",
+      "chromosome": "chr10",
+      "strand": "-",
+      "ensembl_verified": true,
+      "ensembl_release": 113,
+      "tumor_transcript_id_gencode_v39": "ENST00000346714.7",
+      "tumor_transcript_id_ensembl_live": "ENST00000346714.8",
+      "tumor_protein_id": "ENSP00000344306",
+      "tumor_aa_length": 204,
+      "tumor_n_exons": 5,
+      "tumor_tx_start": 101769817,
+      "tumor_tx_end": 101776361,
+      "mane_select_transcript_id": "ENST00000320185.7",
+      "mane_select_refseq": "NM_033163.5",
+      "is_tumor_mane_select": false,
+      "reference_compared_transcript_id": "ENST00000320185.7",
+      "unique_tumor_splice_junctions_grch38": [
+        "chr10:101774879-101775740"
+      ],
+      "skipped_canonical_exons_grch38": [
+        {
+          "start": 101770109,
+          "end": 101770619,
+          "exon_id": "ENSE00003722786",
+          "len_bp": 511
+        },
+        {
+          "start": 101774732,
+          "end": 101774912,
+          "exon_id": "ENSE00003572448",
+          "len_bp": 181
+        },
+        {
+          "start": 101775130,
+          "end": 101775216,
+          "exon_id": "ENSE00000721888",
+          "len_bp": 87
+        },
+        {
+          "start": 101775869,
+          "end": 101776114,
+          "exon_id": "ENSE00003664237",
+          "len_bp": 246
+        }
+      ],
+      "tumor_specific_exons_grch38": [
+        {
+          "start": 101769817,
+          "end": 101770619,
+          "exon_id": "ENSE00004787265",
+          "len_bp": 803
+        },
+        {
+          "start": 101774732,
+          "end": 101774879,
+          "exon_id": "ENSE00003513350",
+          "len_bp": 148
+        },
+        {
+          "start": 101775869,
+          "end": 101776361,
+          "exon_id": "ENSE00004787266",
+          "len_bp": 493
+        }
+      ],
+      "gencode_v39_vs_ensembl_live_exon_overlap": "3/5",
+      "gencode_v39_vs_ensembl_live_all_junctions_identical": true,
+      "tumor_exons_grch38": [
+        {
+          "exon_id": "ENSE00004787265",
+          "start": 101769817,
+          "end": 101770619
+        },
+        {
+          "exon_id": "ENSE00003508711",
+          "start": 101771463,
+          "end": 101771569
+        },
+        {
+          "exon_id": "ENSE00003513350",
+          "start": 101774732,
+          "end": 101774879
+        },
+        {
+          "exon_id": "ENSE00001137548",
+          "start": 101775740,
+          "end": 101775776
+        },
+        {
+          "exon_id": "ENSE00004787266",
+          "start": 101775869,
+          "end": 101776361
+        }
+      ]
+    },
+    {
+      "gene_symbol": "MAK",
+      "ensembl_gene_id": "ENSG00000111837",
+      "ensembl_gene_version": 12,
+      "genome_build": "GRCh38",
+      "chromosome": "chr6",
+      "strand": "-",
+      "ensembl_verified": true,
+      "ensembl_release": 113,
+      "tumor_transcript_id_gencode_v39": "ENST00000354489.7",
+      "tumor_transcript_id_ensembl_live": "ENST00000354489.7",
+      "tumor_protein_id": "ENSP00000346484",
+      "tumor_aa_length": 648,
+      "tumor_n_exons": 15,
+      "tumor_tx_start": 10762723,
+      "tumor_tx_end": 10838539,
+      "mane_select_transcript_id": "ENST00000354489.7",
+      "mane_select_refseq": "NM_001242957.3",
+      "is_tumor_mane_select": true,
+      "reference_compared_transcript_id": "ENST00000313243.6",
+      "unique_tumor_splice_junctions_grch38": [
+        "chr6:10830877-10838503",
+        "chr6:10773108-10775328",
+        "chr6:10770230-10773034"
+      ],
+      "skipped_canonical_exons_grch38": [
+        {
+          "start": 10838342,
+          "end": 10838495,
+          "exon_id": "ENSE00001481374",
+          "len_bp": 154
+        }
+      ],
+      "tumor_specific_exons_grch38": [
+        {
+          "start": 10773034,
+          "end": 10773108,
+          "exon_id": "ENSE00003735391",
+          "len_bp": 75
+        },
+        {
+          "start": 10838503,
+          "end": 10838539,
+          "exon_id": "ENSE00003899854",
+          "len_bp": 37
+        }
+      ],
+      "gencode_v39_vs_ensembl_live_exon_overlap": "15/15",
+      "gencode_v39_vs_ensembl_live_all_junctions_identical": true,
+      "tumor_exons_grch38": [
+        {
+          "exon_id": "ENSE00003702156",
+          "start": 10762723,
+          "end": 10764606
+        },
+        {
+          "exon_id": "ENSE00003699774",
+          "start": 10770111,
+          "end": 10770230
+        },
+        {
+          "exon_id": "ENSE00003735391",
+          "start": 10773034,
+          "end": 10773108
+        },
+        {
+          "exon_id": "ENSE00003700727",
+          "start": 10775328,
+          "end": 10775459
+        },
+        {
+          "exon_id": "ENSE00003698201",
+          "start": 10784424,
+          "end": 10784572
+        },
+        {
+          "exon_id": "ENSE00003700335",
+          "start": 10791675,
+          "end": 10791847
+        },
+        {
+          "exon_id": "ENSE00003712208",
+          "start": 10795998,
+          "end": 10796309
+        },
+        {
+          "exon_id": "ENSE00003701805",
+          "start": 10801892,
+          "end": 10802059
+        },
+        {
+          "exon_id": "ENSE00003695477",
+          "start": 10803720,
+          "end": 10803891
+        },
+        {
+          "exon_id": "ENSE00003699541",
+          "start": 10808810,
+          "end": 10808942
+        },
+        {
+          "exon_id": "ENSE00003699609",
+          "start": 10813644,
+          "end": 10813723
+        },
+        {
+          "exon_id": "ENSE00003694962",
+          "start": 10817850,
+          "end": 10817971
+        },
+        {
+          "exon_id": "ENSE00003697955",
+          "start": 10818886,
+          "end": 10818940
+        },
+        {
+          "exon_id": "ENSE00003696993",
+          "start": 10830548,
+          "end": 10830877
+        },
+        {
+          "exon_id": "ENSE00003899854",
+          "start": 10838503,
+          "end": 10838539
+        }
+      ]
+    }
+  ]
+}

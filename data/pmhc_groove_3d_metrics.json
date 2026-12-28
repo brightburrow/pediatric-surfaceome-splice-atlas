@@ -1,0 +1,756 @@
+{
+  "results": [
+    {
+      "job_id": "PMHC_PAX7_SPTPRASCL_B0702",
+      "gene_symbol": "PAX7",
+      "transcript_id": "ENST00000400661.3",
+      "peptide": "SPTPRASCL",
+      "peptide_len": 9,
+      "allele": "HLA-B*07:02",
+      "imgt_allele": "B*07:02:01:01",
+      "pdb_path": "external_cache/colab_phase3_3d/PMHC_PAX7_SPTPRASCL_B0702.pdb",
+      "groove_mean_plddt": 91.48,
+      "peptide_mean_plddt": 41.67,
+      "p4_p8_mean_plddt": 42.4,
+      "p2_anchor_rsa": 0.7697,
+      "p_omega_anchor_rsa": 0.9803,
+      "mean_anchor_rsa": 0.875,
+      "p4_p8_mean_rsa": 0.6389,
+      "p4_p8_max_rsa": 0.7986,
+      "p4_p8_n_exposed_ge_025": 5,
+      "tcr_to_anchor_rsa_ratio": 0.73,
+      "min_peptide_to_groove_dist_A": 3.54,
+      "n_peptide_atoms_contacting_groove": 3,
+      "docked_in_groove_and_tcr_exposed": false,
+      "per_residue": [
+        {
+          "pos": 1,
+          "aa": "S",
+          "sasa_A2": 155.06,
+          "rsa": 1.0004,
+          "plddt": 42.0,
+          "min_dist_to_groove_A": 9.08,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 2,
+          "aa": "P",
+          "sasa_A2": 122.39,
+          "rsa": 0.7697,
+          "plddt": 35.0,
+          "min_dist_to_groove_A": 9.06,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 3,
+          "aa": "T",
+          "sasa_A2": 118.94,
+          "rsa": 0.6915,
+          "plddt": 39.0,
+          "min_dist_to_groove_A": 8.79,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 4,
+          "aa": "P",
+          "sasa_A2": 119.52,
+          "rsa": 0.7517,
+          "plddt": 40.0,
+          "min_dist_to_groove_A": 5.95,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 5,
+          "aa": "R",
+          "sasa_A2": 218.83,
+          "rsa": 0.7986,
+          "plddt": 45.0,
+          "min_dist_to_groove_A": 7.39,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 6,
+          "aa": "A",
+          "sasa_A2": 87.49,
+          "rsa": 0.6782,
+          "plddt": 45.0,
+          "min_dist_to_groove_A": 4.85,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 7,
+          "aa": "S",
+          "sasa_A2": 95.45,
+          "rsa": 0.6158,
+          "plddt": 40.0,
+          "min_dist_to_groove_A": 5.21,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 8,
+          "aa": "C",
+          "sasa_A2": 58.45,
+          "rsa": 0.35,
+          "plddt": 42.0,
+          "min_dist_to_groove_A": 3.54,
+          "heavy_atoms_contacting_groove_lt_4p5A": 2
+        },
+        {
+          "pos": 9,
+          "aa": "L",
+          "sasa_A2": 197.05,
+          "rsa": 0.9803,
+          "plddt": 47.0,
+          "min_dist_to_groove_A": 4.46,
+          "heavy_atoms_contacting_groove_lt_4p5A": 1
+        }
+      ]
+    },
+    {
+      "job_id": "PMHC_PAX7_CLFMESYKV_A0201",
+      "gene_symbol": "PAX7",
+      "transcript_id": "ENST00000400661.3",
+      "peptide": "CLFMESYKV",
+      "peptide_len": 9,
+      "allele": "HLA-A*02:01",
+      "imgt_allele": "A*02:01:01:01",
+      "pdb_path": "external_cache/colab_phase3_3d/PMHC_PAX7_CLFMESYKV_A0201.pdb",
+      "groove_mean_plddt": 91.73,
+      "peptide_mean_plddt": 42.33,
+      "p4_p8_mean_plddt": 45.2,
+      "p2_anchor_rsa": 0.579,
+      "p_omega_anchor_rsa": 0.7029,
+      "mean_anchor_rsa": 0.6409,
+      "p4_p8_mean_rsa": 0.6085,
+      "p4_p8_max_rsa": 0.759,
+      "p4_p8_n_exposed_ge_025": 5,
+      "tcr_to_anchor_rsa_ratio": 0.95,
+      "min_peptide_to_groove_dist_A": 2.71,
+      "n_peptide_atoms_contacting_groove": 7,
+      "docked_in_groove_and_tcr_exposed": false,
+      "per_residue": [
+        {
+          "pos": 1,
+          "aa": "C",
+          "sasa_A2": 156.63,
+          "rsa": 0.9379,
+          "plddt": 30.0,
+          "min_dist_to_groove_A": 8.02,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 2,
+          "aa": "L",
+          "sasa_A2": 116.38,
+          "rsa": 0.579,
+          "plddt": 40.0,
+          "min_dist_to_groove_A": 3.79,
+          "heavy_atoms_contacting_groove_lt_4p5A": 2
+        },
+        {
+          "pos": 3,
+          "aa": "F",
+          "sasa_A2": 172.18,
+          "rsa": 0.7174,
+          "plddt": 35.0,
+          "min_dist_to_groove_A": 5.05,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 4,
+          "aa": "M",
+          "sasa_A2": 134.4,
+          "rsa": 0.6,
+          "plddt": 42.0,
+          "min_dist_to_groove_A": 3.71,
+          "heavy_atoms_contacting_groove_lt_4p5A": 1
+        },
+        {
+          "pos": 5,
+          "aa": "E",
+          "sasa_A2": 142.71,
+          "rsa": 0.64,
+          "plddt": 42.0,
+          "min_dist_to_groove_A": 6.49,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 6,
+          "aa": "S",
+          "sasa_A2": 83.0,
+          "rsa": 0.5355,
+          "plddt": 43.0,
+          "min_dist_to_groove_A": 8.05,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 7,
+          "aa": "Y",
+          "sasa_A2": 133.63,
+          "rsa": 0.5081,
+          "plddt": 51.0,
+          "min_dist_to_groove_A": 2.71,
+          "heavy_atoms_contacting_groove_lt_4p5A": 3
+        },
+        {
+          "pos": 8,
+          "aa": "K",
+          "sasa_A2": 179.12,
+          "rsa": 0.759,
+          "plddt": 48.0,
+          "min_dist_to_groove_A": 8.02,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 9,
+          "aa": "V",
+          "sasa_A2": 122.31,
+          "rsa": 0.7029,
+          "plddt": 50.0,
+          "min_dist_to_groove_A": 4.1,
+          "heavy_atoms_contacting_groove_lt_4p5A": 1
+        }
+      ]
+    },
+    {
+      "job_id": "PMHC_PAX7_ASCLFMESYK_A1101",
+      "gene_symbol": "PAX7",
+      "transcript_id": "ENST00000400661.3",
+      "peptide": "ASCLFMESYK",
+      "peptide_len": 10,
+      "allele": "HLA-A*11:01",
+      "imgt_allele": "A*11:01:01:01",
+      "pdb_path": "external_cache/colab_phase3_3d/PMHC_PAX7_ASCLFMESYK_A1101.pdb",
+      "groove_mean_plddt": 92.35,
+      "peptide_mean_plddt": 43.2,
+      "p4_p8_mean_plddt": 42.8,
+      "p2_anchor_rsa": 0.6901,
+      "p_omega_anchor_rsa": 0.9705,
+      "mean_anchor_rsa": 0.8303,
+      "p4_p8_mean_rsa": 0.5752,
+      "p4_p8_max_rsa": 0.7683,
+      "p4_p8_n_exposed_ge_025": 5,
+      "tcr_to_anchor_rsa_ratio": 0.69,
+      "min_peptide_to_groove_dist_A": 2.8,
+      "n_peptide_atoms_contacting_groove": 9,
+      "docked_in_groove_and_tcr_exposed": false,
+      "per_residue": [
+        {
+          "pos": 1,
+          "aa": "A",
+          "sasa_A2": 146.45,
+          "rsa": 1.1353,
+          "plddt": 40.0,
+          "min_dist_to_groove_A": 6.65,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 2,
+          "aa": "S",
+          "sasa_A2": 106.96,
+          "rsa": 0.6901,
+          "plddt": 38.0,
+          "min_dist_to_groove_A": 7.19,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 3,
+          "aa": "C",
+          "sasa_A2": 95.48,
+          "rsa": 0.5717,
+          "plddt": 42.0,
+          "min_dist_to_groove_A": 4.01,
+          "heavy_atoms_contacting_groove_lt_4p5A": 1
+        },
+        {
+          "pos": 4,
+          "aa": "L",
+          "sasa_A2": 131.39,
+          "rsa": 0.6537,
+          "plddt": 40.0,
+          "min_dist_to_groove_A": 6.28,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 5,
+          "aa": "F",
+          "sasa_A2": 70.3,
+          "rsa": 0.2929,
+          "plddt": 45.0,
+          "min_dist_to_groove_A": 2.8,
+          "heavy_atoms_contacting_groove_lt_4p5A": 4
+        },
+        {
+          "pos": 6,
+          "aa": "M",
+          "sasa_A2": 172.1,
+          "rsa": 0.7683,
+          "plddt": 43.0,
+          "min_dist_to_groove_A": 5.13,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 7,
+          "aa": "E",
+          "sasa_A2": 132.0,
+          "rsa": 0.5919,
+          "plddt": 41.0,
+          "min_dist_to_groove_A": 9.11,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 8,
+          "aa": "S",
+          "sasa_A2": 88.2,
+          "rsa": 0.5691,
+          "plddt": 45.0,
+          "min_dist_to_groove_A": 6.61,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 9,
+          "aa": "Y",
+          "sasa_A2": 110.49,
+          "rsa": 0.4201,
+          "plddt": 51.0,
+          "min_dist_to_groove_A": 3.47,
+          "heavy_atoms_contacting_groove_lt_4p5A": 4
+        },
+        {
+          "pos": 10,
+          "aa": "K",
+          "sasa_A2": 229.03,
+          "rsa": 0.9705,
+          "plddt": 47.0,
+          "min_dist_to_groove_A": 7.65,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        }
+      ]
+    },
+    {
+      "job_id": "PMHC_AMELX_FAMPVLTPL_A0201",
+      "gene_symbol": "AMELX",
+      "transcript_id": "ENST00000348912.4",
+      "peptide": "FAMPVLTPL",
+      "peptide_len": 9,
+      "allele": "HLA-A*02:01",
+      "imgt_allele": "A*02:01:01:01",
+      "pdb_path": "external_cache/colab_phase3_3d/PMHC_AMELX_FAMPVLTPL_A0201.pdb",
+      "groove_mean_plddt": 91.39,
+      "peptide_mean_plddt": 36.56,
+      "p4_p8_mean_plddt": 40.8,
+      "p2_anchor_rsa": 0.7401,
+      "p_omega_anchor_rsa": 0.9447,
+      "mean_anchor_rsa": 0.8424,
+      "p4_p8_mean_rsa": 0.5778,
+      "p4_p8_max_rsa": 0.6833,
+      "p4_p8_n_exposed_ge_025": 5,
+      "tcr_to_anchor_rsa_ratio": 0.69,
+      "min_peptide_to_groove_dist_A": 3.39,
+      "n_peptide_atoms_contacting_groove": 5,
+      "docked_in_groove_and_tcr_exposed": false,
+      "per_residue": [
+        {
+          "pos": 1,
+          "aa": "F",
+          "sasa_A2": 251.7,
+          "rsa": 1.0487,
+          "plddt": 23.0,
+          "min_dist_to_groove_A": 5.64,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 2,
+          "aa": "A",
+          "sasa_A2": 95.48,
+          "rsa": 0.7401,
+          "plddt": 23.0,
+          "min_dist_to_groove_A": 8.09,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 3,
+          "aa": "M",
+          "sasa_A2": 84.21,
+          "rsa": 0.3759,
+          "plddt": 29.0,
+          "min_dist_to_groove_A": 3.39,
+          "heavy_atoms_contacting_groove_lt_4p5A": 2
+        },
+        {
+          "pos": 4,
+          "aa": "P",
+          "sasa_A2": 92.44,
+          "rsa": 0.5814,
+          "plddt": 31.0,
+          "min_dist_to_groove_A": 4.94,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 5,
+          "aa": "V",
+          "sasa_A2": 118.9,
+          "rsa": 0.6833,
+          "plddt": 35.0,
+          "min_dist_to_groove_A": 6.91,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 6,
+          "aa": "L",
+          "sasa_A2": 76.79,
+          "rsa": 0.382,
+          "plddt": 42.0,
+          "min_dist_to_groove_A": 3.7,
+          "heavy_atoms_contacting_groove_lt_4p5A": 2
+        },
+        {
+          "pos": 7,
+          "aa": "T",
+          "sasa_A2": 103.24,
+          "rsa": 0.6002,
+          "plddt": 44.0,
+          "min_dist_to_groove_A": 6.74,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 8,
+          "aa": "P",
+          "sasa_A2": 102.11,
+          "rsa": 0.6422,
+          "plddt": 52.0,
+          "min_dist_to_groove_A": 5.35,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 9,
+          "aa": "L",
+          "sasa_A2": 189.89,
+          "rsa": 0.9447,
+          "plddt": 50.0,
+          "min_dist_to_groove_A": 3.81,
+          "heavy_atoms_contacting_groove_lt_4p5A": 1
+        }
+      ]
+    },
+    {
+      "job_id": "PMHC_AMELX_FAMPVLTPL_C0304",
+      "gene_symbol": "AMELX",
+      "transcript_id": "ENST00000348912.4",
+      "peptide": "FAMPVLTPL",
+      "peptide_len": 9,
+      "allele": "HLA-C*03:04",
+      "imgt_allele": "C*03:04:01:01",
+      "pdb_path": "external_cache/colab_phase3_3d/PMHC_AMELX_FAMPVLTPL_C0304.pdb",
+      "groove_mean_plddt": 92.37,
+      "peptide_mean_plddt": 53.78,
+      "p4_p8_mean_plddt": 57.2,
+      "p2_anchor_rsa": 0.7493,
+      "p_omega_anchor_rsa": 0.7962,
+      "mean_anchor_rsa": 0.7728,
+      "p4_p8_mean_rsa": 0.5572,
+      "p4_p8_max_rsa": 0.6743,
+      "p4_p8_n_exposed_ge_025": 5,
+      "tcr_to_anchor_rsa_ratio": 0.72,
+      "min_peptide_to_groove_dist_A": 2.12,
+      "n_peptide_atoms_contacting_groove": 11,
+      "docked_in_groove_and_tcr_exposed": false,
+      "per_residue": [
+        {
+          "pos": 1,
+          "aa": "F",
+          "sasa_A2": 249.78,
+          "rsa": 1.0408,
+          "plddt": 44.0,
+          "min_dist_to_groove_A": 6.5,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 2,
+          "aa": "A",
+          "sasa_A2": 96.66,
+          "rsa": 0.7493,
+          "plddt": 47.0,
+          "min_dist_to_groove_A": 7.93,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 3,
+          "aa": "M",
+          "sasa_A2": 103.58,
+          "rsa": 0.4624,
+          "plddt": 52.0,
+          "min_dist_to_groove_A": 3.97,
+          "heavy_atoms_contacting_groove_lt_4p5A": 2
+        },
+        {
+          "pos": 4,
+          "aa": "P",
+          "sasa_A2": 90.03,
+          "rsa": 0.5662,
+          "plddt": 54.0,
+          "min_dist_to_groove_A": 4.41,
+          "heavy_atoms_contacting_groove_lt_4p5A": 2
+        },
+        {
+          "pos": 5,
+          "aa": "V",
+          "sasa_A2": 117.33,
+          "rsa": 0.6743,
+          "plddt": 57.0,
+          "min_dist_to_groove_A": 6.58,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 6,
+          "aa": "L",
+          "sasa_A2": 64.74,
+          "rsa": 0.3221,
+          "plddt": 57.0,
+          "min_dist_to_groove_A": 4.08,
+          "heavy_atoms_contacting_groove_lt_4p5A": 3
+        },
+        {
+          "pos": 7,
+          "aa": "T",
+          "sasa_A2": 100.55,
+          "rsa": 0.5846,
+          "plddt": 60.0,
+          "min_dist_to_groove_A": 6.51,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 8,
+          "aa": "P",
+          "sasa_A2": 101.54,
+          "rsa": 0.6386,
+          "plddt": 58.0,
+          "min_dist_to_groove_A": 4.98,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 9,
+          "aa": "L",
+          "sasa_A2": 160.04,
+          "rsa": 0.7962,
+          "plddt": 55.0,
+          "min_dist_to_groove_A": 2.12,
+          "heavy_atoms_contacting_groove_lt_4p5A": 4
+        }
+      ]
+    },
+    {
+      "job_id": "PMHC_FGF8_AQHVREQSL_B0801",
+      "gene_symbol": "FGF8",
+      "transcript_id": "ENST00000346714.7",
+      "peptide": "AQHVREQSL",
+      "peptide_len": 9,
+      "allele": "HLA-B*08:01",
+      "imgt_allele": "B*08:01:01:01",
+      "pdb_path": "external_cache/colab_phase3_3d/PMHC_FGF8_AQHVREQSL_B0801.pdb",
+      "groove_mean_plddt": 91.49,
+      "peptide_mean_plddt": 36.78,
+      "p4_p8_mean_plddt": 39.4,
+      "p2_anchor_rsa": 0.7994,
+      "p_omega_anchor_rsa": 0.9651,
+      "mean_anchor_rsa": 0.8822,
+      "p4_p8_mean_rsa": 0.6349,
+      "p4_p8_max_rsa": 0.7422,
+      "p4_p8_n_exposed_ge_025": 5,
+      "tcr_to_anchor_rsa_ratio": 0.72,
+      "min_peptide_to_groove_dist_A": 4.1,
+      "n_peptide_atoms_contacting_groove": 1,
+      "docked_in_groove_and_tcr_exposed": false,
+      "per_residue": [
+        {
+          "pos": 1,
+          "aa": "A",
+          "sasa_A2": 159.99,
+          "rsa": 1.2402,
+          "plddt": 29.0,
+          "min_dist_to_groove_A": 6.92,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 2,
+          "aa": "Q",
+          "sasa_A2": 179.87,
+          "rsa": 0.7994,
+          "plddt": 33.0,
+          "min_dist_to_groove_A": 5.78,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 3,
+          "aa": "H",
+          "sasa_A2": 184.2,
+          "rsa": 0.8223,
+          "plddt": 30.0,
+          "min_dist_to_groove_A": 7.92,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 4,
+          "aa": "V",
+          "sasa_A2": 90.88,
+          "rsa": 0.5223,
+          "plddt": 36.0,
+          "min_dist_to_groove_A": 4.1,
+          "heavy_atoms_contacting_groove_lt_4p5A": 1
+        },
+        {
+          "pos": 5,
+          "aa": "R",
+          "sasa_A2": 190.41,
+          "rsa": 0.6949,
+          "plddt": 37.0,
+          "min_dist_to_groove_A": 5.94,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 6,
+          "aa": "E",
+          "sasa_A2": 165.5,
+          "rsa": 0.7422,
+          "plddt": 45.0,
+          "min_dist_to_groove_A": 5.35,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 7,
+          "aa": "Q",
+          "sasa_A2": 128.58,
+          "rsa": 0.5715,
+          "plddt": 40.0,
+          "min_dist_to_groove_A": 5.29,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 8,
+          "aa": "S",
+          "sasa_A2": 99.78,
+          "rsa": 0.6437,
+          "plddt": 39.0,
+          "min_dist_to_groove_A": 8.27,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 9,
+          "aa": "L",
+          "sasa_A2": 193.99,
+          "rsa": 0.9651,
+          "plddt": 42.0,
+          "min_dist_to_groove_A": 5.11,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        }
+      ]
+    },
+    {
+      "job_id": "PMHC_MAK_KLEDPQGNL_C0501",
+      "gene_symbol": "MAK",
+      "transcript_id": "ENST00000354489.7",
+      "peptide": "KLEDPQGNL",
+      "peptide_len": 9,
+      "allele": "HLA-C*05:01",
+      "imgt_allele": "C*05:01:01:01",
+      "pdb_path": "external_cache/colab_phase3_3d/PMHC_MAK_KLEDPQGNL_C0501.pdb",
+      "groove_mean_plddt": 91.71,
+      "peptide_mean_plddt": 47.22,
+      "p4_p8_mean_plddt": 47.6,
+      "p2_anchor_rsa": 0.5695,
+      "p_omega_anchor_rsa": 0.7766,
+      "mean_anchor_rsa": 0.673,
+      "p4_p8_mean_rsa": 0.56,
+      "p4_p8_max_rsa": 0.7217,
+      "p4_p8_n_exposed_ge_025": 5,
+      "tcr_to_anchor_rsa_ratio": 0.83,
+      "min_peptide_to_groove_dist_A": 2.78,
+      "n_peptide_atoms_contacting_groove": 9,
+      "docked_in_groove_and_tcr_exposed": false,
+      "per_residue": [
+        {
+          "pos": 1,
+          "aa": "K",
+          "sasa_A2": 244.4,
+          "rsa": 1.0356,
+          "plddt": 45.0,
+          "min_dist_to_groove_A": 7.18,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 2,
+          "aa": "L",
+          "sasa_A2": 114.46,
+          "rsa": 0.5695,
+          "plddt": 41.0,
+          "min_dist_to_groove_A": 2.78,
+          "heavy_atoms_contacting_groove_lt_4p5A": 3
+        },
+        {
+          "pos": 3,
+          "aa": "E",
+          "sasa_A2": 168.78,
+          "rsa": 0.7569,
+          "plddt": 51.0,
+          "min_dist_to_groove_A": 6.59,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 4,
+          "aa": "D",
+          "sasa_A2": 90.81,
+          "rsa": 0.4705,
+          "plddt": 52.0,
+          "min_dist_to_groove_A": 3.52,
+          "heavy_atoms_contacting_groove_lt_4p5A": 3
+        },
+        {
+          "pos": 5,
+          "aa": "P",
+          "sasa_A2": 60.5,
+          "rsa": 0.3805,
+          "plddt": 45.0,
+          "min_dist_to_groove_A": 3.97,
+          "heavy_atoms_contacting_groove_lt_4p5A": 2
+        },
+        {
+          "pos": 6,
+          "aa": "Q",
+          "sasa_A2": 129.7,
+          "rsa": 0.5764,
+          "plddt": 50.0,
+          "min_dist_to_groove_A": 4.54,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 7,
+          "aa": "G",
+          "sasa_A2": 67.71,
+          "rsa": 0.6511,
+          "plddt": 44.0,
+          "min_dist_to_groove_A": 8.28,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 8,
+          "aa": "N",
+          "sasa_A2": 140.73,
+          "rsa": 0.7217,
+          "plddt": 47.0,
+          "min_dist_to_groove_A": 7.56,
+          "heavy_atoms_contacting_groove_lt_4p5A": 0
+        },
+        {
+          "pos": 9,
+          "aa": "L",
+          "sasa_A2": 156.1,
+          "rsa": 0.7766,
+          "plddt": 50.0,
+          "min_dist_to_groove_A": 3.5,
+          "heavy_atoms_contacting_groove_lt_4p5A": 1
+        }
+      ]
+    }
+  ],
+  "biophysical_qc_note": "All 7 HLA-I alpha1-alpha2 grooves folded at crystal-level confidence (groove_mean_plddt=91.39-92.37) with heavy-atom proximity (2.12-4.10 A). However, single-chain monomer ESMFold with an N-terminal (GGGGS)3 covalent tether systematically leaves P2/P_omega anchors solvent-exposed (mean_anchor_rsa=0.64-0.88 > p4_p8_mean_rsa=0.56-0.64) and peptide_mean_plddt low (36.6-53.8), failing our strict anchor-burial QC (docked_in_groove_and_tcr_exposed=False 7/7). Quantitative MHC-I presentation evidence therefore relies on MHCflurry 2.5.45 (12.9-60.0 nM, 0.001-0.114% rank) + real patient T1K HLA co-expression; high-resolution P4-P8 TCR-facing geometry requires multi-chain complex folding (AlphaFold-Multimer / Boltz-2 / Chai-1 + beta2m)."
+}

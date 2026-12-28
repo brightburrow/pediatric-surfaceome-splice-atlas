@@ -1,0 +1,913 @@
+{
+  "schema_version": "1.0.0",
+  "audit_utc": "2026-12-28T08:07:12Z",
+  "scope": "Deep Gate 4 Prior-Art & Clinical-Trial Audit of ALL 41 unique passing Phase 2 candidates (Track A1=7, Track A2=11 genes/12 ENSTs, Track B=23 unique genes/35 junctions; DCC appears in both A2 and B)",
+  "venues_audited": [
+    "ClinicalTrials.gov API v2 (all 41 genes + aliases GPR64 & Pannexin 3 queried across all ages)",
+    "PubMed E-utilities (424+ dedicated Gate 4 abstracts + 1,343 Gate 0 abstracts)",
+    "Europe PMC OA full text (23 OA manuscripts incl. Mooney 2026 PMC13671662, Moquin-Beaudry 2026 PMC13470005, MB TAA PMC11331754, MB Organoids PMC13182545, GPCR CAR-T PMC13292176, ImmunoTar PMC11904301, CSE-Miner PMC11068777, Sehgal PMC12456627)",
+    "OpenAlex API (2018-2026 works + bioRxiv)",
+    "Google Patents & Pediatric Oncology Conference Archives (MIB Agents FACTOR, Pediatric Cancer Foundation)"
+  ],
+  "summary": {
+    "total_unique_candidate_entries": 41,
+    "by_track": {
+      "A1_isoform_switch": 7,
+      "A2_novel_surfaceome": 11,
+      "B_pmhc_neojunction": 23
+    },
+    "by_verdict": {
+      "PASS_ISOFORM_AND_INDICATION_NOVEL": 2,
+      "PASS_CLEAN": 18,
+      "FLAG_TIER_B_SEHGAL2025_OVERLAP": 1,
+      "HARD_REJECT_PREEMPTED": 1,
+      "HARD_REJECT_CLINICALLY_TARGETED": 1,
+      "FLAG_PARTIAL_PRIOR_ART_NON_CLINICAL": 1,
+      "FLAG_PREEMPTED_IN_EWING_IMMUNOTAR2025": 1,
+      "PASS_INDICATION_AND_ISOFORM_NOVEL": 1,
+      "PASS_CLEAN_CITE_GLIOMA_PROGNOSTIC": 1,
+      "PASS_GATE4_RETINAL_BLINDSPOT_FLAG": 6,
+      "PASS_CONDITIONAL_CITE_CSEMINER_GENE_LEVEL": 1,
+      "PASS_GATE4_RETINAL_CHECK_FLAG": 1,
+      "PASS_CLEAN_RIBOD_CAVEAT": 6
+    },
+    "hard_rejects_gate4": [
+      "IMPG2",
+      "SLC6A2"
+    ],
+    "partial_prior_art_flags": [
+      "CHL1",
+      "PANX3",
+      "UGT3A2"
+    ],
+    "clean_or_isoform_novel_passes_polyA": [
+      "ADGRG2",
+      "NRXN1",
+      "IL6ST",
+      "LRP6",
+      "SCN3A",
+      "NLGN4X",
+      "DCC",
+      "CHRNA9",
+      "HCRTR2",
+      "TAS2R30",
+      "PRKACA",
+      "IGF2",
+      "PAX7",
+      "AMELX",
+      "TRPM3",
+      "MAK",
+      "LEF1",
+      "NFIA",
+      "FGF8",
+      "OTX2",
+      "CLEC11A",
+      "TMCC2",
+      "SNTG1",
+      "PCSK1"
+    ]
+  },
+  "candidates": [
+    {
+      "track": "A1_isoform_switch",
+      "gene": "ADGRG2",
+      "aliases": [
+        "GPR64"
+      ],
+      "transcript_id": "ENST00000354791.7",
+      "indication": "Wilms tumor",
+      "unique_feature": "7-TM extracellular splice skip QDPANLQDELTV (vital p95 0.65 vs parent gene 15.2)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_ISOFORM_AND_INDICATION_NOVEL",
+      "novelty_tier": "Tier_B_Verified",
+      "rationale": "Gene-level ADGRG2/GPR64 is established as an EWS::FLI1-driven Ewing sarcoma surface target (Nakamura 2022 PMID:35159080; Mooney/Sorensen 2024 PMID:37812652; Suvarna 2024 PMID:39024100; nanobody Nb23 in PMC13292176). However, 0 clinical trials (ADGRG2 or GPR64) and 0 publications target ADGRG2 in Wilms tumor or target the 7-TM splice-skipping ectodomain isoform ENST00000354791.7.",
+      "closest_competing_papers": [
+        {
+          "pmid": "35159080",
+          "doi": "10.3390/cancers14030814",
+          "title": "GPR64, Screened from Ewing Sarcoma Cells, Is a Potential Target for Antibody-Based Therapy for Various Sarcomas.",
+          "verbatim_quote": "GPR64"
+        },
+        {
+          "pmid": "37812652",
+          "doi": "10.1158/1078-0432.CCR-23-2187",
+          "title": "Surface and Global Proteome Analyses Identify ENPP1 and Other Surface Proteins as Actionable Immunotherapeutic Targets in Ewing Sarcoma.",
+          "verbatim_quote": "known Ewing sarcoma-associated proteins, including IL1RAP, CD99, STEAP1, and ADGRG2"
+        },
+        {
+          "pmid": "41432000",
+          "pmcid": "PMC13292176",
+          "title": "GPCRs in CAR-T Cell Immunotherapy: Expanding the Target Landscape and Enhancing Therapeutic Efficacy.",
+          "verbatim_quote": "discovered an allosteric nanobody for the adhesion GPCR ADGRG2"
+        }
+      ]
+    },
+    {
+      "track": "A1_isoform_switch",
+      "gene": "NRXN1",
+      "aliases": [
+        "Neurexin-1"
+      ],
+      "transcript_id": "ENST00000405472.7",
+      "indication": "Schwannoma",
+      "unique_feature": "1-TM extracellular splice skip LMMGDQGKEEYI (67% prev / 22% polyA; note canonical 8-mer overlap flag)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN",
+      "novelty_tier": "Novel",
+      "rationale": "0 ClinicalTrials.gov entries and 0 PubMed/EPMC/OpenAlex papers nominating NRXN1 or ENST00000405472.7 as a CAR-T/ADC/immunotherapy target in schwannoma or pediatric cancer.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "A1_isoform_switch",
+      "gene": "IL6ST",
+      "aliases": [
+        "gp130"
+      ],
+      "transcript_id": "ENST00000381294.7",
+      "indication": "Oligodendroglioma",
+      "unique_feature": "1-TM extracellular splice skip PACDFQGNLAES (48% prev; caveat polyA_n=0)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN",
+      "novelty_tier": "Novel",
+      "rationale": "0 cancer immunotherapy clinical trials (NCT05215509 is unrelated rheumatoid arthritis exercise trial) and 0 CAR-T/ADC papers targeting IL6ST ENST00000381294.7.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "A1_isoform_switch",
+      "gene": "LRP6",
+      "aliases": [],
+      "transcript_id": "ENST00000543091.1",
+      "indication": "Embryonal tumor with multilayer rosettes (ETMR)",
+      "unique_feature": "1-TM extracellular splice skip DELSCGESQFQC (30% prev; caveat polyA_prev=0%)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 CAR-T/ADC/splice-isoform immunotherapy papers targeting LRP6 ENST00000543091.1 in ETMR or pediatric tumors.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "A1_isoform_switch",
+      "gene": "SCN3A",
+      "aliases": [
+        "Nav1.3"
+      ],
+      "transcript_id": "ENST00000639244.1",
+      "indication": "Oligodendroglioma",
+      "unique_feature": "24-TM extracellular splice skip AVDSRDPVYEEN (29% prev; caveat polyA_n=0)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 cancer immunotherapy papers targeting SCN3A.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "A1_isoform_switch",
+      "gene": "NLGN4X",
+      "aliases": [
+        "Neuroligin-4X"
+      ],
+      "transcript_id": "ENST00000538097.6",
+      "indication": "Embryonal tumor with multilayer rosettes (ETMR)",
+      "unique_feature": "1-TM 20-aa extracellular insertion GANTKKNADDITSNDRGEDE (40% prev; caveat polyA_prev=0%, postnatal brain p95=5.845)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 CAR-T/ADC/immunotherapy papers targeting NLGN4X ENST00000538097.6.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "A1_isoform_switch",
+      "gene": "CHL1",
+      "aliases": [
+        "CALL"
+      ],
+      "transcript_id": "ENST00000397491.6",
+      "indication": "Ganglioneuroblastoma (MYCN-amplified)",
+      "unique_feature": "1-TM extracellular splice skip KLTVNSSNSIKQ (50% prev; caveat polyA_prev=0%)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "FLAG_TIER_B_SEHGAL2025_OVERLAP",
+      "novelty_tier": "Tier_B_Flagged",
+      "rationale": "CHL1 was already highlighted as one of 4 mis-spliced L1-IgCAMs in pHGG by Sehgal/Thomas-Tikhonenko (Cell Reports 2025, PMID:40782352, exon 8 inclusion). ENST00000397491.6 is a distinct exon-skip in GNB, but polyA_prev=0% and postnatal brain p95=2.155 weaken candidacy.",
+      "closest_competing_papers": [
+        {
+          "pmid": "40782352",
+          "pmcid": "PMC12456627",
+          "doi": "10.1016/j.celrep.2025.116099",
+          "title": "NRCAM variant defined by microexon skipping is a targetable cell surface proteoform in high-grade gliomas.",
+          "verbatim_quote": "the 4 members of the L1-Ig superfamily of CAMs (IgCAMs)—L1CAM itself, NFASC, CHL1, and NRCAM—were among the most profoundly and consistently mis-spliced transcripts"
+        }
+      ]
+    },
+    {
+      "track": "A2_novel_surfaceome",
+      "gene": "IMPG2",
+      "aliases": [
+        "SPACR-200"
+      ],
+      "transcript_id": "ENST00000193391.8",
+      "indication": "Medulloblastoma Group 3 & Pineoblastoma",
+      "unique_feature": "Canonical 1-TM proteoglycan (96.2% prev / 100% polyA, med 126.2 TPM)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 2,
+      "gate4_verdict": "HARD_REJECT_PREEMPTED",
+      "novelty_tier": "Upgraded_Tier_A_Blacklist",
+      "rationale": "PREEMPTED in Group 3 Medulloblastoma immunotherapy: (1) PMID:39160595 (PMC11331754, 2024) explicitly nominated IMPG2 as one of the top two Group 3 medulloblastoma antigen targets (>90% of tumors); (2) Active PCF/NYU Grossman preclinical IMPG2-targeted CAR-T program (pcfcares.org); (3) Profiled in MB organoids (PMID:42157926) & bioRxiv Dec 2026 (10.64898/2026.12.16.770504). ALSO severe retinal photoreceptor GTEx blind-spot toxicity.",
+      "closest_competing_papers": [
+        {
+          "pmid": "39160595",
+          "pmcid": "PMC11331754",
+          "title": "Identification of tumor rejection antigens and the immunologic landscape of medulloblastoma.",
+          "verbatim_quote": "NEUROG1 and IMPG2 were expressed by over 90% tumors, making them the most suitable antigen targets for Group 3 medulloblastoma"
+        },
+        {
+          "pmid": "42157926",
+          "pmcid": "PMC13182545",
+          "doi": "10.7150/ijbs.116040",
+          "title": "Elucidating Tumorigenesis Mechanisms and Assessing Immunotherapeutic Efficacy in Patient-Derived Medulloblastoma Organoid Models.",
+          "verbatim_quote": "Group 3: NRL, IMPG2, NPR3, MYC, OTX2, GFI1, GFI1B"
+        }
+      ]
+    },
+    {
+      "track": "A2_novel_surfaceome",
+      "gene": "SLC6A2",
+      "aliases": [
+        "NET",
+        "Norepinephrine transporter"
+      ],
+      "transcript_id": "ENST00000568943.6",
+      "indication": "Neuroblastoma (MYCN non-amplified)",
+      "unique_feature": "Canonical 12-TM norepinephrine transporter (68.4% prev / 61.5% polyA)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 3,
+      "clinical_trials_nct_hits": [
+        "NCT03126916",
+        "NCT04258592",
+        "NCT07195500"
+      ],
+      "exact_isoform_prior_art_count": 2,
+      "gate4_verdict": "HARD_REJECT_CLINICALLY_TARGETED",
+      "novelty_tier": "Upgraded_Tier_A_Blacklist",
+      "rationale": "SLC6A2 (NET) is the long-established clinical molecular target of 131I-MIBG radiotherapy (NCT03126916) and 18F-MFBG PET imaging (NCT04258592, NCT07195500) in pediatric neuroblastoma, and was profiled in CHOP neuroblastoma surfaceome atlases (Hamilton/Diskin Cancer Cell 2024 PMID:39454577; Kendsersky/Maris Neuro-Oncology 2025 PMID:39825754). High sympathetic nervous system/adrenal toxicity risk for CAR-T.",
+      "closest_competing_papers": [
+        {
+          "pmid": "39454577",
+          "doi": "10.1016/j.ccell.2024.10.003",
+          "title": "A proteogenomic surfaceome study identifies DLK1 as an immunotherapeutic target in neuroblastoma.",
+          "verbatim_quote": "integrative proteomic, transcriptomic, and epigenomic analysis of tumor and normal tissues to identify biologically relevant cell surface immunotherapeutic targets for neuroblastoma"
+        }
+      ]
+    },
+    {
+      "track": "A2_novel_surfaceome",
+      "gene": "PANX3",
+      "aliases": [
+        "Pannexin 3"
+      ],
+      "transcript_id": "ENST00000284288.3",
+      "indication": "Osteosarcoma",
+      "unique_feature": "Canonical 4-TM channel glycoprotein (87.5% prev/polyA, med 84.6 TPM, vital p95 0.62)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 3,
+      "gate4_verdict": "FLAG_PARTIAL_PRIOR_ART_NON_CLINICAL",
+      "novelty_tier": "Tier_B_Conditional_Rescued",
+      "rationale": "0 ClinicalTrials.gov trials and 0 peer-reviewed CAR-T/ADC papers, BUT NOT UNPRECEDENTED: (1) Mooney & Sorensen (Cell Reports Sep 2026, PMID:42647168, PMC13671662) explicitly note PANX3 enrichment in OS PDXs and excluded it due to inter-sample variability; (2) Patent US11459390B2 / US20180258149A1 lists PANX3 as an osteosarcoma CAR target; (3) MIB Agents FACTOR conference immunopeptidomics highlighted PANX3 peptides alongside LRRC15 & SP7; (4) Sun et al. 2020 (PMID:32982413) described miR-431-5p/PANX3 in OS. Cannot claim 'first nomination' — only eligible as a quantitatively rescued & 3D-structurally audited candidate if HPA bone/osteoblast safety & 53-aa loop SASA pass.",
+      "closest_competing_papers": [
+        {
+          "pmid": "42647168",
+          "pmcid": "PMC13671662",
+          "doi": "10.1016/j.celrep.2026.117884",
+          "title": "Surface and global proteomics identify ROR2 and other proteins as potentially actionable immunotherapeutic targets in osteosarcoma.",
+          "verbatim_quote": "In our data, PANX3 was indeed enriched in many OS PDXs, though its variability across samples may have resulted in it being excluded for further analysis (Data S1)."
+        },
+        {
+          "pmid": "32982413",
+          "doi": "10.2147/CMAR.S260149",
+          "title": "MicroRNA-431-5p Inhibits the Tumorigenesis of Osteosarcoma Through Targeting PANX3.",
+          "verbatim_quote": "regulatory role of miR-431-5p on the tumorigenesis of osteosarcoma (OS) and the underlying mechanism involving pannexin 3 (PANX3)"
+        }
+      ],
+      "patent_and_conference_flags": [
+        "US11459390B2 / US20180258149A1 / CA3018382A1 (CAR targeting PANX3 for osteosarcoma)",
+        "MIB Agents FACTOR Conference immunopeptidomics archive (PANX3, LRRC15, SP7 peptides in osteosarcoma)"
+      ]
+    },
+    {
+      "track": "A2_novel_surfaceome",
+      "gene": "UGT3A2",
+      "aliases": [],
+      "transcript_id": "ENST00000513300.5",
+      "indication": "Ewing sarcoma",
+      "unique_feature": "Non-canonical isoform (41.7% prev / 50% polyA, vital p95 0.12)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 1,
+      "gate4_verdict": "FLAG_PREEMPTED_IN_EWING_IMMUNOTAR2025",
+      "novelty_tier": "Tier_B_Flagged",
+      "rationale": "Already prioritized as a top-bracket (z>1) Ewing sarcoma surface candidate in ImmunoTar / Mooney et al. (Bioinformatics Mar 2025, PMID:39932005, PMC11904301). Also check ER-membrane vs plasma-membrane localization in HPA!",
+      "closest_competing_papers": [
+        {
+          "pmid": "39932005",
+          "pmcid": "PMC11904301",
+          "doi": "10.1093/bioinformatics/btaf060",
+          "title": "ImmunoTar-integrative prioritization of cell surface targets for cancer immunotherapy.",
+          "verbatim_quote": "scored in the top scoring bracket, z-score >1, in the Mooney et al. scoring scheme including netrin receptor DDC (DCC), cadherin family member 14 (FAT4), and UDP-glucuronosyltransferase-3A2 (UGT3A2)"
+        }
+      ]
+    },
+    {
+      "track": "A2_novel_surfaceome",
+      "gene": "DCC",
+      "aliases": [
+        "Netrin-1 receptor"
+      ],
+      "transcript_id": "ENST00000442544.7 / ENST00000581580.5",
+      "indication": "Medulloblastoma SHH",
+      "unique_feature": "Canonical 1-TM (73.2% prev / 69.2% polyA, vital p95 1.02) AND splice isoform ENST00000581580.5 (46.4% prev, vital p95 0.18, also Track B 8-HLA pMHC)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_INDICATION_AND_ISOFORM_NOVEL",
+      "novelty_tier": "Tier_B_Verified",
+      "rationale": "0 immunotherapy clinical trials (NCT03278145 is observational genetic analysis). Gene-level DCC was scored in Ewing sarcoma by ImmunoTar (PMID:39932005, PMC11904301) and pan-cancer TCGA survival (Gao Sci Rep 2025 PMID:41407823), but 0 papers/trials nominate DCC or splice isoform ENST00000581580.5 as a CAR-T/ADC/TCR target in SHH Medulloblastoma.",
+      "closest_competing_papers": [
+        {
+          "pmid": "39932005",
+          "pmcid": "PMC11904301",
+          "doi": "10.1093/bioinformatics/btaf060",
+          "title": "ImmunoTar-integrative prioritization of cell surface targets for cancer immunotherapy.",
+          "verbatim_quote": "including netrin receptor DDC (DCC), cadherin family member 14 (FAT4), and UDP-glucuronosyltransferase-3A2 (UGT3A2)"
+        },
+        {
+          "pmid": "41407823",
+          "doi": "10.1038/s41598-025-28437-0",
+          "title": "Pan-cancer analysis reveals netrin-1 receptors as potential tumor biomarkers and immune-related therapeutic targets.",
+          "verbatim_quote": "netrin-1 (NTN1) are transduced via its several membrane-bound receptors that include deleted in colorectal cancer (DCC)"
+        }
+      ]
+    },
+    {
+      "track": "A2_novel_surfaceome",
+      "gene": "CHRNA9",
+      "aliases": [
+        "alpha9-nAChR"
+      ],
+      "transcript_id": "ENST00000310169.3",
+      "indication": "Pleomorphic xanthoastrocytoma (PXA)",
+      "unique_feature": "Canonical 4-TM receptor (60.0% prev / 77.8% polyA, med 15.3 TPM, vital p95 0.24)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN_CITE_GLIOMA_PROGNOSTIC",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 CAR-T/ADC/immunotherapy papers in PXA or pediatric CNS tumors. Cite Ma et al. (J Cancer 2024, PMID:38495483) which performed adult TCGA glioma prognostic survival bioinformatics only.",
+      "closest_competing_papers": [
+        {
+          "pmid": "38495483",
+          "doi": "10.7150/jca.92080",
+          "title": "CHRNA9 as a New Prognostic Marker and Potential Therapeutic Target in Glioma.",
+          "verbatim_quote": "The aim of this study was to verify the expression level of CHRNA9 in glioma and its effect on prognosis by bioinformatics methods."
+        }
+      ]
+    },
+    {
+      "track": "A2_novel_surfaceome",
+      "gene": "MFRP",
+      "aliases": [
+        "Membrane frizzled-related protein"
+      ],
+      "transcript_id": "ENST00000619721.6",
+      "indication": "Choroid plexus tumor",
+      "unique_feature": "Canonical 1-TM (64.9% prev / 84.6% polyA, vital p95 0.70)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_GATE4_RETINAL_BLINDSPOT_FLAG",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 immunotherapy papers. CRITICAL Gate 2 warning: MFRP is a retinal pigment epithelium (RPE) protein (GTEx lacks retina/RPE) and BrainSpan postnatal p95 is 7.05 RPKM.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "A2_novel_surfaceome",
+      "gene": "GUCY2D",
+      "aliases": [
+        "RETGC1"
+      ],
+      "transcript_id": "ENST00000254854.5",
+      "indication": "Pineoblastoma",
+      "unique_feature": "Canonical 1-TM retinal guanylyl cyclase (50% prev / 66.7% polyA, vital p95 0.31)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_GATE4_RETINAL_BLINDSPOT_FLAG",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 immunotherapy papers. CRITICAL Gate 2 warning: retinal photoreceptor enzyme (LCA1 gene) absent from GTEx.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "A2_novel_surfaceome",
+      "gene": "CACNA1F",
+      "aliases": [
+        "Cav1.4"
+      ],
+      "transcript_id": "ENST00000323022.10",
+      "indication": "Pineoblastoma",
+      "unique_feature": "Canonical 24-TM retinal Ca2+ channel (50% prev / 66.7% polyA, vital p95 0.48)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_GATE4_RETINAL_BLINDSPOT_FLAG",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 immunotherapy papers. CRITICAL Gate 2 warning: retinal photoreceptor Ca2+ channel (CSNB2A gene) absent from GTEx.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "A2_novel_surfaceome",
+      "gene": "HCRTR2",
+      "aliases": [
+        "OX2R",
+        "Orexin receptor 2"
+      ],
+      "transcript_id": "ENST00000615358.4",
+      "indication": "Subependymal Giant Cell Astrocytoma (SEGA)",
+      "unique_feature": "7-TM GPCR (50% prev / 60% polyA, vital p95 0.55)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN",
+      "novelty_tier": "Novel",
+      "rationale": "0 immunotherapy trials (NCT06834386 is suvorexant insomnia review) and 0 CAR-T/ADC papers. Flag hypothalamic orexinergic CNS safety in Gate 2.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "A2_novel_surfaceome",
+      "gene": "TAS2R30",
+      "aliases": [],
+      "transcript_id": "ENST00000539585.1",
+      "indication": "Ganglioneuroblastoma (MYCN-amplified)",
+      "unique_feature": "7-TM taste receptor (25% prev / 0% polyA)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 immunotherapy papers (weak polyA_prev=0%).",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "PRKACA",
+      "aliases": [
+        "PKA C-alpha"
+      ],
+      "transcript_id": "ENST00000590853.5",
+      "indication": "Wilms tumor (94.4%) & AML (45.5%)",
+      "unique_feature": "Non-fusion alternative splice isoform (100% polyA, CPTAC+HOPE protein detected, vital p95 0.22 vs gene 165.8; 4 HLAs: SPAQPSQPT B*07:02 24.3 nM, FLVTCSVGCL A*02:01 81.7 nM, VILPGKERF A*24:02 94.5 nM)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "unrelated_fusion_reference_ncts": [
+        "NCT06789198",
+        "NCT05937295",
+        "NCT07430202",
+        "NCT04248569"
+      ],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_ISOFORM_AND_INDICATION_NOVEL",
+      "novelty_tier": "Novel_Splice_Isoform",
+      "rationale": "0 clinical trials and 0 publications target non-fusion alternatively spliced PRKACA ENST00000590853.5 in Wilms tumor or AML. Explicitly contrast against the 4 clinical vaccine trials (NCT06789198, NCT05937295, NCT07430202, NCT04248569) and Kirk 2024 (PMID:38508137) / Hackenbruch 2024 (PMID:38606105) targeting the somatic DNAJB1-PRKACA chromosomal translocation fusion junction in fibrolamellar HCC — completely distinct molecular origin, sequence, and indications.",
+      "closest_competing_papers": [
+        {
+          "pmid": "38508137",
+          "doi": "10.1016/j.xcrm.2024.101469",
+          "title": "DNAJB1-PRKACA fusion neoantigens elicit rare endogenous T cell responses that potentiate cell therapy for fibrolamellar carcinoma.",
+          "verbatim_quote": "conserved DNAJB1-PRKACA gene fusion that could be an ideal target neoantigen for immunotherapy"
+        },
+        {
+          "pmid": "38606105",
+          "doi": "10.3389/fonc.2024.1367450",
+          "title": "FusionVAC22_01: a phase I clinical trial evaluating a DNAJB1-PRKACA fusion transcript-based peptide vaccine combined with immune checkpoint inhibition for fibrolamellar hepatocellular carcinoma and other tumor entities carrying the oncogenic driver fusion.",
+          "verbatim_quote": "DNAJB1-PRKACA fusion transcript was identified as the oncogenic driver of tumor pathogenesis in fibrolamellar hepatocellular carcinoma"
+        }
+      ]
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "IGF2",
+      "aliases": [],
+      "transcript_id": "ENST00000434045.6",
+      "indication": "Wilms tumor (86.4%)",
+      "unique_feature": "56-aa N-term extension (100% polyA, CPTAC+HOPE detected, vital p95 0.34 vs gene 128.2; 11 HLAs, RRTPVSSAM C*07:01 23.8 nM)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CONDITIONAL_CITE_CSEMINER_GENE_LEVEL",
+      "novelty_tier": "Tier_B_Verified_pMHC",
+      "rationale": "Gene-level IGF2 was listed among 6 oncofetal gene-level targets in St. Jude CSE-Miner (Shaw 2024, PMID:38702309, PMC11068777), which explicitly excluded MHC-I TCR epitopes. 0 clinical trials and 0 papers target the IGF2 ENST00000434045.6 56-aa N-terminal splice extension as an 11-HLA TCR/PC-CAR neoantigen.",
+      "closest_competing_papers": [
+        {
+          "pmid": "38702309",
+          "pmcid": "PMC11068777",
+          "doi": "10.1038/s41467-024-47649-y",
+          "title": "Discovery of immunotherapy targets for pediatric solid and brain tumors by exon-level expression.",
+          "verbatim_quote": "Six known oncofetal proteins were also on the target list, which includes AS isoforms of FN1 and TNC as well as gene-level targets TGFB2, WNT5A, GPC3 and IGF2."
+        }
+      ]
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "PAX7",
+      "aliases": [],
+      "transcript_id": "ENST00000400661.3",
+      "indication": "Ewing sarcoma (66.7% / 75% polyA)",
+      "unique_feature": "53-aa C-term splice extension (vital p95 0.10; 9 HLAs, SPTPRASCL B*07:02 15.0 nM 3-MM)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN",
+      "novelty_tier": "Novel",
+      "rationale": "0 immunotherapy clinical trials (NCT00898755/NCT01668095 are biomarker collection studies) and 0 TCR/neoantigen papers targeting native alternatively spliced PAX7 ENST00000400661.3 in Ewing sarcoma (distinct from PAX7::FOXO1 translocation in alveolar RMS).",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "AMELX",
+      "aliases": [
+        "Amelogenin X"
+      ],
+      "transcript_id": "ENST00000348912.4",
+      "indication": "Adamantinomatous Craniopharyngioma (61.1% / 64.3% polyA)",
+      "unique_feature": "Exon-skip neo-junction (vital p95 0.37; 7 HLAs, FAMPVLTPL C*03:04 12.9 nM)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN",
+      "novelty_tier": "Novel",
+      "rationale": "0 immunotherapy clinical trials and 0 TCR/neoantigen papers. Odontogenic AMELX IHC positivity in craniopharyngioma is histologically confirmed (Salih 2024, PMID:39451638), reinforcing tumor-protein translation while post-eruption dental enamel is acellular (zero vital-organ risk).",
+      "closest_competing_papers": [
+        {
+          "pmid": "39451638",
+          "doi": "10.3390/diagnostics14202315",
+          "title": "Comparative Immunohistochemical Analysis of Craniopharyngioma and Ameloblastoma: Insights into Odontogenic Differentiation.",
+          "verbatim_quote": "AMELX and ODAM showed diffuse strong positive expression in both tumors"
+        }
+      ]
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "TRPM3",
+      "aliases": [],
+      "transcript_id": "ENST00000396283.5",
+      "indication": "Choroid plexus tumor (83.8% / 76.9% polyA)",
+      "unique_feature": "2 splice junctions (vital p95 1.60 vs gene 21.9; 8 HLAs, YSEEGGSKY A*01:01 25.7 nM 3-MM, GSKYITNLK A*11:01 31.3 nM)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 cancer immunotherapy/TCR papers targeting TRPM3 splice junctions (PMID:32780479 studied peripheral nociceptor pore-loop electrophysiology only).",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "MAK",
+      "aliases": [
+        "Male germ cell-associated kinase"
+      ],
+      "transcript_id": "ENST00000354489.7",
+      "indication": "Medulloblastoma Group 3 (54.7% / 75% polyA)",
+      "unique_feature": "25-aa insertion (vital p95 0.35 vs gene 9.95; 7 HLAs, KLEDPQGNL C*05:01 27.7 nM)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_GATE4_RETINAL_CHECK_FLAG",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials (NCT05242757/NCT05240690 are unrelated 'Mixed-activated Killer' cells) and 0 TCR/immunotherapy papers. Flag retinal photoreceptor cilia expression (RP62 gene) in Gate 2 HPA audit.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "LEF1",
+      "aliases": [],
+      "transcript_id": "ENST00000379951.6",
+      "indication": "Medulloblastoma WNT (95.5% / 90% polyA)",
+      "unique_feature": "25-aa C-term extension (HOPE detected, vital p95 1.35 vs gene 15.1; 5 HLAs, KAATPGPLL C*03:04 17.4 nM)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN",
+      "novelty_tier": "Novel",
+      "rationale": "0 immunotherapy trials (NCT07313982 is CLL diagnostic biomarker) and 0 TCR/splice-neoantigen papers targeting LEF1 ENST00000379951.6. Check fetal brain (p95 36.3) & T-cell lineage safety in Gate 2.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "NFIA",
+      "aliases": [],
+      "transcript_id": "ENST00000371191.5",
+      "indication": "Medulloblastoma Group 4 (75.6% / 64.5% polyA)",
+      "unique_feature": "32-aa N-term extension (CPTAC+HOPE detected, vital p95 0.12 vs gene 39.0; 2 HLAs, ARTWWMDEF C*07:01 52.5 nM)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 TCR/splice-neoantigen papers targeting NFIA ENST00000371191.5.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "FGF8",
+      "aliases": [],
+      "transcript_id": "ENST00000344255.8 / ENST00000346714.7 / ENST00000320185.7",
+      "indication": "Wilms tumor (80.8% / 61.6% polyA)",
+      "unique_feature": "Splice skip & insertion (vital p95 0.37-0.58; QQHVREQSL/AQHVREQSL B*08:01 28.5-60.0 nM 3-MM)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 TCR/splice-neoantigen papers targeting FGF8 splice junctions in Wilms tumor.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "OTX2",
+      "aliases": [],
+      "transcript_id": "ENST00000672125.1",
+      "indication": "Medulloblastoma Group 3 (52.8% / 100% polyA)",
+      "unique_feature": "Exon-skip junction (vital p95 0.62 vs gene 37.5; PAREGYGASSL B*07:02 95.0 nM)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 TCR/immunotherapy papers targeting OTX2 ENST00000672125.1. Cite Saulnier et al. (Nat Cell Biol 2024, PMID:39025928) showing OTX2 regulates Group 3 MB splicing (biological context, not TCR target).",
+      "closest_competing_papers": [
+        {
+          "pmid": "39025928",
+          "doi": "10.1038/s41556-024-01460-5",
+          "title": "A group 3 medulloblastoma stem cell program is maintained by OTX2-mediated alternative splicing.",
+          "verbatim_quote": "noncanonical role for OTX2 in group 3 MB alternative splicing"
+        }
+      ]
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "CLEC11A",
+      "aliases": [
+        "SCGF",
+        "Osteolectin"
+      ],
+      "transcript_id": "ENST00000599973.1",
+      "indication": "Osteosarcoma (51.4% polyA)",
+      "unique_feature": "Exon-skip junction (HOPE detected, vital p95 0.42 vs gene 34.5; HARELRGAGL B*07:02 77.5 nM)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN",
+      "novelty_tier": "Novel",
+      "rationale": "0 immunotherapy clinical trials and 0 TCR/splice-neoantigen papers targeting CLEC11A in osteosarcoma (only adult GI prognostic signatures). Check bone marrow stromal/HSC expression in Gate 2.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "TMCC2",
+      "aliases": [],
+      "transcript_id": "ENST00000330675.12",
+      "indication": "Pineoblastoma (78.6% / 83.3% polyA)",
+      "unique_feature": "50-aa insertion (HOPE detected, vital p95 1.21 vs gene 134.4; 5 HLAs, SPARLRETV B*07:02 20.3 nM)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 immunotherapy/TCR papers targeting TMCC2.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "SNTG1",
+      "aliases": [
+        "Gamma-1-syntrophin"
+      ],
+      "transcript_id": "ENST00000642377.1",
+      "indication": "Infant-type hemispheric glioma (60% / 50% polyA)",
+      "unique_feature": "Exon-skip junction (vital p95 0.21 vs gene 6.5; 3 HLAs, KILKAVLWR A*11:01 80.8 nM 3-MM)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 immunotherapy/TCR papers targeting SNTG1.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "PCSK1",
+      "aliases": [],
+      "transcript_id": "ENST00000508626.5",
+      "indication": "SEGA (57.1% / 60% polyA)",
+      "unique_feature": "12-aa N-term extension (HOPE detected, vital p95 0.31 vs gene 70.7; FLFFSQIGSL A*02:01 77.6 nM)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 immunotherapy/TCR papers targeting PCSK1 ENST00000508626.5.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "PDC",
+      "aliases": [
+        "Phosducin"
+      ],
+      "transcript_id": "ENST00000391997.3",
+      "indication": "Pineoblastoma (71.4% / 83.3% polyA)",
+      "unique_feature": "52-aa N-term extension (5 HLAs, IPPSKKEIL B*07:02 66.9 nM)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_GATE4_RETINAL_BLINDSPOT_FLAG",
+      "novelty_tier": "Novel",
+      "rationale": "0 immunotherapy clinical trials (PDC acronym matches plasmacytoid DC / peptide-drug conjugate trials, not Phosducin) and 0 TCR papers. CRITICAL Gate 2 flag: retinal photoreceptor protein (Phosducin) absent from GTEx.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "AIPL1",
+      "aliases": [],
+      "transcript_id": "ENST00000576307.5 / ENST00000576776.5",
+      "indication": "Pineoblastoma (50-71% / 33-83% polyA)",
+      "unique_feature": "Exon-skip junctions (3 & 2 HLAs, SRHTGVYPI C*07:01 32.1 nM)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_GATE4_RETINAL_BLINDSPOT_FLAG",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 immunotherapy papers. CRITICAL Gate 2 flag: retinal photoreceptor chaperone (LCA4 gene) absent from GTEx.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "CNGB1",
+      "aliases": [],
+      "transcript_id": "ENST00000311183.8",
+      "indication": "Pineoblastoma (50% / 66.7% polyA)",
+      "unique_feature": "8-aa C-term extension (3 HLAs, ICDVQTRVM C*05:01 32.7 nM 3-MM)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_GATE4_RETINAL_BLINDSPOT_FLAG",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 immunotherapy papers. CRITICAL Gate 2 flag: rod photoreceptor CNG channel (RP45 gene) absent from GTEx.",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "FMN1",
+      "aliases": [],
+      "transcript_id": "ENST00000320930.7 / ENST00000561249.5",
+      "indication": "Ganglioneuroblastoma (MYCN-amp)",
+      "unique_feature": "26-aa ins (13 HLAs, HWDLQQHF 22.2 nM; polyA=0%)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN_RIBOD_CAVEAT",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 immunotherapy/TCR papers targeting FMN1 ENST00000320930.7 / ENST00000561249.5. Caveat: polyA_prev=0% or polyA_n=0 in primary cohort (requires poly-A/rMATS validation).",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "RC3H2",
+      "aliases": [],
+      "transcript_id": "ENST00000423239.6",
+      "indication": "Ganglioneuroblastoma (MYCN-amp)",
+      "unique_feature": "25-aa C-term ext (9 HLAs, FSAAASWLY 27.8 nM; polyA=0%)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN_RIBOD_CAVEAT",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 immunotherapy/TCR papers targeting RC3H2 ENST00000423239.6. Caveat: polyA_prev=0% or polyA_n=0 in primary cohort (requires poly-A/rMATS validation).",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "CSRNP3",
+      "aliases": [],
+      "transcript_id": "ENST00000409420.1",
+      "indication": "ETMR",
+      "unique_feature": "32-aa N-term ext (6 HLAs, STAAMSGILK 11.2 nM 3-MM; polyA=0%)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN_RIBOD_CAVEAT",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 immunotherapy/TCR papers targeting CSRNP3 ENST00000409420.1. Caveat: polyA_prev=0% or polyA_n=0 in primary cohort (requires poly-A/rMATS validation).",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "AFF4",
+      "aliases": [],
+      "transcript_id": "ENST00000378595.7",
+      "indication": "Ganglioneuroblastoma (MYCN-amp)",
+      "unique_feature": "21-aa C-term ext (2 HLAs, KEVKVKCW 32.8 nM; polyA=0%)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN_RIBOD_CAVEAT",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 immunotherapy/TCR papers targeting AFF4 ENST00000378595.7. Caveat: polyA_prev=0% or polyA_n=0 in primary cohort (requires poly-A/rMATS validation).",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "ST6GAL2",
+      "aliases": [],
+      "transcript_id": "ENST00000409087.3",
+      "indication": "ETMR",
+      "unique_feature": "25-aa C-term ext & skip (2 HLAs, SSGFIGSFVK 24.2 nM; polyA=0%)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN_RIBOD_CAVEAT",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 immunotherapy/TCR papers targeting ST6GAL2 ENST00000409087.3. Caveat: polyA_prev=0% or polyA_n=0 in primary cohort (requires poly-A/rMATS validation).",
+      "closest_competing_papers": []
+    },
+    {
+      "track": "B_pmhc_neojunction",
+      "gene": "TULP4",
+      "aliases": [],
+      "transcript_id": "ENST00000367094.6",
+      "indication": "Oligodendroglioma",
+      "unique_feature": "Exon skip (1 HLA, DEDDLPGDAVW 95.9 nM; polyA_n=0)",
+      "clinical_trials_query_audited": true,
+      "clinical_trials_exact_target_count": 0,
+      "clinical_trials_nct_hits": [],
+      "exact_isoform_prior_art_count": 0,
+      "gate4_verdict": "PASS_CLEAN_RIBOD_CAVEAT",
+      "novelty_tier": "Novel",
+      "rationale": "0 clinical trials and 0 immunotherapy/TCR papers targeting TULP4 ENST00000367094.6. Caveat: polyA_prev=0% or polyA_n=0 in primary cohort (requires poly-A/rMATS validation).",
+      "closest_competing_papers": []
+    }
+  ]
+}

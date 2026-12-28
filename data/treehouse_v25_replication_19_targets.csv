@@ -1,0 +1,50 @@
+gene_symbol,compendium,disease,n_total,median_tpm,p75_tpm,pct_ge_5tpm,strict_ext_n,strict_ext_med_tpm,strict_ext_pct_ge_5tpm,pct_ge_10tpm,strict_ext_pct_ge_10tpm
+PANX3,polya,osteosarcoma,221,42.36,125.83,71.9,147.0,27.2,66.7,66.5,61.2
+PANX3,ribod,osteosarcoma,44,5.185,33.175,50.0,44.0,5.18,50.0,40.9,40.9
+UGT3A2,polya,Ewing sarcoma,89,155.25,420.24,84.3,89.0,155.25,84.3,83.1,83.1
+UGT3A2,ribod,Ewing sarcoma,31,31.39,107.73,80.6,31.0,31.39,80.6,80.6,80.6
+PAX7,polya,Ewing sarcoma,89,157.13,245.38,88.8,,,,86.5,
+PAX7,ribod,Ewing sarcoma,31,36.62,57.405,93.5,,,,93.5,
+PAX7,polya,embryonal rhabdomyosarcoma,93,35.9,70.92,83.9,,,,78.5,
+PAX7,ribod,embryonal rhabdomyosarcoma,20,8.47,29.422,70.0,,,,45.0,
+PAX7,polya,alveolar rhabdomyosarcoma,72,3.12,9.32,40.3,,,,25.0,
+PAX7,ribod,alveolar rhabdomyosarcoma,23,1.5,4.675,21.7,,,,8.7,
+DCC,polya,medulloblastoma,118,4.835,14.927,49.2,118.0,4.84,49.2,31.4,31.4
+DCC,ribod,medulloblastoma,199,11.81,29.34,74.9,199.0,11.81,74.9,55.3,55.3
+IMPG2,polya,medulloblastoma,118,2.925,24.417,45.8,118.0,2.93,45.8,37.3,37.3
+IMPG2,ribod,medulloblastoma,199,1.01,18.405,40.7,199.0,1.01,40.7,33.7,33.7
+SLC6A2,polya,neuroblastoma,217,26.199,47.251,82.0,48.0,13.98,72.9,70.0,58.3
+SLC6A2,ribod,neuroblastoma,78,7.85,14.745,65.4,78.0,7.85,65.4,38.5,38.5
+ADGRG2,polya,wilms tumor,143,42.479,102.929,93.0,13.0,7.24,61.5,85.3,46.2
+ADGRG2,ribod,wilms tumor,56,8.36,19.912,67.9,56.0,8.36,67.9,48.2,48.2
+PRKACA,polya,wilms tumor,143,76.5,90.049,99.3,13.0,56.32,100.0,97.9,100.0
+PRKACA,ribod,wilms tumor,56,7.24,10.465,73.2,56.0,7.24,73.2,26.8,26.8
+PRKACA,polya,acute myeloid leukemia,452,19.735,31.005,92.3,78.0,35.38,98.7,80.1,96.2
+PRKACA,ribod,acute myeloid leukemia,98,4.1,6.665,37.8,98.0,4.1,37.8,11.2,11.2
+IGF2,polya,wilms tumor,143,4601.535,7276.108,100.0,,,,100.0,
+IGF2,ribod,wilms tumor,56,202.555,563.713,96.4,,,,91.1,
+IGF2,polya,embryonal rhabdomyosarcoma,93,3258.569,4911.749,98.9,,,,98.9,
+IGF2,ribod,embryonal rhabdomyosarcoma,20,586.25,1365.413,100.0,,,,100.0,
+IGF2,polya,alveolar rhabdomyosarcoma,72,1344.185,2141.311,100.0,,,,100.0,
+IGF2,ribod,alveolar rhabdomyosarcoma,23,293.24,412.43,100.0,,,,100.0,
+IGF2,polya,hepatoblastoma,17,2267.2,3542.399,100.0,,,,100.0,
+IGF2,ribod,hepatoblastoma,15,266.86,496.545,100.0,,,,100.0,
+CLEC11A,polya,osteosarcoma,221,213.41,405.56,99.1,,,,97.7,
+CLEC11A,ribod,osteosarcoma,44,15.13,34.643,90.9,,,,63.6,
+CHRNA9,polya,glioma,348,0.17,1.33,12.1,348.0,0.17,12.1,7.2,7.2
+CHRNA9,ribod,glioma,433,0.06,0.6,7.2,433.0,0.06,7.2,3.7,3.7
+MFRP,polya,choroid plexus carcinoma,26,84.715,151.16,80.8,26.0,84.72,80.8,76.9,76.9
+MFRP,ribod,choroid plexus carcinoma,14,8.145,17.455,57.1,14.0,8.15,57.1,42.9,42.9
+TRPM3,polya,choroid plexus carcinoma,26,300.145,394.387,100.0,26.0,300.15,100.0,92.3,92.3
+TRPM3,ribod,choroid plexus carcinoma,14,177.94,289.465,100.0,14.0,177.94,100.0,100.0,100.0
+OTX2,polya,medulloblastoma,118,63.6,681.68,87.3,,,,84.7,
+OTX2,ribod,medulloblastoma,199,113.18,162.02,83.4,,,,79.9,
+LEF1,polya,medulloblastoma,118,3.3,10.027,41.5,,,,25.4,
+LEF1,ribod,medulloblastoma,199,1.92,6.385,32.2,,,,20.6,
+NFIA,polya,medulloblastoma,118,14.84,55.072,77.1,,,,58.5,
+NFIA,ribod,medulloblastoma,199,38.57,61.05,91.5,,,,85.4,
+MAK,polya,medulloblastoma,118,0.92,7.742,35.6,,,,21.2,
+MAK,ribod,medulloblastoma,199,2.44,5.06,26.1,,,,11.6,
+FGF8,polya,wilms tumor,143,38.63,57.615,90.2,,,,84.6,
+FGF8,ribod,wilms tumor,56,3.53,6.398,37.5,,,,10.7,
+AMELX,ribod,craniopharyngioma,44,5.25,20.39,52.3,,,,40.9,

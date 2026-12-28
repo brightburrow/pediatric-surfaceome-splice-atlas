@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, atlas, or translational dossier, please cite it as below."
+title: "Pan-Pediatric Tumor-Specific Splice-Isoform & Surfaceome Immunotherapy Target Atlas (CAR-T / ADC / TCR)"
+type: software
+version: "1.0.0"
+date-released: "2026-12-28"
+license: MIT
+doi: "10.5281/zenodo.25719591"
+repository-code: "https://github.com/brightburrow/pediatric-surfaceome-splice-atlas"
+url: "https://brightburrowlabs.com"
+authors:
+  - name: "BrightBurrow Labs"
+    website: "https://brightburrowlabs.com"
+    email: "research@brightburrowlabs.com"
+keywords:
+  - pediatric-oncology
+  - alternative-splicing
+  - surfaceome
+  - car-t
+  - antibody-drug-conjugate
+  - tcr-therapy
+  - immunotherapy
+  - esmfold
+  - alphafold
+  - mhcflurry
+  - openpedcan
+  - gtex
+abstract: >-
+  Reproducible pan-pediatric computational discovery and 5-gate verification atlas
+  identifying tumor-restricted splice-isoform ectodomains (CAR-T/ADC/VHH) and
+  multi-HLA neo-junction pMHC targets (TCR) across OpenPedCan/PBTA/TARGET pediatric
+  cohorts, externally replicated in Treehouse v25.01, safety-audited against 54-tissue
+  dual-GTEx (v10 + harmonized v8/v10), Human Protein Atlas IHC, and developmental
+  fetal/postnatal normal atlases (Evo-Devo, BrainSpan, GSE243682, GSE73721), and
+  structurally audited with Colab T4 ESMFold, AlphaFold DB, MHCflurry 2.5.45, and
+  patient-level T1K HLA genotyping. Permanently archived under Zenodo Concept DOI
+  10.5281/zenodo.25719591.

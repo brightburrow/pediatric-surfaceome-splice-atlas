@@ -1,0 +1,140 @@
+{
+  "results": [
+    {
+      "gene_symbol": "ADGRG2",
+      "tumor_transcript_id": "ENST00000354791.7",
+      "comparison_target": "Colab_T4_ESMFold_Canonical",
+      "n_conserved_ca_aligned": 351,
+      "n_flank_ca_count": 176,
+      "c_flank_ca_count": 175,
+      "n_high_conf_plddt70_ca": 264,
+      "flanking_all_ca_rmsd_A": 17.914,
+      "n_flank_domain_ca_rmsd_A": 15.148,
+      "c_flank_domain_ca_rmsd_A": 6.396,
+      "high_conf_core_ca_rmsd_A": 6.921,
+      "junction_local_mean_displacement_A": 8.97,
+      "junction_local_max_displacement_A": 19.5,
+      "junction_ca_span_tumor_A": 3.87,
+      "junction_ca_span_canonical_A": 26.34,
+      "junction_12aa_mean_rsa_tumor": 0.416,
+      "junction_12aa_mean_rsa_canonical": 0.3789,
+      "junction_12aa_delta_rsa": 0.0371,
+      "junction_12aa_mean_plddt_tumor": 69.25,
+      "junction_12aa_mean_plddt_canonical": 77.58,
+      "intact_flanking_domain_rmsds": {
+        "N_flank_core_350_435": {
+          "n_ca": 86,
+          "ca_rmsd_A": 0.837
+        },
+        "GAIN_C_GPS_core_455_585": {
+          "n_ca": 131,
+          "ca_rmsd_A": 2.656
+        }
+      }
+    },
+    {
+      "gene_symbol": "ADGRG2",
+      "tumor_transcript_id": "ENST00000354791.7",
+      "comparison_target": "AlphaFold_DB_v4_Q8IZP9",
+      "n_conserved_ca_aligned": 400,
+      "n_flank_ca_count": 201,
+      "c_flank_ca_count": 199,
+      "n_high_conf_plddt70_ca": 268,
+      "flanking_all_ca_rmsd_A": 20.616,
+      "n_flank_domain_ca_rmsd_A": 20.743,
+      "c_flank_domain_ca_rmsd_A": 6.977,
+      "high_conf_core_ca_rmsd_A": 10.521,
+      "junction_local_mean_displacement_A": 10.33,
+      "junction_local_max_displacement_A": 19.41,
+      "junction_ca_span_tumor_A": 3.87,
+      "junction_ca_span_canonical_A": 26.17,
+      "junction_12aa_mean_rsa_tumor": 0.416,
+      "junction_12aa_mean_rsa_canonical": 0.3693,
+      "junction_12aa_delta_rsa": 0.0467,
+      "junction_12aa_mean_plddt_tumor": 69.25,
+      "junction_12aa_mean_plddt_canonical": 70.05,
+      "intact_flanking_domain_rmsds": {
+        "N_flank_core_350_435": {
+          "n_ca": 86,
+          "ca_rmsd_A": 1.037
+        },
+        "GAIN_C_GPS_core_455_585": {
+          "n_ca": 131,
+          "ca_rmsd_A": 7.279
+        }
+      }
+    },
+    {
+      "gene_symbol": "DCC",
+      "tumor_transcript_id": "ENST00000581580.5",
+      "comparison_target": "Colab_T4_ESMFold_Canonical",
+      "n_conserved_ca_aligned": 400,
+      "n_flank_ca_count": 123,
+      "c_flank_ca_count": 277,
+      "n_high_conf_plddt70_ca": 341,
+      "flanking_all_ca_rmsd_A": 28.585,
+      "n_flank_domain_ca_rmsd_A": 4.702,
+      "c_flank_domain_ca_rmsd_A": 5.535,
+      "high_conf_core_ca_rmsd_A": 27.941,
+      "junction_local_mean_displacement_A": 35.66,
+      "junction_local_max_displacement_A": 47.56,
+      "junction_ca_span_tumor_A": 3.76,
+      "junction_ca_span_canonical_A": 32.77,
+      "junction_12aa_mean_rsa_tumor": 0.4011,
+      "junction_12aa_mean_rsa_canonical": 0.4339,
+      "junction_12aa_delta_rsa": -0.0328,
+      "junction_12aa_mean_plddt_tumor": 76.25,
+      "junction_12aa_mean_plddt_canonical": 76.67,
+      "intact_flanking_domain_rmsds": {
+        "FNIII_N_domain_355_450": {
+          "n_ca": 96,
+          "ca_rmsd_A": 4.79
+        },
+        "FNIII_C_domain1_490_585": {
+          "n_ca": 96,
+          "ca_rmsd_A": 0.109
+        },
+        "FNIII_C_domain2_590_695": {
+          "n_ca": 106,
+          "ca_rmsd_A": 0.196
+        }
+      }
+    },
+    {
+      "gene_symbol": "DCC",
+      "tumor_transcript_id": "ENST00000581580.5",
+      "comparison_target": "AlphaFold_DB_v4_P43146",
+      "n_conserved_ca_aligned": 400,
+      "n_flank_ca_count": 123,
+      "c_flank_ca_count": 277,
+      "n_high_conf_plddt70_ca": 292,
+      "flanking_all_ca_rmsd_A": 26.376,
+      "n_flank_domain_ca_rmsd_A": 7.528,
+      "c_flank_domain_ca_rmsd_A": 18.498,
+      "high_conf_core_ca_rmsd_A": 22.738,
+      "junction_local_mean_displacement_A": 15.2,
+      "junction_local_max_displacement_A": 19.06,
+      "junction_ca_span_tumor_A": 3.76,
+      "junction_ca_span_canonical_A": 27.85,
+      "junction_12aa_mean_rsa_tumor": 0.4011,
+      "junction_12aa_mean_rsa_canonical": 0.4829,
+      "junction_12aa_delta_rsa": -0.0818,
+      "junction_12aa_mean_plddt_tumor": 76.25,
+      "junction_12aa_mean_plddt_canonical": 59.15,
+      "intact_flanking_domain_rmsds": {
+        "FNIII_N_domain_355_450": {
+          "n_ca": 96,
+          "ca_rmsd_A": 7.676
+        },
+        "FNIII_C_domain1_490_585": {
+          "n_ca": 96,
+          "ca_rmsd_A": 0.971
+        },
+        "FNIII_C_domain2_590_695": {
+          "n_ca": 106,
+          "ca_rmsd_A": 2.271
+        }
+      }
+    }
+  ]
+}

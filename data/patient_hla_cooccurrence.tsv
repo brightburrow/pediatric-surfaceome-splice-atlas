@@ -1,0 +1,8 @@
+target_id	gene_symbol	transcript_id	cohort_label	n_indep_patients	n_hla_typed_patients	n_isoform_ge5_all	pct_isoform_ge5_all	n_isoform_ge5_typed	pct_isoform_ge5_typed	n_restricting_alleles	n_patients_carrying_any_restricting_hla	pct_carrying_any_restricting_hla	n_simultaneous_ge5_and_hla	pct_all_typed_simultaneous_ge5_and_hla	pct_isoform_pos_carrying_matched_hla	n_simultaneous_ge10_and_hla	pct_all_typed_simultaneous_ge10_and_hla	polyA_typed_n	polyA_simultaneous_ge5_and_hla_n	polyA_simultaneous_ge5_and_hla_pct	top_patient_covered_allele	top_patient_covered_peptide	top_allele_co_patients_ge5
+PAX7_Ewing	PAX7	ENST00000400661.3	Ewing sarcoma	12	12	8	66.67	8	66.67	9	9	75.0	5	41.67	62.5	5	41.67	4	1	25.0	HLA-A*03:01	GMSISQMEK	3
+AMELX_ACP	AMELX	ENST00000348912.4	Adamantinomatous Craniopharyngioma	54	54	33	61.11	33	61.11	7	43	79.63	26	48.15	78.79	24	44.44	28	13	46.43	HLA-A*02:01	FAMPVLTPL	14
+FGF8_346714_Wilms	FGF8	ENST00000346714.7	Wilms tumor	125	125	77	61.6	77	61.6	2	33	26.4	23	18.4	29.87	10	8.0	125	23	18.4	HLA-B*08:01	AQHVREQSL	18
+FGF8_344255_Wilms	FGF8	ENST00000344255.8	Wilms tumor	125	125	101	80.8	101	80.8	1	25	20.0	22	17.6	21.78	17	13.6	125	22	17.6	HLA-B*08:01	QQHVREQSL	22
+FGF8_320185_Wilms	FGF8	ENST00000320185.7	Wilms tumor	125	125	101	80.8	101	80.8	1	25	20.0	22	17.6	21.78	11	8.8	125	22	17.6	HLA-B*08:01	TQHVREQSL	22
+MAK_MB_Group3	MAK	ENST00000354489.7	Medulloblastoma :: MB, Group3	53	53	29	54.72	29	54.72	7	36	67.92	21	39.62	72.41	8	15.09	28	14	50.0	HLA-A*01:01	LEDPQGNLGSY	9
+MAK_MB_All	MAK	ENST00000354489.7	Medulloblastoma (All)	221	221	38	17.19	38	17.19	7	147	66.52	26	11.76	68.42	9	4.07	95	19	20.0	HLA-C*07:01	KRSNAEESI	11

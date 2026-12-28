@@ -1,0 +1,5 @@
+gene_symbol	tumor_transcript_id	comparison_target	n_conserved_ca_aligned	n_flank_ca_count	c_flank_ca_count	n_high_conf_plddt70_ca	flanking_all_ca_rmsd_A	n_flank_domain_ca_rmsd_A	c_flank_domain_ca_rmsd_A	high_conf_core_ca_rmsd_A	junction_local_mean_displacement_A	junction_local_max_displacement_A	junction_ca_span_tumor_A	junction_ca_span_canonical_A	junction_12aa_mean_rsa_tumor	junction_12aa_mean_rsa_canonical	junction_12aa_delta_rsa	junction_12aa_mean_plddt_tumor	junction_12aa_mean_plddt_canonical
+ADGRG2	ENST00000354791.7	Colab_T4_ESMFold_Canonical	351	176	175	264	17.914	15.148	6.396	6.921	8.97	19.5	3.87	26.34	0.416	0.3789	0.0371	69.25	77.58
+ADGRG2	ENST00000354791.7	AlphaFold_DB_v4_Q8IZP9	400	201	199	268	20.616	20.743	6.977	10.521	10.33	19.41	3.87	26.17	0.416	0.3693	0.0467	69.25	70.05
+DCC	ENST00000581580.5	Colab_T4_ESMFold_Canonical	400	123	277	341	28.585	4.702	5.535	27.941	35.66	47.56	3.76	32.77	0.4011	0.4339	-0.0328	76.25	76.67
+DCC	ENST00000581580.5	AlphaFold_DB_v4_P43146	400	123	277	292	26.376	7.528	18.498	22.738	15.2	19.06	3.76	27.85	0.4011	0.4829	-0.0818	76.25	59.15

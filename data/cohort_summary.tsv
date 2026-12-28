@@ -1,0 +1,67 @@
+cancer_group	total_rnaseq_in_isoform_rds	independent_primary_plus_all	patient_tissue_only_total	patient_tissue_only_indep	patient_polya_or_polya_stranded	patient_ribodepleted_stranded	patient_exome_capture	patient_cohorts
+Acute Lymphoblastic Leukemia	736	644	646	562	283	363	0	TARGET:646
+Low-grade glioma	419	383	418	383	166	241	11	PBTA:418
+Neuroblastoma	385	340	314	309	138	176	0	GMKF:170;TARGET:137;PBTA:7
+Medulloblastoma	278	239	258	221	119	121	18	PBTA:258
+High-grade glioma	267	208	227	200	100	91	36	PBTA:227
+Diffuse midline glioma	225	176	205	176	106	55	44	PBTA:205
+Acute Myeloid Leukemia	216	178	216	178	215	0	1	TARGET:215;DGD:1
+Ependymoma	189	148	177	142	76	94	7	PBTA:177
+Wilms tumor	142	137	130	125	130	0	0	TARGET:130
+Chordoma	138	14	11	5	2	9	0	PBTA:11
+Osteosarcoma	102	101	72	72	72	0	0	TARGET:72
+Atypical Teratoid Rhabdoid Tumor	93	74	79	68	45	30	4	PBTA:79
+NA	80	60	78	60	42	33	3	PBTA:65;TARGET:12;Maris:1
+Ganglioglioma	79	73	79	73	29	49	1	PBTA:79
+Rhabdoid tumor of the kidney	67	67	64	64	64	0	0	TARGET:64
+Oligodendroglioma	62	62	62	62	0	62	0	PBTA:62
+Adamantinomatous Craniopharyngioma	57	54	55	54	29	24	2	PBTA:55
+Ganglioneuroblastoma	50	48	50	48	21	29	0	GMKF:26;TARGET:20;PBTA:4
+Meningioma	49	42	49	42	14	32	3	PBTA:49
+Choroid plexus tumor	40	37	39	37	14	21	4	PBTA:39
+Diffuse hemispheric glioma	37	31	35	31	9	23	3	PBTA:35
+Dysembryoplastic neuroepithelial tumor	37	37	37	37	14	23	0	PBTA:37
+Schwannoma	30	24	30	24	11	19	0	PBTA:30
+Neurofibroma/Plexiform	29	21	29	21	6	23	0	PBTA:29
+Ewing sarcoma	27	21	17	12	6	11	0	PBTA:17
+Glial-neuronal tumor NOS	27	24	27	24	17	8	2	PBTA:27
+CNS Embryonal tumor	22	18	17	15	7	9	1	PBTA:17
+Pleomorphic xanthoastrocytoma	16	15	16	15	10	5	1	PBTA:16
+Rhabdomyosarcoma	16	13	4	2	0	2	2	DGD:2;PBTA:2
+Craniopharyngioma	16	15	15	15	3	12	0	PBTA:15
+Subependymal Giant Cell Astrocytoma	15	14	15	14	5	10	0	PBTA:15
+Pineoblastoma	15	14	15	14	6	6	3	PBTA:15
+Embryonal tumor with multilayer rosettes	14	13	11	10	2	6	3	PBTA:11
+Infant-type hemispheric glioma	14	10	14	10	7	7	0	PBTA:14
+Clear cell sarcoma of the kidney	14	14	13	13	0	13	0	TARGET:13
+Sarcoma	13	12	13	12	7	6	0	PBTA:13
+Diffuse intrinsic pontine glioma	11	8	7	7	5	1	1	PBTA:7
+Teratoma	10	9	10	9	3	7	0	PBTA:10
+Germinoma	10	10	9	9	5	4	0	PBTA:9
+Metastatic secondary tumors	9	0	8	0	5	3	0	PBTA:8
+Malignant peripheral nerve sheath tumor	6	4	6	4	3	3	0	PBTA:6
+Hemangioblastoma	6	4	6	4	3	3	0	PBTA:6
+Other tumor	6	4	6	4	2	2	2	PBTA:4;DGD:2
+Langerhans Cell histiocytosis	5	5	5	5	1	4	0	PBTA:5
+Mixed germ cell tumor	5	3	5	3	4	1	0	PBTA:5
+Central neurocytoma	4	3	4	3	1	2	1	PBTA:4
+Desmoplastic infantile astrocytoma and ganglioglioma	4	3	4	3	1	3	0	PBTA:4
+CNS neuroblastoma	4	3	4	3	0	3	1	PBTA:4
+Ganglioneuroma	3	3	3	3	2	1	0	PBTA:3
+Pilocytic astrocytoma	3	3	3	3	3	0	0	PBTA:3
+Diffuse leptomeningeal glioneuronal tumor	2	2	2	2	0	1	1	PBTA:2
+Juvenile xanthogranuloma	2	2	2	2	1	1	0	PBTA:2
+Extraventricular neurocytoma	2	2	2	2	1	1	0	PBTA:2
+Rosette-forming glioneuronal tumor	2	2	2	2	1	1	0	PBTA:2
+Alveolar soft part sarcoma	2	2	0	0	0	0	0	
+Small Cell Carcinoma	2	1	0	0	0	0	0	
+CNS Burkitt's lymphoma	1	1	1	1	0	1	0	PBTA:1
+Rosai-Dorfman disease	1	1	1	1	0	1	0	PBTA:1
+Fibromyxoid lesion	1	1	1	1	0	1	0	PBTA:1
+Spindle cell neoplasm	1	0	1	0	0	0	1	DGD:1
+Melanocytic tumor	1	1	1	1	0	1	0	PBTA:1
+T Acute Lymphoblastic Leukemia/Lymphoma	1	0	1	0	0	0	1	DGD:1
+Astroblastoma	1	1	1	1	1	0	0	PBTA:1
+Inflammatory Myofibroblastic Tumor	1	1	1	1	0	1	0	PBTA:1
+Colon Carcinoma	1	1	0	0	0	0	0	
+Hepatoblastoma	1	1	0	0	0	0	0	
